@@ -3,21 +3,21 @@
  "schema_version": "1.0",
  "file": "events",
  "scope": "all",
- "snapshot_id": "20261128T143321Z-d1204f92",
+ "snapshot_id": "20261128T215349Z-0e297533",
  "source_url": "https://thesalonculture.com/wp-json/salon/v1/events",
  "source_feed_version": 1,
- "source_generated_at": "2026-11-28T14:33:20Z",
- "mirrored_at": "2026-11-28T14:33:21Z",
- "stale_after": "2026-11-28T17:33:21Z",
+ "source_generated_at": "2026-11-28T21:53:48Z",
+ "mirrored_at": "2026-11-28T21:53:49Z",
+ "stale_after": "2026-11-29T00:53:49Z",
  "timezone": "Africa/Cairo",
  "total_published": 31,
- "total_upcoming": 7,
- "total_archive": 24,
+ "total_upcoming": 6,
+ "total_archive": 25,
  "returned_count": 31,
  "source_pages": 1,
  "source_pages_read": 1,
  "pagination_complete": true,
- "records_sha256": "d1204f92709fc1cce9c59c0d9925d1bf21e2f88189b5da25c1b2ac8ae21423a1",
+ "records_sha256": "0e297533cbfb0829bfbccdd483e5c60f41bb9c044275b7a1b691adb055986569",
  "events_page": "https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/",
  "calendar_page": "https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/",
  "event_ids": [
@@ -886,8 +886,8 @@
    "listing": "external",
    "url": "https://thesalonculture.com/salon-event/%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-the-housemaid/",
    "last_modified": "2026-11-20T12:56:12Z",
-   "status": "upcoming",
-   "status_label": "فعالية قادمة",
+   "status": "ended",
+   "status_label": "فعالية منتهية",
    "cancelled": false,
    "postponed": false
   },
@@ -1020,6 +1020,6 @@
   "marker": "END OF INVENTORY",
   "returned_count": 31,
   "last_event_id": 423,
-  "snapshot_id": "20261128T143321Z-d1204f92"
+  "snapshot_id": "20261128T215349Z-0e297533"
  }
 }

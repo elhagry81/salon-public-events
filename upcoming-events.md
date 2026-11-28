@@ -11,25 +11,25 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: upcoming-events
 - scope: upcoming
-- snapshot_id: 20261128T143321Z-d1204f92
+- snapshot_id: 20261128T215349Z-0e297533
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-11-28T14:33:20Z
-- mirrored_at: 2026-11-28T14:33:21Z
-- stale_after: 2026-11-28T17:33:21Z
+- source_generated_at: 2026-11-28T21:53:48Z
+- mirrored_at: 2026-11-28T21:53:49Z
+- stale_after: 2026-11-29T00:53:49Z
 - timezone: Africa/Cairo
 - total_published: 31
-- total_upcoming: 7
-- total_archive: 24
-- returned_count: 7
+- total_upcoming: 6
+- total_archive: 25
+- returned_count: 6
 - source_pages: 1
 - source_pages_read: 1
 - pagination_complete: yes
-- records_sha256: ecdc1ff25e8cd7c9a4a2f19619c212c8ffddfeb5d3fac532de7739606fe6342e
+- records_sha256: 831bbf278aab627a1892150d9007c04ec77e46ea5c1100b3842e3a94964e0920
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
-## Event 1 of 7
+## Event 1 of 6
 
 - id: 580
 - title: معرض كتاب الطفل بأشمون
@@ -61,7 +61,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 2 of 7
+## Event 2 of 6
 
 - id: 420
 - title: معرض كتب الكريسماس في مكتبة الجامعة الأمريكية (28 نوفمبر – 3 ديسمبر)
@@ -93,39 +93,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 3 of 7
-
-- id: 578
-- title: مناقشة رواية The Housemaid
-- event_type: مناقشة رواية
-- book_title: «The Housemaid» — Freida McFadden
-- start_date: 2026-11-28
-- start_time: 19:00
-- start_datetime: 2026-11-28T19:00:00+02:00
-- end_date: (not published)
-- end_time: 21:00
-- end_datetime: 2026-11-28T21:00:00+02:00
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: الإسكندرية
-- venue: ديوان سيتي سنتر الإسكندرية – GA19، سيتي سنتر الإسكندرية
-- organizer: نادي كتاب إشراقة بالتعاون مع ديوان
-- guest_moderator: (not published)
-- price: (not published)
-- registration_url: (not published)
-- source_url: https://diwanegypt.com/event/نادي-كتاب-إشراقة-4/
-- description: يدعو نادي كتاب إشراقة، بالتعاون مع مكتبة ديوان، إلى مناقشة رواية «The Housemaid» للكاتبة Freida McFadden، مع الأستاذة شروق رزق. تُدار المناقشة باللغة العربية.
-- details: يدعو نادي كتاب إشراقة، بالتعاون مع مكتبة ديوان، إلى مناقشة رواية «The Housemaid» للكاتبة Freida McFadden، مع الأستاذة شروق رزق. تُدار المناقشة باللغة العربية. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: نادي كتاب إشراقة بالتعاون مع مكتبة ديوان. صفحة الفعالية لدى ديوان: https://diwanegypt.com/event/نادي-كتاب-إشراقة-4/ آخر تحقق من المصدر الرسمي: 20 نوفمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-the-housemaid/
-- last_modified: 2026-11-20T12:56:12Z
-- status: upcoming
-- status_label: فعالية قادمة
-- cancelled: no
-- postponed: no
-
-## Event 4 of 7
+## Event 3 of 6
 
 - id: 579
 - title: ورشة مقدمة إلى عالم النشر مع سام أيمن
@@ -157,7 +125,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 5 of 7
+## Event 4 of 6
 
 - id: 572
 - title: مناقشة وتوقيع كتاب «حياة أمنحتب ابن حابو وإرثه» — Aidan Dodson
@@ -189,7 +157,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 6 of 7
+## Event 5 of 6
 
 - id: 421
 - title: حفل جائزة نجيب محفوظ للأدب 2026
@@ -221,7 +189,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 7 of 7
+## Event 6 of 6
 
 - id: 423
 - title: معرض القاهرة الدولي للكتاب — الدورة 58
@@ -256,6 +224,6 @@ Status describes the moment source_generated_at. Times are Cairo time.
 ## END OF INVENTORY
 
 - marker: END OF INVENTORY
-- returned_count: 7
+- returned_count: 6
 - last_event_id: 423
-- snapshot_id: 20261128T143321Z-d1204f92
+- snapshot_id: 20261128T215349Z-0e297533
