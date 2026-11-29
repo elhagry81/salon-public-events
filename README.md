@@ -6,14 +6,14 @@ The website is the authority. This repository holds only what visitors can alrea
 ## Snapshot
 
 - schema_version: 1.0
-- snapshot_id: 20261129T031842Z-d9a55b48
+- snapshot_id: 20261129T123933Z-1954a388
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
-- source_generated_at: 2026-11-29T03:18:42Z
-- mirrored_at: 2026-11-29T03:18:42Z
-- stale_after: 2026-11-29T06:18:42Z
+- source_generated_at: 2026-11-29T12:39:32Z
+- mirrored_at: 2026-11-29T12:39:33Z
+- stale_after: 2026-11-29T15:39:33Z
 - total_published: 31
-- total_upcoming: 5
-- total_archive: 26
+- total_upcoming: 4
+- total_archive: 27
 - returned_count: 31
 - pagination_complete: yes
 
@@ -43,7 +43,6 @@ The list below is a short form. The files above hold every public field of every
 ## Upcoming and current events
 
 - ID 420 | 2026-11-28 10:00 to 2026-12-03 until 19:00 | ongoing | معرض كتب الكريسماس في مكتبة الجامعة الأمريكية (28 نوفمبر – 3 ديسمبر) | مكتبة الجامعة الأمريكية بالقاهرة (AUC Bookstore) – ميدان التحرير | AUC Bookstore / دار نشر الجامعة الأمريكية بالقاهرة (AUC Press) | https://thesalonculture.com/salon-event/%d9%85%d8%b9%d8%b1%d8%b6-%d9%83%d8%aa%d8%a8-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d8%b3%d9%85%d8%a7%d8%b3-%d9%81%d9%8a-%d9%85%d9%83%d8%aa%d8%a8%d8%a9-%d8%a7%d9%84%d8%ac%d8%a7%d9%85%d8%b9%d8%a9-%d8%a7%d9%84/
-- ID 579 | 2026-11-29 10:30 to 12:30 | upcoming | ورشة مقدمة إلى عالم النشر مع سام أيمن | ديوان الجونة (Diwan Gouna) – الجونة، البحر الأحمر | ديوان | https://thesalonculture.com/salon-event/%d9%88%d8%b1%d8%b4%d8%a9-%d9%85%d9%82%d8%af%d9%85%d8%a9-%d8%a5%d9%84%d9%89-%d8%b9%d8%a7%d9%84%d9%85-%d8%a7%d9%84%d9%86%d8%b4%d8%b1-%d9%85%d8%b9-%d8%b3%d8%a7%d9%85-%d8%a3%d9%8a%d9%85%d9%86/
 - ID 572 | 2026-12-06 19:00 | upcoming | مناقشة وتوقيع كتاب «حياة أمنحتب ابن حابو وإرثه» — Aidan Dodson | Oriental Hall، الجامعة الأمريكية بالقاهرة – ميدان التحرير | دار نشر الجامعة الأمريكية بالقاهرة (AUC Press) | https://thesalonculture.com/salon-event/%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d9%88%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d9%83%d8%aa%d8%a7%d8%a8-%d8%ad%d9%8a%d8%a7%d8%a9-%d8%a3%d9%85%d9%86%d8%ad%d8%aa%d8%a8-%d8%a7%d8%a8%d9%86-%d8%ad%d8%a7/
 - ID 421 | 2026-12-10 19:00 | upcoming | حفل جائزة نجيب محفوظ للأدب 2026 | Oriental Hall، الجامعة الأمريكية بالقاهرة – ميدان التحرير | دار نشر الجامعة الأمريكية بالقاهرة (AUC Press) | https://thesalonculture.com/salon-event/%d8%ad%d9%81%d9%84-%d8%ac%d8%a7%d8%a6%d8%b2%d8%a9-%d9%86%d8%ac%d9%8a%d8%a8-%d9%85%d8%ad%d9%81%d9%88%d8%b8-%d9%84%d9%84%d8%a3%d8%af%d8%a8-2026/
 - ID 423 | 2027-01-20 to 2027-02-02 | upcoming | معرض القاهرة الدولي للكتاب — الدورة 58 | مركز مصر للمعارض الدولية – التجمع الخامس، القاهرة الجديدة | الهيئة المصرية العامة للكتاب | https://thesalonculture.com/salon-event/%d9%85%d8%b9%d8%b1%d8%b6-%d8%a7%d9%84%d9%82%d8%a7%d9%87%d8%b1%d8%a9-%d8%a7%d9%84%d8%af%d9%88%d9%84%d9%8a-%d9%84%d9%84%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d8%af%d9%88%d8%b1%d8%a9-58/
@@ -76,8 +75,9 @@ The list below is a short form. The files above hold every public field of every
 - ID 418 | 2026-11-27 19:00 to 22:00 | ended | نادي الكتاب الإنجليزي — Pride and Prejudice | Aura Space – 9 شارع 251، دجلة، المعادي | Aura Space (The English Book Club) | https://thesalonculture.com/salon-event/%d9%86%d8%a7%d8%af%d9%8a-%d8%a7%d9%84%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d8%a5%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a-pride-and-prejudice/
 - ID 419 | 2026-11-28 13:00 to 14:00 | ended | حكي قصة «يوستفندي مهدي» مع سلمى البنا | ديوان الزمالك – 159 شارع 26 يوليو، الزمالك | ديوان | https://thesalonculture.com/salon-event/%d8%ad%d9%83%d9%8a-%d9%82%d8%b5%d8%a9-%d9%8a%d9%88%d8%b3%d8%aa%d9%81%d9%86%d8%af%d9%8a-%d9%85%d9%87%d8%af%d9%8a-%d9%85%d8%b9-%d8%b3%d9%84%d9%85%d9%89-%d8%a7%d9%84%d8%a8%d9%86%d8%a7/
 - ID 578 | 2026-11-28 19:00 to 21:00 | ended | مناقشة رواية The Housemaid | ديوان سيتي سنتر الإسكندرية – GA19، سيتي سنتر الإسكندرية | نادي كتاب إشراقة بالتعاون مع ديوان | https://thesalonculture.com/salon-event/%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-the-housemaid/
+- ID 579 | 2026-11-29 10:30 to 12:30 | ended | ورشة مقدمة إلى عالم النشر مع سام أيمن | ديوان الجونة (Diwan Gouna) – الجونة، البحر الأحمر | ديوان | https://thesalonculture.com/salon-event/%d9%88%d8%b1%d8%b4%d8%a9-%d9%85%d9%82%d8%af%d9%85%d8%a9-%d8%a5%d9%84%d9%89-%d8%b9%d8%a7%d9%84%d9%85-%d8%a7%d9%84%d9%86%d8%b4%d8%b1-%d9%85%d8%b9-%d8%b3%d8%a7%d9%85-%d8%a3%d9%8a%d9%85%d9%86/
 
 ## END OF INVENTORY
 
 - returned_count: 31
-- snapshot_id: 20261129T031842Z-d9a55b48
+- snapshot_id: 20261129T123933Z-1954a388

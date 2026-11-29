@@ -11,25 +11,25 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: upcoming-events
 - scope: upcoming
-- snapshot_id: 20261129T031842Z-d9a55b48
+- snapshot_id: 20261129T123933Z-1954a388
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-11-29T03:18:42Z
-- mirrored_at: 2026-11-29T03:18:42Z
-- stale_after: 2026-11-29T06:18:42Z
+- source_generated_at: 2026-11-29T12:39:32Z
+- mirrored_at: 2026-11-29T12:39:33Z
+- stale_after: 2026-11-29T15:39:33Z
 - timezone: Africa/Cairo
 - total_published: 31
-- total_upcoming: 5
-- total_archive: 26
-- returned_count: 5
+- total_upcoming: 4
+- total_archive: 27
+- returned_count: 4
 - source_pages: 1
 - source_pages_read: 1
 - pagination_complete: yes
-- records_sha256: 9aa981b02bf2149e3041678f4263587de6d3187eab3699fbf0e7dd8bd29dab1a
+- records_sha256: 00a2f733b3c12e3b1cb7ba37555db5e162d10f52020512f6510c38433e8f74eb
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
-## Event 1 of 5
+## Event 1 of 4
 
 - id: 420
 - title: معرض كتب الكريسماس في مكتبة الجامعة الأمريكية (28 نوفمبر – 3 ديسمبر)
@@ -61,39 +61,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 2 of 5
-
-- id: 579
-- title: ورشة مقدمة إلى عالم النشر مع سام أيمن
-- event_type: ورشة كتابة
-- book_title: (not published)
-- start_date: 2026-11-29
-- start_time: 10:30
-- start_datetime: 2026-11-29T10:30:00+02:00
-- end_date: (not published)
-- end_time: 12:30
-- end_datetime: 2026-11-29T12:30:00+02:00
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: الجونة
-- venue: ديوان الجونة (Diwan Gouna) – الجونة، البحر الأحمر
-- organizer: ديوان
-- guest_moderator: (not published)
-- price: (not published)
-- registration_url: (not published)
-- source_url: https://diwanegypt.com/event/gouna-introduction-to-publishing/
-- description: ورشة «Introduction To Publishing» في ديوان الجونة، يقدّمها سام أيمن، عن إعداد مخطوطة واعدة والتواصل مع الناشرين.
-- details: ورشة «Introduction To Publishing» في ديوان الجونة، يقدّمها سام أيمن، عن إعداد مخطوطة واعدة والتواصل مع الناشرين. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: ديوان. صفحة الفعالية لدى ديوان: https://diwanegypt.com/event/gouna-introduction-to-publishing/ آخر تحقق من المصدر الرسمي: 23 نوفمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d9%88%d8%b1%d8%b4%d8%a9-%d9%85%d9%82%d8%af%d9%85%d8%a9-%d8%a5%d9%84%d9%89-%d8%b9%d8%a7%d9%84%d9%85-%d8%a7%d9%84%d9%86%d8%b4%d8%b1-%d9%85%d8%b9-%d8%b3%d8%a7%d9%85-%d8%a3%d9%8a%d9%85%d9%86/
-- last_modified: 2026-11-23T19:15:35Z
-- status: upcoming
-- status_label: فعالية قادمة
-- cancelled: no
-- postponed: no
-
-## Event 3 of 5
+## Event 2 of 4
 
 - id: 572
 - title: مناقشة وتوقيع كتاب «حياة أمنحتب ابن حابو وإرثه» — Aidan Dodson
@@ -125,7 +93,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 4 of 5
+## Event 3 of 4
 
 - id: 421
 - title: حفل جائزة نجيب محفوظ للأدب 2026
@@ -157,7 +125,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 5 of 5
+## Event 4 of 4
 
 - id: 423
 - title: معرض القاهرة الدولي للكتاب — الدورة 58
@@ -192,6 +160,6 @@ Status describes the moment source_generated_at. Times are Cairo time.
 ## END OF INVENTORY
 
 - marker: END OF INVENTORY
-- returned_count: 5
+- returned_count: 4
 - last_event_id: 423
-- snapshot_id: 20261129T031842Z-d9a55b48
+- snapshot_id: 20261129T123933Z-1954a388
