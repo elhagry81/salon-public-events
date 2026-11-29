@@ -11,25 +11,25 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: archive-events
 - scope: archive
-- snapshot_id: 20261128T215349Z-0e297533
+- snapshot_id: 20261129T031842Z-d9a55b48
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-11-28T21:53:48Z
-- mirrored_at: 2026-11-28T21:53:49Z
-- stale_after: 2026-11-29T00:53:49Z
+- source_generated_at: 2026-11-29T03:18:42Z
+- mirrored_at: 2026-11-29T03:18:42Z
+- stale_after: 2026-11-29T06:18:42Z
 - timezone: Africa/Cairo
 - total_published: 31
-- total_upcoming: 6
-- total_archive: 25
-- returned_count: 25
+- total_upcoming: 5
+- total_archive: 26
+- returned_count: 26
 - source_pages: 1
 - source_pages_read: 1
 - pagination_complete: yes
-- records_sha256: ef95cda6c4532c44b5742b652b8056cd2b72cc86fa2aa560f36c42ef05ca5da4
+- records_sha256: 2df849f2190a36ae3ac36b675423585070c29fbc45776b59af2176843384a842
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
-## Event 1 of 25
+## Event 1 of 26
 
 - id: 405
 - title: مناقشة كتاب The Fayum Landscape
@@ -61,7 +61,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 2 of 25
+## Event 2 of 26
 
 - id: 406
 - title: ورشة الكتابة الإبداعية للمبتدئين مع فاطمة الزهراء
@@ -93,7 +93,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 3 of 25
+## Event 3 of 26
 
 - id: 407
 - title: حفل توقيع ومناقشة رواية «هاتف الوداعات الأخيرة»
@@ -125,7 +125,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 4 of 25
+## Event 4 of 26
 
 - id: 404
 - title: مناقشة كتاب الشهر: «قارئ الجثث»
@@ -157,7 +157,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 5 of 25
+## Event 5 of 26
 
 - id: 408
 - title: ما وراء الغلاف — حوار حول أعمال نوارة نجم
@@ -189,7 +189,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 6 of 25
+## Event 6 of 26
 
 - id: 422
 - title: طه حسين — إحياء إرثه الأدبي والفلسفي
@@ -221,7 +221,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 7 of 25
+## Event 7 of 26
 
 - id: 409
 - title: حفل توقيع ومناقشة رواية «ذاكرة لا تكفي للنسيان»
@@ -253,7 +253,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 8 of 25
+## Event 8 of 26
 
 - id: 556
 - title: حفل إطلاق المجموعة القصصية «محكمة الوحي الإلهي»
@@ -285,7 +285,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 9 of 25
+## Event 9 of 26
 
 - id: 410
 - title: حفل توقيع ومناقشة كتاب «تأملات في حكمة الأجداد»
@@ -317,7 +317,39 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 10 of 25
+## Event 10 of 26
+
+- id: 580
+- title: معرض كتاب الطفل بأشمون
+- event_type: فعالية ثقافية
+- book_title: (not published)
+- start_date: 2026-11-18
+- start_time: (not published)
+- start_datetime: (not published)
+- end_date: 2026-11-28
+- end_time: (not published)
+- end_datetime: (not published)
+- is_multi_day: yes
+- timezone: Africa/Cairo
+- attendance: حضوري
+- city: أشمون
+- venue: مكتبة الطفل بمدينة أشمون – محافظة المنوفية
+- organizer: الهيئة المصرية العامة للكتاب
+- guest_moderator: (not published)
+- price: (not published)
+- registration_url: (not published)
+- source_url: https://www.gocp.gov.eg/articles.aspx?ArticleID=211289
+- description: معرض لكتاب الطفل في مكتبة الطفل بمدينة أشمون بمحافظة المنوفية، تقيمه الهيئة المصرية العامة للكتاب بمشاركة الهيئة العامة لقصور الثقافة، ويضم إصدارات متنوعة في مجالات المعرفة والأدب والثقافة.
+- details: معرض لكتاب الطفل في مكتبة الطفل بمدينة أشمون بمحافظة المنوفية، تقيمه الهيئة المصرية العامة للكتاب بمشاركة الهيئة العامة لقصور الثقافة، ويضم إصدارات متنوعة في مجالات المعرفة والأدب والثقافة. افتُتح المعرض يوم 18 نوفمبر 2026 ويستمر حتى السبت 28 نوفمبر 2026. لم تُعلن مواعيد الزيارة اليومية ولا رسوم الدخول. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: الهيئة المصرية العامة للكتاب، بمشاركة الهيئة العامة لقصور الثقافة. الخبر لدى الهيئة العامة لقصور الثقافة: https://www.gocp.gov.eg/articles.aspx?ArticleID=211289 آخر تحقق من المصدر الرسمي: 28 نوفمبر 2026.
+- listing: external
+- url: https://thesalonculture.com/salon-event/%d9%85%d8%b9%d8%b1%d8%b6-%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d8%b7%d9%81%d9%84-%d8%a8%d8%a3%d8%b4%d9%85%d9%88%d9%86/
+- last_modified: 2026-11-28T09:56:27Z
+- status: ended
+- status_label: فعالية منتهية
+- cancelled: no
+- postponed: no
+
+## Event 11 of 26
 
 - id: 411
 - title: نادي الكتاب العربي «لقاء» — مناقشة «تخفيف أحمال»
@@ -349,7 +381,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 11 of 25
+## Event 12 of 26
 
 - id: 412
 - title: حفل إطلاق وتوقيع رواية «النبي الصغير»
@@ -381,7 +413,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 12 of 25
+## Event 13 of 26
 
 - id: 574
 - title: كتاب الشهر — مناقشة «كنّا هنا»
@@ -413,7 +445,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 13 of 25
+## Event 14 of 26
 
 - id: 557
 - title: جلسة حكي للأطفال: «Tales of Ancient Egypt» مع سام أيمن
@@ -445,7 +477,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 14 of 25
+## Event 15 of 26
 
 - id: 413
 - title: حكي قصة كتاب «كلمة واحدة سحرية» مع مادونا وديع
@@ -477,7 +509,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 15 of 25
+## Event 16 of 26
 
 - id: 558
 - title: حكي قصص للأطفال مع ساندرا سوريال — Storytime Adventures
@@ -509,7 +541,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 16 of 25
+## Event 17 of 26
 
 - id: 559
 - title: حفل توقيع ومناقشة «Café Riche» — ميسون صقر
@@ -541,7 +573,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 17 of 25
+## Event 18 of 26
 
 - id: 414
 - title: مناقشة كتاب Yesteryear
@@ -573,7 +605,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 18 of 25
+## Event 19 of 26
 
 - id: 560
 - title: أمسية أدبية لرواية «أعرف جبلًا ينتظرني» — شعلة رضا زاده
@@ -605,7 +637,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 19 of 25
+## Event 20 of 26
 
 - id: 415
 - title: مناقشة رواية Klara and the Sun
@@ -637,7 +669,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 20 of 25
+## Event 21 of 26
 
 - id: 561
 - title: نادي كتاب طلال فيصل — مناقشة رواية «أن تكون عباس العبد»
@@ -669,7 +701,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 21 of 25
+## Event 22 of 26
 
 - id: 416
 - title: لقاء نادي الكتاب — Cairo Social Club
@@ -701,7 +733,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 22 of 25
+## Event 23 of 26
 
 - id: 417
 - title: مناقشة كتاب شهر نوفمبر «فن الحرب»
@@ -733,7 +765,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 23 of 25
+## Event 24 of 26
 
 - id: 418
 - title: نادي الكتاب الإنجليزي — Pride and Prejudice
@@ -765,7 +797,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 24 of 25
+## Event 25 of 26
 
 - id: 419
 - title: حكي قصة «يوستفندي مهدي» مع سلمى البنا
@@ -797,7 +829,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 25 of 25
+## Event 26 of 26
 
 - id: 578
 - title: مناقشة رواية The Housemaid
@@ -832,6 +864,6 @@ Status describes the moment source_generated_at. Times are Cairo time.
 ## END OF INVENTORY
 
 - marker: END OF INVENTORY
-- returned_count: 25
+- returned_count: 26
 - last_event_id: 578
-- snapshot_id: 20261128T215349Z-0e297533
+- snapshot_id: 20261129T031842Z-d9a55b48

@@ -3,21 +3,21 @@
  "schema_version": "1.0",
  "file": "events",
  "scope": "all",
- "snapshot_id": "20261128T215349Z-0e297533",
+ "snapshot_id": "20261129T031842Z-d9a55b48",
  "source_url": "https://thesalonculture.com/wp-json/salon/v1/events",
  "source_feed_version": 1,
- "source_generated_at": "2026-11-28T21:53:48Z",
- "mirrored_at": "2026-11-28T21:53:49Z",
- "stale_after": "2026-11-29T00:53:49Z",
+ "source_generated_at": "2026-11-29T03:18:42Z",
+ "mirrored_at": "2026-11-29T03:18:42Z",
+ "stale_after": "2026-11-29T06:18:42Z",
  "timezone": "Africa/Cairo",
  "total_published": 31,
- "total_upcoming": 6,
- "total_archive": 25,
+ "total_upcoming": 5,
+ "total_archive": 26,
  "returned_count": 31,
  "source_pages": 1,
  "source_pages_read": 1,
  "pagination_complete": true,
- "records_sha256": "0e297533cbfb0829bfbccdd483e5c60f41bb9c044275b7a1b691adb055986569",
+ "records_sha256": "d9a55b48000530c8a00c94c2ca8c9a5f8478f35f2cf8dee2cd3847c0770af0fd",
  "events_page": "https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/",
  "calendar_page": "https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/",
  "event_ids": [
@@ -359,8 +359,8 @@
    "listing": "external",
    "url": "https://thesalonculture.com/salon-event/%d9%85%d8%b9%d8%b1%d8%b6-%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d8%b7%d9%81%d9%84-%d8%a8%d8%a3%d8%b4%d9%85%d9%88%d9%86/",
    "last_modified": "2026-11-28T09:56:27Z",
-   "status": "started",
-   "status_label": "الفعالية اليوم — لم يُعلن موعد انتهائها",
+   "status": "ended",
+   "status_label": "فعالية منتهية",
    "cancelled": false,
    "postponed": false
   },
@@ -1020,6 +1020,6 @@
   "marker": "END OF INVENTORY",
   "returned_count": 31,
   "last_event_id": 423,
-  "snapshot_id": "20261128T215349Z-0e297533"
+  "snapshot_id": "20261129T031842Z-d9a55b48"
  }
 }
