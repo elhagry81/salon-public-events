@@ -11,25 +11,25 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: events
 - scope: all
-- snapshot_id: 20261201T111023Z-1e4a8caf
+- snapshot_id: 20261201T174219Z-d9acf3d1
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-12-01T11:10:22Z
-- mirrored_at: 2026-12-01T11:10:23Z
-- stale_after: 2026-12-01T14:10:23Z
+- source_generated_at: 2026-12-01T17:42:19Z
+- mirrored_at: 2026-12-01T17:42:19Z
+- stale_after: 2026-12-01T20:42:19Z
 - timezone: Africa/Cairo
-- total_published: 43
-- total_upcoming: 16
+- total_published: 49
+- total_upcoming: 22
 - total_archive: 27
-- returned_count: 43
+- returned_count: 49
 - source_pages: 1
 - source_pages_read: 1
 - pagination_complete: yes
-- records_sha256: 1e4a8cafe107437fc2e57c884b5ca4f0080152d9631be669ef5a0e5cf5b4e327
+- records_sha256: d9acf3d1db321bcc97ae38d73ed825074ba271a51a00310b7798ce2c7f79c8ad
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
-## Event 1 of 43
+## Event 1 of 49
 
 - id: 405
 - title: مناقشة كتاب The Fayum Landscape
@@ -61,7 +61,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 2 of 43
+## Event 2 of 49
 
 - id: 406
 - title: ورشة الكتابة الإبداعية للمبتدئين مع فاطمة الزهراء
@@ -93,7 +93,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 3 of 43
+## Event 3 of 49
 
 - id: 407
 - title: حفل توقيع ومناقشة رواية «هاتف الوداعات الأخيرة»
@@ -125,7 +125,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 4 of 43
+## Event 4 of 49
 
 - id: 404
 - title: مناقشة كتاب الشهر: «قارئ الجثث»
@@ -157,7 +157,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 5 of 43
+## Event 5 of 49
 
 - id: 408
 - title: ما وراء الغلاف — حوار حول أعمال نوارة نجم
@@ -189,7 +189,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 6 of 43
+## Event 6 of 49
 
 - id: 422
 - title: طه حسين — إحياء إرثه الأدبي والفلسفي
@@ -221,7 +221,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 7 of 43
+## Event 7 of 49
 
 - id: 409
 - title: حفل توقيع ومناقشة رواية «ذاكرة لا تكفي للنسيان»
@@ -253,7 +253,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 8 of 43
+## Event 8 of 49
 
 - id: 556
 - title: حفل إطلاق المجموعة القصصية «محكمة الوحي الإلهي»
@@ -285,7 +285,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 9 of 43
+## Event 9 of 49
 
 - id: 410
 - title: حفل توقيع ومناقشة كتاب «تأملات في حكمة الأجداد»
@@ -317,7 +317,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 10 of 43
+## Event 10 of 49
 
 - id: 580
 - title: معرض كتاب الطفل بأشمون
@@ -349,7 +349,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 11 of 43
+## Event 11 of 49
 
 - id: 411
 - title: نادي الكتاب العربي «لقاء» — مناقشة «تخفيف أحمال»
@@ -381,7 +381,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 12 of 43
+## Event 12 of 49
 
 - id: 412
 - title: حفل إطلاق وتوقيع رواية «النبي الصغير»
@@ -413,7 +413,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 13 of 43
+## Event 13 of 49
 
 - id: 574
 - title: كتاب الشهر — مناقشة «كنّا هنا»
@@ -445,7 +445,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 14 of 43
+## Event 14 of 49
 
 - id: 557
 - title: جلسة حكي للأطفال: «Tales of Ancient Egypt» مع سام أيمن
@@ -477,7 +477,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 15 of 43
+## Event 15 of 49
 
 - id: 413
 - title: حكي قصة كتاب «كلمة واحدة سحرية» مع مادونا وديع
@@ -509,7 +509,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 16 of 43
+## Event 16 of 49
 
 - id: 558
 - title: حكي قصص للأطفال مع ساندرا سوريال — Storytime Adventures
@@ -541,7 +541,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 17 of 43
+## Event 17 of 49
 
 - id: 559
 - title: حفل توقيع ومناقشة «Café Riche» — ميسون صقر
@@ -573,7 +573,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 18 of 43
+## Event 18 of 49
 
 - id: 414
 - title: مناقشة كتاب Yesteryear
@@ -605,7 +605,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 19 of 43
+## Event 19 of 49
 
 - id: 560
 - title: أمسية أدبية لرواية «أعرف جبلًا ينتظرني» — شعلة رضا زاده
@@ -637,7 +637,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 20 of 43
+## Event 20 of 49
 
 - id: 415
 - title: مناقشة رواية Klara and the Sun
@@ -669,7 +669,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 21 of 43
+## Event 21 of 49
 
 - id: 561
 - title: نادي كتاب طلال فيصل — مناقشة رواية «أن تكون عباس العبد»
@@ -701,7 +701,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 22 of 43
+## Event 22 of 49
 
 - id: 416
 - title: لقاء نادي الكتاب — Cairo Social Club
@@ -733,7 +733,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 23 of 43
+## Event 23 of 49
 
 - id: 417
 - title: مناقشة كتاب شهر نوفمبر «فن الحرب»
@@ -765,7 +765,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 24 of 43
+## Event 24 of 49
 
 - id: 418
 - title: نادي الكتاب الإنجليزي — Pride and Prejudice
@@ -797,7 +797,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 25 of 43
+## Event 25 of 49
 
 - id: 420
 - title: معرض كتب الكريسماس في مكتبة الجامعة الأمريكية (28 نوفمبر – 3 ديسمبر)
@@ -829,7 +829,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 26 of 43
+## Event 26 of 49
 
 - id: 419
 - title: حكي قصة «يوستفندي مهدي» مع سلمى البنا
@@ -861,7 +861,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 27 of 43
+## Event 27 of 49
 
 - id: 578
 - title: مناقشة رواية The Housemaid
@@ -893,7 +893,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 28 of 43
+## Event 28 of 49
 
 - id: 579
 - title: ورشة مقدمة إلى عالم النشر مع سام أيمن
@@ -925,7 +925,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 29 of 43
+## Event 29 of 49
 
 - id: 581
 - title: إطلاق وتوقيع كتاب The Doll House
@@ -957,7 +957,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 30 of 43
+## Event 30 of 49
 
 - id: 582
 - title: مغامرات حكي — ابن الهيثم: الرجل الذي اكتشف كيف نرى
@@ -989,7 +989,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 31 of 43
+## Event 31 of 49
 
 - id: 583
 - title: جلسة حكي The Cat in the Hat — 4 ديسمبر
@@ -1021,7 +1021,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 32 of 43
+## Event 32 of 49
 
 - id: 584
 - title: حكي قصة كتاب الشبورة مع يوسف ويلسون
@@ -1053,7 +1053,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 33 of 43
+## Event 33 of 49
 
 - id: 585
 - title: مناقشة كتاب أم كلثوم وسنوات المجهود الحربي
@@ -1085,7 +1085,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 34 of 43
+## Event 34 of 49
 
 - id: 586
 - title: حفل توقيع ونقاش كتاب سعيد تحسين: الفنان والإنسان
@@ -1117,7 +1117,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 35 of 43
+## Event 35 of 49
 
 - id: 572
 - title: مناقشة وتوقيع كتاب «حياة أمنحتب ابن حابو وإرثه» — Aidan Dodson
@@ -1149,7 +1149,39 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 36 of 43
+## Event 36 of 49
+
+- id: 595
+- title: لقاءات «أجمل ما قرأت» — 8 ديسمبر
+- event_type: جلسة قراءة
+- book_title: (not published)
+- start_date: 2026-12-08
+- start_time: 12:30
+- start_datetime: 2026-12-08T12:30:00+02:00
+- end_date: (not published)
+- end_time: (not published)
+- end_datetime: (not published)
+- is_multi_day: no
+- timezone: Africa/Cairo
+- attendance: حضوري
+- city: الإسكندرية
+- venue: مركز جمال عبد الناصر الثقافي – 12 شارع قنواتي، باكوس، الإسكندرية
+- organizer: مركز جمال عبد الناصر الثقافي (صندوق التنمية الثقافية)
+- guest_moderator: (not published)
+- price: (not published)
+- registration_url: (not published)
+- source_url: https://www.cdf.gov.eg/?q=node/26651
+- description: لقاء «أجمل ما قرأت» بإشراف د. سامية صادق في مركز جمال عبد الناصر الثقافي بالإسكندرية، ضمن برنامج اللقاءات الأسبوعية المُدرج في تقويم صندوق التنمية الثقافية.
+- details: لقاء «أجمل ما قرأت» بإشراف د. سامية صادق في مركز جمال عبد الناصر الثقافي بالإسكندرية، ضمن برنامج اللقاءات الأسبوعية المُدرج في تقويم صندوق التنمية الثقافية. لم يُعلن موعد الانتهاء، ولم تُعلن رسوم أو طريقة تسجيل أو فئة عمرية. كل لقاء أسبوعي مُدرج كفعالية مستقلة. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: مركز جمال عبد الناصر الثقافي (صندوق التنمية الثقافية). صفحة الفعالية لدى صندوق التنمية الثقافية: https://www.cdf.gov.eg/?q=node/26651 بيانات التواصل الرسمية للمركز: https://www.gcc.gov.eg/?q=content/للإتصال آخر تحقق من المصدر الرسمي: 1 ديسمبر 2026.
+- listing: external
+- url: https://thesalonculture.com/salon-event/%d9%84%d9%82%d8%a7%d8%a1%d8%a7%d8%aa-%d8%a3%d8%ac%d9%85%d9%84-%d9%85%d8%a7-%d9%82%d8%b1%d8%a3%d8%aa-8-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
+- last_modified: 2026-12-01T17:39:12Z
+- status: upcoming
+- status_label: فعالية قادمة
+- cancelled: no
+- postponed: no
+
+## Event 37 of 49
 
 - id: 587
 - title: لقاء مع مؤلفة كتاب Focus Like A Dentist
@@ -1181,7 +1213,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 37 of 43
+## Event 38 of 49
 
 - id: 421
 - title: حفل جائزة نجيب محفوظ للأدب 2026
@@ -1213,7 +1245,39 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 38 of 43
+## Event 39 of 49
+
+- id: 594
+- title: مغامرات حكي كتاب «ونس» مع سماء أيمن
+- event_type: جلسة قراءة
+- book_title: «ونس»
+- start_date: 2026-12-11
+- start_time: 09:30
+- start_datetime: 2026-12-11T09:30:00+02:00
+- end_date: (not published)
+- end_time: 11:00
+- end_datetime: 2026-12-11T11:00:00+02:00
+- is_multi_day: no
+- timezone: Africa/Cairo
+- attendance: حضوري
+- city: الجونة
+- venue: ديوان الجونة (Diwan Gouna) – الجونة، البحر الأحمر
+- organizer: Diwan Kids بالتعاون مع El Gouna Photo Week
+- guest_moderator: (not published)
+- price: (not published)
+- registration_url: (not published)
+- source_url: https://diwanegypt.com/event/storytime-adventures-ونس/
+- description: جلسة حكي للأطفال من سن 7 سنوات لكتاب «ونس» مع سماء أيمن في ديوان الجونة، ضمن Gouna Photo Week بالتعاون مع ديوان.
+- details: جلسة حكي للأطفال من سن 7 سنوات لكتاب «ونس» مع سماء أيمن في ديوان الجونة، ضمن Gouna Photo Week بالتعاون مع ديوان. لم تُعلن رسوم أو طريقة تسجيل. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: Diwan Kids بالتعاون مع El Gouna Photo Week. صفحة الفعالية لدى ديوان: https://diwanegypt.com/event/storytime-adventures-ونس/ الملصق الرسمي لدى ديوان: https://diwanegypt.com/wp-content/uploads/2026/11/مغامرات-حكي.jpg-ديسمبر.jpg-website.jpg آخر تحقق من المصدر الرسمي: 1 ديسمبر 2026.
+- listing: external
+- url: https://thesalonculture.com/salon-event/%d9%85%d8%ba%d8%a7%d9%85%d8%b1%d8%a7%d8%aa-%d8%ad%d9%83%d9%8a-%d9%83%d8%aa%d8%a7%d8%a8-%d9%88%d9%86%d8%b3-%d9%85%d8%b9-%d8%b3%d9%85%d8%a7%d8%a1-%d8%a3%d9%8a%d9%85%d9%86/
+- last_modified: 2026-12-01T17:39:12Z
+- status: upcoming
+- status_label: فعالية قادمة
+- cancelled: no
+- postponed: no
+
+## Event 40 of 49
 
 - id: 588
 - title: ألاعيب كتابة
@@ -1245,7 +1309,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 39 of 43
+## Event 41 of 49
 
 - id: 589
 - title: ورشة الكتابة الإبداعية وصناعة الزينز
@@ -1277,7 +1341,71 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 40 of 43
+## Event 42 of 49
+
+- id: 599
+- title: ملتقى وورشة بيت الشعر العربي
+- event_type: ورشة كتابة
+- book_title: (not published)
+- start_date: 2026-12-12
+- start_time: 17:00
+- start_datetime: 2026-12-12T17:00:00+02:00
+- end_date: (not published)
+- end_time: (not published)
+- end_datetime: (not published)
+- is_multi_day: no
+- timezone: Africa/Cairo
+- attendance: حضوري
+- city: القاهرة
+- venue: بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة
+- organizer: بيت الشعر العربي
+- guest_moderator: (not published)
+- price: (not published)
+- registration_url: (not published)
+- source_url: https://www.cdf.gov.eg/?q=node/26614
+- description: ملتقى وورشة بيت الشعر العربي لمناقشة الأعمال الشعرية الجديدة ولاستقبال تجارب الشعراء الشباب، في بيت الشعر العربي بمنزل الست وسيلة خلف الجامع الأزهر.
+- details: ملتقى وورشة بيت الشعر العربي لمناقشة الأعمال الشعرية الجديدة ولاستقبال تجارب الشعراء الشباب، في بيت الشعر العربي بمنزل الست وسيلة خلف الجامع الأزهر. الموعد: السبت 12 ديسمبر 2026 في الخامسة مساءً. لم يُعلن موعد الانتهاء، ولم تُعلن رسوم أو طريقة تسجيل. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: بيت الشعر العربي. صفحة الفعالية لدى صندوق التنمية الثقافية: https://www.cdf.gov.eg/?q=node/26614 آخر تحقق من المصدر الرسمي: 1 ديسمبر 2026.
+- listing: external
+- url: https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a/
+- last_modified: 2026-12-01T17:39:13Z
+- status: upcoming
+- status_label: فعالية قادمة
+- cancelled: no
+- postponed: no
+
+## Event 43 of 49
+
+- id: 596
+- title: لقاءات «أجمل ما قرأت» — 15 ديسمبر
+- event_type: جلسة قراءة
+- book_title: (not published)
+- start_date: 2026-12-15
+- start_time: 12:30
+- start_datetime: 2026-12-15T12:30:00+02:00
+- end_date: (not published)
+- end_time: (not published)
+- end_datetime: (not published)
+- is_multi_day: no
+- timezone: Africa/Cairo
+- attendance: حضوري
+- city: الإسكندرية
+- venue: مركز جمال عبد الناصر الثقافي – 12 شارع قنواتي، باكوس، الإسكندرية
+- organizer: مركز جمال عبد الناصر الثقافي (صندوق التنمية الثقافية)
+- guest_moderator: (not published)
+- price: (not published)
+- registration_url: (not published)
+- source_url: https://www.cdf.gov.eg/?q=node/26651
+- description: لقاء «أجمل ما قرأت» بإشراف د. سامية صادق في مركز جمال عبد الناصر الثقافي بالإسكندرية، ضمن برنامج اللقاءات الأسبوعية المُدرج في تقويم صندوق التنمية الثقافية.
+- details: لقاء «أجمل ما قرأت» بإشراف د. سامية صادق في مركز جمال عبد الناصر الثقافي بالإسكندرية، ضمن برنامج اللقاءات الأسبوعية المُدرج في تقويم صندوق التنمية الثقافية. لم يُعلن موعد الانتهاء، ولم تُعلن رسوم أو طريقة تسجيل أو فئة عمرية. كل لقاء أسبوعي مُدرج كفعالية مستقلة. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: مركز جمال عبد الناصر الثقافي (صندوق التنمية الثقافية). صفحة الفعالية لدى صندوق التنمية الثقافية: https://www.cdf.gov.eg/?q=node/26651 بيانات التواصل الرسمية للمركز: https://www.gcc.gov.eg/?q=content/للإتصال آخر تحقق من المصدر الرسمي: 1 ديسمبر 2026.
+- listing: external
+- url: https://thesalonculture.com/salon-event/%d9%84%d9%82%d8%a7%d8%a1%d8%a7%d8%aa-%d8%a3%d8%ac%d9%85%d9%84-%d9%85%d8%a7-%d9%82%d8%b1%d8%a3%d8%aa-15-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
+- last_modified: 2026-12-01T17:39:12Z
+- status: upcoming
+- status_label: فعالية قادمة
+- cancelled: no
+- postponed: no
+
+## Event 44 of 49
 
 - id: 590
 - title: مغامرات حكي قصة الأختين هنا وشفا
@@ -1309,7 +1437,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 41 of 43
+## Event 45 of 49
 
 - id: 591
 - title: جلسة حكي The Cat in the Hat — 18 ديسمبر
@@ -1341,7 +1469,39 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 42 of 43
+## Event 46 of 49
+
+- id: 597
+- title: لقاءات «أجمل ما قرأت» — 22 ديسمبر
+- event_type: جلسة قراءة
+- book_title: (not published)
+- start_date: 2026-12-22
+- start_time: 12:30
+- start_datetime: 2026-12-22T12:30:00+02:00
+- end_date: (not published)
+- end_time: (not published)
+- end_datetime: (not published)
+- is_multi_day: no
+- timezone: Africa/Cairo
+- attendance: حضوري
+- city: الإسكندرية
+- venue: مركز جمال عبد الناصر الثقافي – 12 شارع قنواتي، باكوس، الإسكندرية
+- organizer: مركز جمال عبد الناصر الثقافي (صندوق التنمية الثقافية)
+- guest_moderator: (not published)
+- price: (not published)
+- registration_url: (not published)
+- source_url: https://www.cdf.gov.eg/?q=node/26651
+- description: لقاء «أجمل ما قرأت» بإشراف د. سامية صادق في مركز جمال عبد الناصر الثقافي بالإسكندرية، ضمن برنامج اللقاءات الأسبوعية المُدرج في تقويم صندوق التنمية الثقافية.
+- details: لقاء «أجمل ما قرأت» بإشراف د. سامية صادق في مركز جمال عبد الناصر الثقافي بالإسكندرية، ضمن برنامج اللقاءات الأسبوعية المُدرج في تقويم صندوق التنمية الثقافية. لم يُعلن موعد الانتهاء، ولم تُعلن رسوم أو طريقة تسجيل أو فئة عمرية. كل لقاء أسبوعي مُدرج كفعالية مستقلة. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: مركز جمال عبد الناصر الثقافي (صندوق التنمية الثقافية). صفحة الفعالية لدى صندوق التنمية الثقافية: https://www.cdf.gov.eg/?q=node/26651 بيانات التواصل الرسمية للمركز: https://www.gcc.gov.eg/?q=content/للإتصال آخر تحقق من المصدر الرسمي: 1 ديسمبر 2026.
+- listing: external
+- url: https://thesalonculture.com/salon-event/%d9%84%d9%82%d8%a7%d8%a1%d8%a7%d8%aa-%d8%a3%d8%ac%d9%85%d9%84-%d9%85%d8%a7-%d9%82%d8%b1%d8%a3%d8%aa-22-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
+- last_modified: 2026-12-01T17:39:12Z
+- status: upcoming
+- status_label: فعالية قادمة
+- cancelled: no
+- postponed: no
+
+## Event 47 of 49
 
 - id: 592
 - title: حفل توقيع ونقاش كتاب غواية
@@ -1373,7 +1533,39 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 43 of 43
+## Event 48 of 49
+
+- id: 598
+- title: لقاءات «أجمل ما قرأت» — 29 ديسمبر
+- event_type: جلسة قراءة
+- book_title: (not published)
+- start_date: 2026-12-29
+- start_time: 12:30
+- start_datetime: 2026-12-29T12:30:00+02:00
+- end_date: (not published)
+- end_time: (not published)
+- end_datetime: (not published)
+- is_multi_day: no
+- timezone: Africa/Cairo
+- attendance: حضوري
+- city: الإسكندرية
+- venue: مركز جمال عبد الناصر الثقافي – 12 شارع قنواتي، باكوس، الإسكندرية
+- organizer: مركز جمال عبد الناصر الثقافي (صندوق التنمية الثقافية)
+- guest_moderator: (not published)
+- price: (not published)
+- registration_url: (not published)
+- source_url: https://www.cdf.gov.eg/?q=node/26651
+- description: لقاء «أجمل ما قرأت» بإشراف د. سامية صادق في مركز جمال عبد الناصر الثقافي بالإسكندرية، ضمن برنامج اللقاءات الأسبوعية المُدرج في تقويم صندوق التنمية الثقافية.
+- details: لقاء «أجمل ما قرأت» بإشراف د. سامية صادق في مركز جمال عبد الناصر الثقافي بالإسكندرية، ضمن برنامج اللقاءات الأسبوعية المُدرج في تقويم صندوق التنمية الثقافية. لم يُعلن موعد الانتهاء، ولم تُعلن رسوم أو طريقة تسجيل أو فئة عمرية. كل لقاء أسبوعي مُدرج كفعالية مستقلة. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: مركز جمال عبد الناصر الثقافي (صندوق التنمية الثقافية). صفحة الفعالية لدى صندوق التنمية الثقافية: https://www.cdf.gov.eg/?q=node/26651 بيانات التواصل الرسمية للمركز: https://www.gcc.gov.eg/?q=content/للإتصال آخر تحقق من المصدر الرسمي: 1 ديسمبر 2026.
+- listing: external
+- url: https://thesalonculture.com/salon-event/%d9%84%d9%82%d8%a7%d8%a1%d8%a7%d8%aa-%d8%a3%d8%ac%d9%85%d9%84-%d9%85%d8%a7-%d9%82%d8%b1%d8%a3%d8%aa-29-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
+- last_modified: 2026-12-01T17:39:12Z
+- status: upcoming
+- status_label: فعالية قادمة
+- cancelled: no
+- postponed: no
+
+## Event 49 of 49
 
 - id: 423
 - title: معرض القاهرة الدولي للكتاب — الدورة 58
@@ -1408,6 +1600,6 @@ Status describes the moment source_generated_at. Times are Cairo time.
 ## END OF INVENTORY
 
 - marker: END OF INVENTORY
-- returned_count: 43
+- returned_count: 49
 - last_event_id: 423
-- snapshot_id: 20261201T111023Z-1e4a8caf
+- snapshot_id: 20261201T174219Z-d9acf3d1
