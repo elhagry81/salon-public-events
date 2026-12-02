@@ -11,21 +11,21 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: events
 - scope: all
-- snapshot_id: 20261202T002553Z-b6cc5768
+- snapshot_id: 20261202T220529Z-7b37f1c9
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-12-02T00:25:52Z
-- mirrored_at: 2026-12-02T00:25:53Z
-- stale_after: 2026-12-02T03:25:53Z
+- source_generated_at: 2026-12-02T22:05:28Z
+- mirrored_at: 2026-12-02T22:05:29Z
+- stale_after: 2026-12-03T01:05:29Z
 - timezone: Africa/Cairo
 - total_published: 59
-- total_upcoming: 32
-- total_archive: 27
+- total_upcoming: 31
+- total_archive: 28
 - returned_count: 59
 - source_pages: 1
 - source_pages_read: 1
 - pagination_complete: yes
-- records_sha256: b6cc57685b1ed885e09b8f2f922ad6f33e75adf5ccdfb23e2b65b66dfdc95502
+- records_sha256: 7b37f1c9f130f0e7ff5ca7fb62fa91dd4deffe71edef5906e473db9b7c307f34
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
@@ -952,8 +952,8 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - listing: external
 - url: https://thesalonculture.com/salon-event/%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d9%88%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d9%83%d8%aa%d8%a7%d8%a8-the-doll-house/
 - last_modified: 2026-12-01T11:07:27Z
-- status: upcoming
-- status_label: فعالية قادمة
+- status: ended
+- status_label: فعالية منتهية
 - cancelled: no
 - postponed: no
 
@@ -1922,4 +1922,4 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - marker: END OF INVENTORY
 - returned_count: 59
 - last_event_id: 423
-- snapshot_id: 20261202T002553Z-b6cc5768
+- snapshot_id: 20261202T220529Z-7b37f1c9

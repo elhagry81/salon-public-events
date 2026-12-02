@@ -6,14 +6,14 @@ The website is the authority. This repository holds only what visitors can alrea
 ## Snapshot
 
 - schema_version: 1.0
-- snapshot_id: 20261202T002553Z-b6cc5768
+- snapshot_id: 20261202T220529Z-7b37f1c9
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
-- source_generated_at: 2026-12-02T00:25:52Z
-- mirrored_at: 2026-12-02T00:25:53Z
-- stale_after: 2026-12-02T03:25:53Z
+- source_generated_at: 2026-12-02T22:05:28Z
+- mirrored_at: 2026-12-02T22:05:29Z
+- stale_after: 2026-12-03T01:05:29Z
 - total_published: 59
-- total_upcoming: 32
-- total_archive: 27
+- total_upcoming: 31
+- total_archive: 28
 - returned_count: 59
 - pagination_complete: yes
 
@@ -43,7 +43,6 @@ The list below is a short form. The files above hold every public field of every
 ## Upcoming and current events
 
 - ID 420 | 2026-11-28 10:00 to 2026-12-03 until 19:00 | ongoing | معرض كتب الكريسماس في مكتبة الجامعة الأمريكية (28 نوفمبر – 3 ديسمبر) | مكتبة الجامعة الأمريكية بالقاهرة (AUC Bookstore) – ميدان التحرير | AUC Bookstore / دار نشر الجامعة الأمريكية بالقاهرة (AUC Press) | https://thesalonculture.com/salon-event/%d9%85%d8%b9%d8%b1%d8%b6-%d9%83%d8%aa%d8%a8-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d8%b3%d9%85%d8%a7%d8%b3-%d9%81%d9%8a-%d9%85%d9%83%d8%aa%d8%a8%d8%a9-%d8%a7%d9%84%d8%ac%d8%a7%d9%85%d8%b9%d8%a9-%d8%a7%d9%84/
-- ID 581 | 2026-12-02 18:00 | upcoming | إطلاق وتوقيع كتاب The Doll House | مكتبة ببليوتك – أركان بلازا، مبنى 10، الدور الثاني، الشيخ زايد | مكتبة ببليوتك (Bibliothek) | https://thesalonculture.com/salon-event/%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d9%88%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d9%83%d8%aa%d8%a7%d8%a8-the-doll-house/
 - ID 582 | 2026-12-04 09:30 to 11:00 | upcoming | مغامرات حكي — ابن الهيثم: الرجل الذي اكتشف كيف نرى | ديوان الجونة (Diwan Gouna) – الجونة، البحر الأحمر | ديوان بالتعاون مع Gouna Photo Week | https://thesalonculture.com/salon-event/%d9%85%d8%ba%d8%a7%d9%85%d8%b1%d8%a7%d8%aa-%d8%ad%d9%83%d9%8a-%d8%a7%d8%a8%d9%86-%d8%a7%d9%84%d9%87%d9%8a%d8%ab%d9%85-%d8%a7%d9%84%d8%b1%d8%ac%d9%84-%d8%a7%d9%84%d8%b0%d9%8a-%d8%a7%d9%83/
 - ID 583 | 2026-12-04 14:30 to 16:00 | upcoming | جلسة حكي The Cat in the Hat — 4 ديسمبر | ديوان Majarrah – Block 12، محور 26 يوليو، الشيخ زايد | ديوان بالتعاون مع Bookly Ever After | https://thesalonculture.com/salon-event/%d8%ac%d9%84%d8%b3%d8%a9-%d8%ad%d9%83%d9%8a-the-cat-in-the-hat-4-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
 - ID 584 | 2026-12-05 13:00 to 14:00 | upcoming | حكي قصة كتاب الشبورة مع يوسف ويلسون | ديوان هليوبوليس – 105 شارع أبو بكر الصديق، مصر الجديدة | ديوان | https://thesalonculture.com/salon-event/%d8%ad%d9%83%d9%8a-%d9%82%d8%b5%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d8%b4%d8%a8%d9%88%d8%b1%d8%a9-%d9%85%d8%b9-%d9%8a%d9%88%d8%b3%d9%81-%d9%88%d9%8a%d9%84%d8%b3%d9%88%d9%86/
@@ -104,8 +103,9 @@ The list below is a short form. The files above hold every public field of every
 - ID 419 | 2026-11-28 13:00 to 14:00 | ended | حكي قصة «يوستفندي مهدي» مع سلمى البنا | ديوان الزمالك – 159 شارع 26 يوليو، الزمالك | ديوان | https://thesalonculture.com/salon-event/%d8%ad%d9%83%d9%8a-%d9%82%d8%b5%d8%a9-%d9%8a%d9%88%d8%b3%d8%aa%d9%81%d9%86%d8%af%d9%8a-%d9%85%d9%87%d8%af%d9%8a-%d9%85%d8%b9-%d8%b3%d9%84%d9%85%d9%89-%d8%a7%d9%84%d8%a8%d9%86%d8%a7/
 - ID 578 | 2026-11-28 19:00 to 21:00 | ended | مناقشة رواية The Housemaid | ديوان سيتي سنتر الإسكندرية – GA19، سيتي سنتر الإسكندرية | نادي كتاب إشراقة بالتعاون مع ديوان | https://thesalonculture.com/salon-event/%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-the-housemaid/
 - ID 579 | 2026-11-29 10:30 to 12:30 | ended | ورشة مقدمة إلى عالم النشر مع سام أيمن | ديوان الجونة (Diwan Gouna) – الجونة، البحر الأحمر | ديوان | https://thesalonculture.com/salon-event/%d9%88%d8%b1%d8%b4%d8%a9-%d9%85%d9%82%d8%af%d9%85%d8%a9-%d8%a5%d9%84%d9%89-%d8%b9%d8%a7%d9%84%d9%85-%d8%a7%d9%84%d9%86%d8%b4%d8%b1-%d9%85%d8%b9-%d8%b3%d8%a7%d9%85-%d8%a3%d9%8a%d9%85%d9%86/
+- ID 581 | 2026-12-02 18:00 | ended | إطلاق وتوقيع كتاب The Doll House | مكتبة ببليوتك – أركان بلازا، مبنى 10، الدور الثاني، الشيخ زايد | مكتبة ببليوتك (Bibliothek) | https://thesalonculture.com/salon-event/%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d9%88%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d9%83%d8%aa%d8%a7%d8%a8-the-doll-house/
 
 ## END OF INVENTORY
 
 - returned_count: 59
-- snapshot_id: 20261202T002553Z-b6cc5768
+- snapshot_id: 20261202T220529Z-7b37f1c9

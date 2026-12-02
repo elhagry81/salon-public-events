@@ -11,25 +11,25 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: upcoming-events
 - scope: upcoming
-- snapshot_id: 20261202T002553Z-b6cc5768
+- snapshot_id: 20261202T220529Z-7b37f1c9
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-12-02T00:25:52Z
-- mirrored_at: 2026-12-02T00:25:53Z
-- stale_after: 2026-12-02T03:25:53Z
+- source_generated_at: 2026-12-02T22:05:28Z
+- mirrored_at: 2026-12-02T22:05:29Z
+- stale_after: 2026-12-03T01:05:29Z
 - timezone: Africa/Cairo
 - total_published: 59
-- total_upcoming: 32
-- total_archive: 27
-- returned_count: 32
+- total_upcoming: 31
+- total_archive: 28
+- returned_count: 31
 - source_pages: 1
 - source_pages_read: 1
 - pagination_complete: yes
-- records_sha256: 4128647b87bf276312dafbcd48a0f936e4ea8c9d06abbf3da95dc97f88f857cc
+- records_sha256: 187af94d63462f363fe7a8cd71500c96556cf8609d57f1439ba9b7604011e744
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
-## Event 1 of 32
+## Event 1 of 31
 
 - id: 420
 - title: معرض كتب الكريسماس في مكتبة الجامعة الأمريكية (28 نوفمبر – 3 ديسمبر)
@@ -61,39 +61,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 2 of 32
-
-- id: 581
-- title: إطلاق وتوقيع كتاب The Doll House
-- event_type: حفل توقيع
-- book_title: «The Doll House» — K. Ramses
-- start_date: 2026-12-02
-- start_time: 18:00
-- start_datetime: 2026-12-02T18:00:00+02:00
-- end_date: (not published)
-- end_time: (not published)
-- end_datetime: (not published)
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: الشيخ زايد
-- venue: مكتبة ببليوتك – أركان بلازا، مبنى 10، الدور الثاني، الشيخ زايد
-- organizer: مكتبة ببليوتك (Bibliothek)
-- guest_moderator: (not published)
-- price: (not published)
-- registration_url: (not published)
-- source_url: https://bibliothek-eg.com/ar/blogs/art-exhibitions-cairo-literary-events/book-signing-10
-- description: إطلاق وتوقيع كتاب «The Doll House» للكاتب K. Ramses في مكتبة ببليوتك بالشيخ زايد: أمسية للتعرّف على الكتاب ولقاء المؤلف والحصول على نسخة موقّعة.
-- details: إطلاق وتوقيع كتاب «The Doll House» للكاتب K. Ramses في مكتبة ببليوتك بالشيخ زايد: أمسية للتعرّف على الكتاب ولقاء المؤلف والحصول على نسخة موقّعة. الموعد: الأربعاء 2 ديسمبر 2026 في السادسة مساءً. لم يُعلن موعد الانتهاء، ولم تُعلن رسوم أو طريقة تسجيل. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: مكتبة ببليوتك (Bibliothek). صفحة الفعالية لدى ببليوتك: https://bibliothek-eg.com/ar/blogs/art-exhibitions-cairo-literary-events/book-signing-10 آخر تحقق من المصدر الرسمي: 1 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d9%88%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d9%83%d8%aa%d8%a7%d8%a8-the-doll-house/
-- last_modified: 2026-12-01T11:07:27Z
-- status: upcoming
-- status_label: فعالية قادمة
-- cancelled: no
-- postponed: no
-
-## Event 3 of 32
+## Event 2 of 31
 
 - id: 582
 - title: مغامرات حكي — ابن الهيثم: الرجل الذي اكتشف كيف نرى
@@ -125,7 +93,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 4 of 32
+## Event 3 of 31
 
 - id: 583
 - title: جلسة حكي The Cat in the Hat — 4 ديسمبر
@@ -157,7 +125,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 5 of 32
+## Event 4 of 31
 
 - id: 584
 - title: حكي قصة كتاب الشبورة مع يوسف ويلسون
@@ -189,7 +157,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 6 of 32
+## Event 5 of 31
 
 - id: 600
 - title: ملتقى وورشة بيت الشعر العربي — 5 ديسمبر
@@ -221,7 +189,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 7 of 32
+## Event 6 of 31
 
 - id: 585
 - title: مناقشة كتاب أم كلثوم وسنوات المجهود الحربي
@@ -253,7 +221,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 8 of 32
+## Event 7 of 31
 
 - id: 601
 - title: ملتقى وورشة بيت الشعر العربي — 6 ديسمبر
@@ -285,7 +253,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 9 of 32
+## Event 8 of 31
 
 - id: 586
 - title: حفل توقيع ونقاش كتاب سعيد تحسين: الفنان والإنسان
@@ -317,7 +285,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 10 of 32
+## Event 9 of 31
 
 - id: 572
 - title: مناقشة وتوقيع كتاب «حياة أمنحتب ابن حابو وإرثه» — Aidan Dodson
@@ -349,7 +317,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 11 of 32
+## Event 10 of 31
 
 - id: 606
 - title: منتدى بيت الشعر العربي: مناقشة ديوان «والخطوة ليها عيون»
@@ -381,7 +349,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 12 of 32
+## Event 11 of 31
 
 - id: 595
 - title: لقاءات «أجمل ما قرأت» — 8 ديسمبر
@@ -413,7 +381,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 13 of 32
+## Event 12 of 31
 
 - id: 587
 - title: لقاء مع مؤلفة كتاب Focus Like A Dentist
@@ -445,7 +413,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 14 of 32
+## Event 13 of 31
 
 - id: 421
 - title: حفل جائزة نجيب محفوظ للأدب 2026
@@ -477,7 +445,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 15 of 32
+## Event 14 of 31
 
 - id: 594
 - title: مغامرات حكي كتاب «ونس» مع سماء أيمن
@@ -509,7 +477,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 16 of 32
+## Event 15 of 31
 
 - id: 588
 - title: ألاعيب كتابة
@@ -541,7 +509,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 17 of 32
+## Event 16 of 31
 
 - id: 589
 - title: ورشة الكتابة الإبداعية وصناعة الزينز
@@ -573,7 +541,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 18 of 32
+## Event 17 of 31
 
 - id: 599
 - title: ملتقى وورشة بيت الشعر العربي
@@ -605,7 +573,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 19 of 32
+## Event 18 of 31
 
 - id: 602
 - title: ملتقى وورشة بيت الشعر العربي — 13 ديسمبر
@@ -637,7 +605,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 20 of 32
+## Event 19 of 31
 
 - id: 607
 - title: منتدى بيت الشعر العربي: مناقشة ديوان «يمشون في السماء»
@@ -669,7 +637,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 21 of 32
+## Event 20 of 31
 
 - id: 596
 - title: لقاءات «أجمل ما قرأت» — 15 ديسمبر
@@ -701,7 +669,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 22 of 32
+## Event 21 of 31
 
 - id: 590
 - title: مغامرات حكي قصة الأختين هنا وشفا
@@ -733,7 +701,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 23 of 32
+## Event 22 of 31
 
 - id: 591
 - title: جلسة حكي The Cat in the Hat — 18 ديسمبر
@@ -765,7 +733,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 24 of 32
+## Event 23 of 31
 
 - id: 603
 - title: ملتقى وورشة بيت الشعر العربي — 19 ديسمبر
@@ -797,7 +765,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 25 of 32
+## Event 24 of 31
 
 - id: 604
 - title: ملتقى وورشة بيت الشعر العربي — 20 ديسمبر
@@ -829,7 +797,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 26 of 32
+## Event 25 of 31
 
 - id: 608
 - title: صالون الشاعر أحمد عبد المعطي حجازي: الاحتفال باليوم العالمي للغة العربية
@@ -861,7 +829,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 27 of 32
+## Event 26 of 31
 
 - id: 597
 - title: لقاءات «أجمل ما قرأت» — 22 ديسمبر
@@ -893,7 +861,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 28 of 32
+## Event 27 of 31
 
 - id: 592
 - title: حفل توقيع ونقاش كتاب غواية
@@ -925,7 +893,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 29 of 32
+## Event 28 of 31
 
 - id: 605
 - title: ملتقى وورشة بيت الشعر العربي — 26 ديسمبر
@@ -957,7 +925,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 30 of 32
+## Event 29 of 31
 
 - id: 609
 - title: حلقة القاهرة النقدية: «ناقد ومشروع.. معجب الزهراني»
@@ -989,7 +957,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 31 of 32
+## Event 30 of 31
 
 - id: 598
 - title: لقاءات «أجمل ما قرأت» — 29 ديسمبر
@@ -1021,7 +989,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 32 of 32
+## Event 31 of 31
 
 - id: 423
 - title: معرض القاهرة الدولي للكتاب — الدورة 58
@@ -1056,6 +1024,6 @@ Status describes the moment source_generated_at. Times are Cairo time.
 ## END OF INVENTORY
 
 - marker: END OF INVENTORY
-- returned_count: 32
+- returned_count: 31
 - last_event_id: 423
-- snapshot_id: 20261202T002553Z-b6cc5768
+- snapshot_id: 20261202T220529Z-7b37f1c9
