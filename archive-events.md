@@ -11,25 +11,25 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: archive-events
 - scope: archive
-- snapshot_id: 20261203T215032Z-87dca2b0
+- snapshot_id: 20261204T111758Z-a2ee2e49
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-12-03T21:50:31Z
-- mirrored_at: 2026-12-03T21:50:32Z
-- stale_after: 2026-12-04T00:50:32Z
+- source_generated_at: 2026-12-04T11:17:58Z
+- mirrored_at: 2026-12-04T11:17:58Z
+- stale_after: 2026-12-04T14:17:58Z
 - timezone: Africa/Cairo
 - total_published: 59
-- total_upcoming: 30
-- total_archive: 29
-- returned_count: 29
+- total_upcoming: 29
+- total_archive: 30
+- returned_count: 30
 - source_pages: 1
 - source_pages_read: 1
 - pagination_complete: yes
-- records_sha256: f318970ab197c169fcd7e4cd2304945dc4af0a1c4d689afac1753493c0228dd1
+- records_sha256: 291daee52541f1beb840143d5e40343a03e5732a01620b0170718929897e90b4
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
-## Event 1 of 29
+## Event 1 of 30
 
 - id: 405
 - title: مناقشة كتاب The Fayum Landscape
@@ -61,7 +61,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 2 of 29
+## Event 2 of 30
 
 - id: 406
 - title: ورشة الكتابة الإبداعية للمبتدئين مع فاطمة الزهراء
@@ -93,7 +93,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 3 of 29
+## Event 3 of 30
 
 - id: 407
 - title: حفل توقيع ومناقشة رواية «هاتف الوداعات الأخيرة»
@@ -125,7 +125,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 4 of 29
+## Event 4 of 30
 
 - id: 404
 - title: مناقشة كتاب الشهر: «قارئ الجثث»
@@ -157,7 +157,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 5 of 29
+## Event 5 of 30
 
 - id: 408
 - title: ما وراء الغلاف — حوار حول أعمال نوارة نجم
@@ -189,7 +189,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 6 of 29
+## Event 6 of 30
 
 - id: 422
 - title: طه حسين — إحياء إرثه الأدبي والفلسفي
@@ -221,7 +221,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 7 of 29
+## Event 7 of 30
 
 - id: 409
 - title: حفل توقيع ومناقشة رواية «ذاكرة لا تكفي للنسيان»
@@ -253,7 +253,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 8 of 29
+## Event 8 of 30
 
 - id: 556
 - title: حفل إطلاق المجموعة القصصية «محكمة الوحي الإلهي»
@@ -285,7 +285,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 9 of 29
+## Event 9 of 30
 
 - id: 410
 - title: حفل توقيع ومناقشة كتاب «تأملات في حكمة الأجداد»
@@ -317,7 +317,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 10 of 29
+## Event 10 of 30
 
 - id: 580
 - title: معرض كتاب الطفل بأشمون
@@ -349,7 +349,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 11 of 29
+## Event 11 of 30
 
 - id: 411
 - title: نادي الكتاب العربي «لقاء» — مناقشة «تخفيف أحمال»
@@ -381,7 +381,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 12 of 29
+## Event 12 of 30
 
 - id: 412
 - title: حفل إطلاق وتوقيع رواية «النبي الصغير»
@@ -413,7 +413,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 13 of 29
+## Event 13 of 30
 
 - id: 574
 - title: كتاب الشهر — مناقشة «كنّا هنا»
@@ -445,7 +445,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 14 of 29
+## Event 14 of 30
 
 - id: 557
 - title: جلسة حكي للأطفال: «Tales of Ancient Egypt» مع سام أيمن
@@ -477,7 +477,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 15 of 29
+## Event 15 of 30
 
 - id: 413
 - title: حكي قصة كتاب «كلمة واحدة سحرية» مع مادونا وديع
@@ -509,7 +509,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 16 of 29
+## Event 16 of 30
 
 - id: 558
 - title: حكي قصص للأطفال مع ساندرا سوريال — Storytime Adventures
@@ -541,7 +541,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 17 of 29
+## Event 17 of 30
 
 - id: 559
 - title: حفل توقيع ومناقشة «Café Riche» — ميسون صقر
@@ -573,7 +573,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 18 of 29
+## Event 18 of 30
 
 - id: 414
 - title: مناقشة كتاب Yesteryear
@@ -605,7 +605,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 19 of 29
+## Event 19 of 30
 
 - id: 560
 - title: أمسية أدبية لرواية «أعرف جبلًا ينتظرني» — شعلة رضا زاده
@@ -637,7 +637,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 20 of 29
+## Event 20 of 30
 
 - id: 415
 - title: مناقشة رواية Klara and the Sun
@@ -669,7 +669,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 21 of 29
+## Event 21 of 30
 
 - id: 561
 - title: نادي كتاب طلال فيصل — مناقشة رواية «أن تكون عباس العبد»
@@ -701,7 +701,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 22 of 29
+## Event 22 of 30
 
 - id: 416
 - title: لقاء نادي الكتاب — Cairo Social Club
@@ -733,7 +733,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 23 of 29
+## Event 23 of 30
 
 - id: 417
 - title: مناقشة كتاب شهر نوفمبر «فن الحرب»
@@ -765,7 +765,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 24 of 29
+## Event 24 of 30
 
 - id: 418
 - title: نادي الكتاب الإنجليزي — Pride and Prejudice
@@ -797,7 +797,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 25 of 29
+## Event 25 of 30
 
 - id: 420
 - title: معرض كتب الكريسماس في مكتبة الجامعة الأمريكية (28 نوفمبر – 3 ديسمبر)
@@ -829,7 +829,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 26 of 29
+## Event 26 of 30
 
 - id: 419
 - title: حكي قصة «يوستفندي مهدي» مع سلمى البنا
@@ -861,7 +861,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 27 of 29
+## Event 27 of 30
 
 - id: 578
 - title: مناقشة رواية The Housemaid
@@ -893,7 +893,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 28 of 29
+## Event 28 of 30
 
 - id: 579
 - title: ورشة مقدمة إلى عالم النشر مع سام أيمن
@@ -925,7 +925,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 29 of 29
+## Event 29 of 30
 
 - id: 581
 - title: إطلاق وتوقيع كتاب The Doll House
@@ -957,9 +957,41 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
+## Event 30 of 30
+
+- id: 582
+- title: مغامرات حكي — ابن الهيثم: الرجل الذي اكتشف كيف نرى
+- event_type: جلسة قراءة
+- book_title: «Ibn Al-Haytham: The Man Who Discovered How We See»
+- start_date: 2026-12-04
+- start_time: 09:30
+- start_datetime: 2026-12-04T09:30:00+02:00
+- end_date: (not published)
+- end_time: 11:00
+- end_datetime: 2026-12-04T11:00:00+02:00
+- is_multi_day: no
+- timezone: Africa/Cairo
+- attendance: حضوري
+- city: الجونة
+- venue: ديوان الجونة (Diwan Gouna) – الجونة، البحر الأحمر
+- organizer: ديوان بالتعاون مع Gouna Photo Week
+- guest_moderator: (not published)
+- price: (not published)
+- registration_url: (not published)
+- source_url: https://diwanegypt.com/event/storytime-adventures/
+- description: جلسة حكي للأطفال من سن 7 سنوات في ديوان الجونة، يقدّمها سام أيمن، عن كتاب «Ibn Al-Haytham: The Man Who Discovered How We See» من National Geographic Kids، ضمن Gouna Photo Week بالتعاون مع ديوان.
+- details: جلسة حكي للأطفال من سن 7 سنوات في ديوان الجونة، يقدّمها سام أيمن، عن كتاب «Ibn Al-Haytham: The Man Who Discovered How We See» من National Geographic Kids، ضمن Gouna Photo Week بالتعاون مع ديوان. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: ديوان بالتعاون مع Gouna Photo Week. صفحة الفعالية لدى ديوان: https://diwanegypt.com/event/storytime-adventures/ آخر تحقق من المصدر الرسمي: 1 ديسمبر 2026.
+- listing: external
+- url: https://thesalonculture.com/salon-event/%d9%85%d8%ba%d8%a7%d9%85%d8%b1%d8%a7%d8%aa-%d8%ad%d9%83%d9%8a-%d8%a7%d8%a8%d9%86-%d8%a7%d9%84%d9%87%d9%8a%d8%ab%d9%85-%d8%a7%d9%84%d8%b1%d8%ac%d9%84-%d8%a7%d9%84%d8%b0%d9%8a-%d8%a7%d9%83/
+- last_modified: 2026-12-01T11:07:27Z
+- status: ended
+- status_label: فعالية منتهية
+- cancelled: no
+- postponed: no
+
 ## END OF INVENTORY
 
 - marker: END OF INVENTORY
-- returned_count: 29
-- last_event_id: 581
-- snapshot_id: 20261203T215032Z-87dca2b0
+- returned_count: 30
+- last_event_id: 582
+- snapshot_id: 20261204T111758Z-a2ee2e49

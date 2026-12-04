@@ -11,57 +11,25 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: upcoming-events
 - scope: upcoming
-- snapshot_id: 20261203T215032Z-87dca2b0
+- snapshot_id: 20261204T111758Z-a2ee2e49
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-12-03T21:50:31Z
-- mirrored_at: 2026-12-03T21:50:32Z
-- stale_after: 2026-12-04T00:50:32Z
+- source_generated_at: 2026-12-04T11:17:58Z
+- mirrored_at: 2026-12-04T11:17:58Z
+- stale_after: 2026-12-04T14:17:58Z
 - timezone: Africa/Cairo
 - total_published: 59
-- total_upcoming: 30
-- total_archive: 29
-- returned_count: 30
+- total_upcoming: 29
+- total_archive: 30
+- returned_count: 29
 - source_pages: 1
 - source_pages_read: 1
 - pagination_complete: yes
-- records_sha256: 643d37142d3d0c7b10f5a73f16d53206c2b3f8d41fff266c4bf79ac956fb3eb9
+- records_sha256: e660b4d106ad41890555f5efd77c945635a174599bb448381c8b0cce8c4079da
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
-## Event 1 of 30
-
-- id: 582
-- title: مغامرات حكي — ابن الهيثم: الرجل الذي اكتشف كيف نرى
-- event_type: جلسة قراءة
-- book_title: «Ibn Al-Haytham: The Man Who Discovered How We See»
-- start_date: 2026-12-04
-- start_time: 09:30
-- start_datetime: 2026-12-04T09:30:00+02:00
-- end_date: (not published)
-- end_time: 11:00
-- end_datetime: 2026-12-04T11:00:00+02:00
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: الجونة
-- venue: ديوان الجونة (Diwan Gouna) – الجونة، البحر الأحمر
-- organizer: ديوان بالتعاون مع Gouna Photo Week
-- guest_moderator: (not published)
-- price: (not published)
-- registration_url: (not published)
-- source_url: https://diwanegypt.com/event/storytime-adventures/
-- description: جلسة حكي للأطفال من سن 7 سنوات في ديوان الجونة، يقدّمها سام أيمن، عن كتاب «Ibn Al-Haytham: The Man Who Discovered How We See» من National Geographic Kids، ضمن Gouna Photo Week بالتعاون مع ديوان.
-- details: جلسة حكي للأطفال من سن 7 سنوات في ديوان الجونة، يقدّمها سام أيمن، عن كتاب «Ibn Al-Haytham: The Man Who Discovered How We See» من National Geographic Kids، ضمن Gouna Photo Week بالتعاون مع ديوان. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: ديوان بالتعاون مع Gouna Photo Week. صفحة الفعالية لدى ديوان: https://diwanegypt.com/event/storytime-adventures/ آخر تحقق من المصدر الرسمي: 1 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d9%85%d8%ba%d8%a7%d9%85%d8%b1%d8%a7%d8%aa-%d8%ad%d9%83%d9%8a-%d8%a7%d8%a8%d9%86-%d8%a7%d9%84%d9%87%d9%8a%d8%ab%d9%85-%d8%a7%d9%84%d8%b1%d8%ac%d9%84-%d8%a7%d9%84%d8%b0%d9%8a-%d8%a7%d9%83/
-- last_modified: 2026-12-01T11:07:27Z
-- status: upcoming
-- status_label: فعالية قادمة
-- cancelled: no
-- postponed: no
-
-## Event 2 of 30
+## Event 1 of 29
 
 - id: 583
 - title: جلسة حكي The Cat in the Hat — 4 ديسمبر
@@ -93,7 +61,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 3 of 30
+## Event 2 of 29
 
 - id: 584
 - title: حكي قصة كتاب الشبورة مع يوسف ويلسون
@@ -125,7 +93,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 4 of 30
+## Event 3 of 29
 
 - id: 600
 - title: ملتقى وورشة بيت الشعر العربي — 5 ديسمبر
@@ -157,7 +125,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 5 of 30
+## Event 4 of 29
 
 - id: 585
 - title: مناقشة كتاب أم كلثوم وسنوات المجهود الحربي
@@ -189,7 +157,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 6 of 30
+## Event 5 of 29
 
 - id: 601
 - title: ملتقى وورشة بيت الشعر العربي — 6 ديسمبر
@@ -221,7 +189,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 7 of 30
+## Event 6 of 29
 
 - id: 586
 - title: حفل توقيع ونقاش كتاب سعيد تحسين: الفنان والإنسان
@@ -253,7 +221,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 8 of 30
+## Event 7 of 29
 
 - id: 572
 - title: مناقشة وتوقيع كتاب «حياة أمنحتب ابن حابو وإرثه» — Aidan Dodson
@@ -285,7 +253,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 9 of 30
+## Event 8 of 29
 
 - id: 606
 - title: منتدى بيت الشعر العربي: مناقشة ديوان «والخطوة ليها عيون»
@@ -317,7 +285,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 10 of 30
+## Event 9 of 29
 
 - id: 595
 - title: لقاءات «أجمل ما قرأت» — 8 ديسمبر
@@ -349,7 +317,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 11 of 30
+## Event 10 of 29
 
 - id: 587
 - title: لقاء مع مؤلفة كتاب Focus Like A Dentist
@@ -381,7 +349,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 12 of 30
+## Event 11 of 29
 
 - id: 421
 - title: حفل جائزة نجيب محفوظ للأدب 2026
@@ -413,7 +381,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 13 of 30
+## Event 12 of 29
 
 - id: 594
 - title: مغامرات حكي كتاب «ونس» مع سماء أيمن
@@ -445,7 +413,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 14 of 30
+## Event 13 of 29
 
 - id: 588
 - title: ألاعيب كتابة
@@ -477,7 +445,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 15 of 30
+## Event 14 of 29
 
 - id: 589
 - title: ورشة الكتابة الإبداعية وصناعة الزينز
@@ -509,7 +477,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 16 of 30
+## Event 15 of 29
 
 - id: 599
 - title: ملتقى وورشة بيت الشعر العربي
@@ -541,7 +509,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 17 of 30
+## Event 16 of 29
 
 - id: 602
 - title: ملتقى وورشة بيت الشعر العربي — 13 ديسمبر
@@ -573,7 +541,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 18 of 30
+## Event 17 of 29
 
 - id: 607
 - title: منتدى بيت الشعر العربي: مناقشة ديوان «يمشون في السماء»
@@ -605,7 +573,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 19 of 30
+## Event 18 of 29
 
 - id: 596
 - title: لقاءات «أجمل ما قرأت» — 15 ديسمبر
@@ -637,7 +605,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 20 of 30
+## Event 19 of 29
 
 - id: 590
 - title: مغامرات حكي قصة الأختين هنا وشفا
@@ -669,7 +637,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 21 of 30
+## Event 20 of 29
 
 - id: 591
 - title: جلسة حكي The Cat in the Hat — 18 ديسمبر
@@ -701,7 +669,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 22 of 30
+## Event 21 of 29
 
 - id: 603
 - title: ملتقى وورشة بيت الشعر العربي — 19 ديسمبر
@@ -733,7 +701,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 23 of 30
+## Event 22 of 29
 
 - id: 604
 - title: ملتقى وورشة بيت الشعر العربي — 20 ديسمبر
@@ -765,7 +733,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 24 of 30
+## Event 23 of 29
 
 - id: 608
 - title: صالون الشاعر أحمد عبد المعطي حجازي: الاحتفال باليوم العالمي للغة العربية
@@ -797,7 +765,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 25 of 30
+## Event 24 of 29
 
 - id: 597
 - title: لقاءات «أجمل ما قرأت» — 22 ديسمبر
@@ -829,7 +797,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 26 of 30
+## Event 25 of 29
 
 - id: 592
 - title: حفل توقيع ونقاش كتاب غواية
@@ -861,7 +829,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 27 of 30
+## Event 26 of 29
 
 - id: 605
 - title: ملتقى وورشة بيت الشعر العربي — 26 ديسمبر
@@ -893,7 +861,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 28 of 30
+## Event 27 of 29
 
 - id: 609
 - title: حلقة القاهرة النقدية: «ناقد ومشروع.. معجب الزهراني»
@@ -925,7 +893,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 29 of 30
+## Event 28 of 29
 
 - id: 598
 - title: لقاءات «أجمل ما قرأت» — 29 ديسمبر
@@ -957,7 +925,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 30 of 30
+## Event 29 of 29
 
 - id: 423
 - title: معرض القاهرة الدولي للكتاب — الدورة 58
@@ -992,6 +960,6 @@ Status describes the moment source_generated_at. Times are Cairo time.
 ## END OF INVENTORY
 
 - marker: END OF INVENTORY
-- returned_count: 30
+- returned_count: 29
 - last_event_id: 423
-- snapshot_id: 20261203T215032Z-87dca2b0
+- snapshot_id: 20261204T111758Z-a2ee2e49
