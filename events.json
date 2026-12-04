@@ -3,21 +3,21 @@
  "schema_version": "1.0",
  "file": "events",
  "scope": "all",
- "snapshot_id": "20261204T111758Z-a2ee2e49",
+ "snapshot_id": "20261204T195441Z-e65a28fe",
  "source_url": "https://thesalonculture.com/wp-json/salon/v1/events",
  "source_feed_version": 1,
- "source_generated_at": "2026-12-04T11:17:58Z",
- "mirrored_at": "2026-12-04T11:17:58Z",
- "stale_after": "2026-12-04T14:17:58Z",
+ "source_generated_at": "2026-12-04T19:54:40Z",
+ "mirrored_at": "2026-12-04T19:54:41Z",
+ "stale_after": "2026-12-04T22:54:41Z",
  "timezone": "Africa/Cairo",
  "total_published": 59,
- "total_upcoming": 29,
- "total_archive": 30,
+ "total_upcoming": 28,
+ "total_archive": 31,
  "returned_count": 59,
  "source_pages": 1,
  "source_pages_read": 1,
  "pagination_complete": true,
- "records_sha256": "a2ee2e49a4a167d0baaecabbbbf975aeb7eca0d9913eb3e413e0f1a86b240899",
+ "records_sha256": "e65a28fe86fdfec4d98de0912ec3cd62aa9501a11115bf727e379d2942f13630",
  "events_page": "https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/",
  "calendar_page": "https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/",
  "event_ids": [
@@ -1038,8 +1038,8 @@
    "listing": "external",
    "url": "https://thesalonculture.com/salon-event/%d8%ac%d9%84%d8%b3%d8%a9-%d8%ad%d9%83%d9%8a-the-cat-in-the-hat-4-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/",
    "last_modified": "2026-12-01T11:07:28Z",
-   "status": "upcoming",
-   "status_label": "فعالية قادمة",
+   "status": "ended",
+   "status_label": "فعالية منتهية",
    "cancelled": false,
    "postponed": false
   },
@@ -1916,6 +1916,6 @@
   "marker": "END OF INVENTORY",
   "returned_count": 59,
   "last_event_id": 423,
-  "snapshot_id": "20261204T111758Z-a2ee2e49"
+  "snapshot_id": "20261204T195441Z-e65a28fe"
  }
 }
