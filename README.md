@@ -6,11 +6,11 @@ The website is the authority. This repository holds only what visitors can alrea
 ## Snapshot
 
 - schema_version: 1.0
-- snapshot_id: 20261205T024124Z-e65a28fe
+- snapshot_id: 20261205T111428Z-c652c1bb
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
-- source_generated_at: 2026-12-05T02:41:23Z
-- mirrored_at: 2026-12-05T02:41:24Z
-- stale_after: 2026-12-05T05:41:24Z
+- source_generated_at: 2026-12-05T11:14:28Z
+- mirrored_at: 2026-12-05T11:14:28Z
+- stale_after: 2026-12-05T14:14:28Z
 - total_published: 59
 - total_upcoming: 28
 - total_archive: 31
@@ -42,7 +42,7 @@ The list below is a short form. The files above hold every public field of every
 
 ## Upcoming and current events
 
-- ID 584 | 2026-12-05 13:00 to 14:00 | upcoming | حكي قصة كتاب الشبورة مع يوسف ويلسون | ديوان هليوبوليس – 105 شارع أبو بكر الصديق، مصر الجديدة | ديوان | https://thesalonculture.com/salon-event/%d8%ad%d9%83%d9%8a-%d9%82%d8%b5%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d8%b4%d8%a8%d9%88%d8%b1%d8%a9-%d9%85%d8%b9-%d9%8a%d9%88%d8%b3%d9%81-%d9%88%d9%8a%d9%84%d8%b3%d9%88%d9%86/
+- ID 584 | 2026-12-05 13:00 to 14:00 | ongoing | حكي قصة كتاب الشبورة مع يوسف ويلسون | ديوان هليوبوليس – 105 شارع أبو بكر الصديق، مصر الجديدة | ديوان | https://thesalonculture.com/salon-event/%d8%ad%d9%83%d9%8a-%d9%82%d8%b5%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d8%b4%d8%a8%d9%88%d8%b1%d8%a9-%d9%85%d8%b9-%d9%8a%d9%88%d8%b3%d9%81-%d9%88%d9%8a%d9%84%d8%b3%d9%88%d9%86/
 - ID 600 | 2026-12-05 17:00 | upcoming | ملتقى وورشة بيت الشعر العربي — 5 ديسمبر | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-5-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
 - ID 585 | 2026-12-06 15:00 to 17:00 | upcoming | مناقشة كتاب أم كلثوم وسنوات المجهود الحربي | ديوان الجونة (Diwan Gouna) – الجونة، البحر الأحمر | ديوان بالتعاون مع Gouna Photo Week | https://thesalonculture.com/salon-event/%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8-%d8%a3%d9%85-%d9%83%d9%84%d8%ab%d9%88%d9%85-%d9%88%d8%b3%d9%86%d9%88%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%ac%d9%87%d9%88%d8%af-%d8%a7%d9%84/
 - ID 601 | 2026-12-06 17:00 | upcoming | ملتقى وورشة بيت الشعر العربي — 6 ديسمبر | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-6-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
@@ -108,4 +108,4 @@ The list below is a short form. The files above hold every public field of every
 ## END OF INVENTORY
 
 - returned_count: 59
-- snapshot_id: 20261205T024124Z-e65a28fe
+- snapshot_id: 20261205T111428Z-c652c1bb
