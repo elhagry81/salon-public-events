@@ -6,14 +6,14 @@ The website is the authority. This repository holds only what visitors can alrea
 ## Snapshot
 
 - schema_version: 1.0
-- snapshot_id: 20261205T193137Z-edd95a2c
+- snapshot_id: 20261206T011641Z-be95770a
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
-- source_generated_at: 2026-12-05T19:31:36Z
-- mirrored_at: 2026-12-05T19:31:37Z
-- stale_after: 2026-12-05T22:31:37Z
+- source_generated_at: 2026-12-06T01:16:40Z
+- mirrored_at: 2026-12-06T01:16:41Z
+- stale_after: 2026-12-06T04:16:41Z
 - total_published: 59
-- total_upcoming: 27
-- total_archive: 32
+- total_upcoming: 26
+- total_archive: 33
 - returned_count: 59
 - pagination_complete: yes
 
@@ -42,7 +42,6 @@ The list below is a short form. The files above hold every public field of every
 
 ## Upcoming and current events
 
-- ID 600 | 2026-12-05 17:00 | started | ملتقى وورشة بيت الشعر العربي — 5 ديسمبر | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-5-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
 - ID 585 | 2026-12-06 15:00 to 17:00 | upcoming | مناقشة كتاب أم كلثوم وسنوات المجهود الحربي | ديوان الجونة (Diwan Gouna) – الجونة، البحر الأحمر | ديوان بالتعاون مع Gouna Photo Week | https://thesalonculture.com/salon-event/%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8-%d8%a3%d9%85-%d9%83%d9%84%d8%ab%d9%88%d9%85-%d9%88%d8%b3%d9%86%d9%88%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%ac%d9%87%d9%88%d8%af-%d8%a7%d9%84/
 - ID 601 | 2026-12-06 17:00 | upcoming | ملتقى وورشة بيت الشعر العربي — 6 ديسمبر | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-6-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
 - ID 586 | 2026-12-06 18:00 to 20:00 | upcoming | حفل توقيع ونقاش كتاب سعيد تحسين: الفنان والإنسان | ديوان الزمالك – 159 شارع 26 يوليو، الزمالك | ديوان | https://thesalonculture.com/salon-event/%d8%ad%d9%81%d9%84-%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d9%88%d9%86%d9%82%d8%a7%d8%b4-%d9%83%d8%aa%d8%a7%d8%a8-%d8%b3%d8%b9%d9%8a%d8%af-%d8%aa%d8%ad%d8%b3%d9%8a%d9%86-%d8%a7%d9%84%d9%81%d9%86%d8%a7%d9%86/
@@ -104,8 +103,9 @@ The list below is a short form. The files above hold every public field of every
 - ID 582 | 2026-12-04 09:30 to 11:00 | ended | مغامرات حكي — ابن الهيثم: الرجل الذي اكتشف كيف نرى | ديوان الجونة (Diwan Gouna) – الجونة، البحر الأحمر | ديوان بالتعاون مع Gouna Photo Week | https://thesalonculture.com/salon-event/%d9%85%d8%ba%d8%a7%d9%85%d8%b1%d8%a7%d8%aa-%d8%ad%d9%83%d9%8a-%d8%a7%d8%a8%d9%86-%d8%a7%d9%84%d9%87%d9%8a%d8%ab%d9%85-%d8%a7%d9%84%d8%b1%d8%ac%d9%84-%d8%a7%d9%84%d8%b0%d9%8a-%d8%a7%d9%83/
 - ID 583 | 2026-12-04 14:30 to 16:00 | ended | جلسة حكي The Cat in the Hat — 4 ديسمبر | ديوان Majarrah – Block 12، محور 26 يوليو، الشيخ زايد | ديوان بالتعاون مع Bookly Ever After | https://thesalonculture.com/salon-event/%d8%ac%d9%84%d8%b3%d8%a9-%d8%ad%d9%83%d9%8a-the-cat-in-the-hat-4-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
 - ID 584 | 2026-12-05 13:00 to 14:00 | ended | حكي قصة كتاب الشبورة مع يوسف ويلسون | ديوان هليوبوليس – 105 شارع أبو بكر الصديق، مصر الجديدة | ديوان | https://thesalonculture.com/salon-event/%d8%ad%d9%83%d9%8a-%d9%82%d8%b5%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d8%b4%d8%a8%d9%88%d8%b1%d8%a9-%d9%85%d8%b9-%d9%8a%d9%88%d8%b3%d9%81-%d9%88%d9%8a%d9%84%d8%b3%d9%88%d9%86/
+- ID 600 | 2026-12-05 17:00 | ended | ملتقى وورشة بيت الشعر العربي — 5 ديسمبر | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-5-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
 
 ## END OF INVENTORY
 
 - returned_count: 59
-- snapshot_id: 20261205T193137Z-edd95a2c
+- snapshot_id: 20261206T011641Z-be95770a
