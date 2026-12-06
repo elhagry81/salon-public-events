@@ -11,21 +11,21 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: events
 - scope: all
-- snapshot_id: 20261206T092920Z-be95770a
+- snapshot_id: 20261206T181709Z-fe9da195
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-12-06T09:29:20Z
-- mirrored_at: 2026-12-06T09:29:20Z
-- stale_after: 2026-12-06T12:29:20Z
+- source_generated_at: 2026-12-06T18:17:08Z
+- mirrored_at: 2026-12-06T18:17:09Z
+- stale_after: 2026-12-06T21:17:09Z
 - timezone: Africa/Cairo
 - total_published: 59
-- total_upcoming: 26
-- total_archive: 33
+- total_upcoming: 24
+- total_archive: 35
 - returned_count: 59
 - source_pages: 1
 - source_pages_read: 1
 - pagination_complete: yes
-- records_sha256: be95770a9f31c286b3b7498332b223602977ba2e5780cc8f3eccf5094e0d0044
+- records_sha256: fe9da195d2a95433aaa5d849e36e75348faa2dfed90a98551cbc415a0d3632e3
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
@@ -1112,8 +1112,8 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - listing: external
 - url: https://thesalonculture.com/salon-event/%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8-%d8%a3%d9%85-%d9%83%d9%84%d8%ab%d9%88%d9%85-%d9%88%d8%b3%d9%86%d9%88%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%ac%d9%87%d9%88%d8%af-%d8%a7%d9%84/
 - last_modified: 2026-12-01T11:07:28Z
-- status: upcoming
-- status_label: فعالية قادمة
+- status: ended
+- status_label: فعالية منتهية
 - cancelled: no
 - postponed: no
 
@@ -1144,8 +1144,8 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - listing: external
 - url: https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-6-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
 - last_modified: 2026-12-01T18:19:54Z
-- status: upcoming
-- status_label: فعالية قادمة
+- status: started
+- status_label: بدأت الفعالية — لم يُعلن موعد انتهائها
 - cancelled: no
 - postponed: no
 
@@ -1176,8 +1176,8 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - listing: external
 - url: https://thesalonculture.com/salon-event/%d8%ad%d9%81%d9%84-%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d9%88%d9%86%d9%82%d8%a7%d8%b4-%d9%83%d8%aa%d8%a7%d8%a8-%d8%b3%d8%b9%d9%8a%d8%af-%d8%aa%d8%ad%d8%b3%d9%8a%d9%86-%d8%a7%d9%84%d9%81%d9%86%d8%a7%d9%86/
 - last_modified: 2026-12-01T11:07:28Z
-- status: upcoming
-- status_label: فعالية قادمة
+- status: ended
+- status_label: فعالية منتهية
 - cancelled: no
 - postponed: no
 
@@ -1208,8 +1208,8 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - listing: external
 - url: https://thesalonculture.com/salon-event/%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d9%88%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d9%83%d8%aa%d8%a7%d8%a8-%d8%ad%d9%8a%d8%a7%d8%a9-%d8%a3%d9%85%d9%86%d8%ad%d8%aa%d8%a8-%d8%a7%d8%a8%d9%86-%d8%ad%d8%a7/
 - last_modified: 2026-11-17T09:03:31Z
-- status: upcoming
-- status_label: فعالية قادمة
+- status: started
+- status_label: بدأت الفعالية — لم يُعلن موعد انتهائها
 - cancelled: no
 - postponed: no
 
@@ -1240,8 +1240,8 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - listing: external
 - url: https://thesalonculture.com/salon-event/%d9%85%d9%86%d8%aa%d8%af%d9%89-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%af%d9%8a%d9%88%d8%a7%d9%86-%d9%88/
 - last_modified: 2026-12-01T18:19:55Z
-- status: upcoming
-- status_label: فعالية قادمة
+- status: started
+- status_label: بدأت الفعالية — لم يُعلن موعد انتهائها
 - cancelled: no
 - postponed: no
 
@@ -1922,4 +1922,4 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - marker: END OF INVENTORY
 - returned_count: 59
 - last_event_id: 423
-- snapshot_id: 20261206T092920Z-be95770a
+- snapshot_id: 20261206T181709Z-fe9da195
