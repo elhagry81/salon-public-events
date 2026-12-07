@@ -11,121 +11,25 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: upcoming-events
 - scope: upcoming
-- snapshot_id: 20261206T181709Z-fe9da195
+- snapshot_id: 20261207T004054Z-a7545607
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-12-06T18:17:08Z
-- mirrored_at: 2026-12-06T18:17:09Z
-- stale_after: 2026-12-06T21:17:09Z
+- source_generated_at: 2026-12-07T00:40:54Z
+- mirrored_at: 2026-12-07T00:40:54Z
+- stale_after: 2026-12-07T03:40:54Z
 - timezone: Africa/Cairo
 - total_published: 59
-- total_upcoming: 24
-- total_archive: 35
-- returned_count: 24
+- total_upcoming: 21
+- total_archive: 38
+- returned_count: 21
 - source_pages: 1
 - source_pages_read: 1
 - pagination_complete: yes
-- records_sha256: 3cd3b7beb74335953bd907af0e160cf8009c18f717e15f4553430c411da14d25
+- records_sha256: ba972e44b11f2d16e49c1b2394a92da62f1e309bef8e9bd836cb48f44684f6a5
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
-## Event 1 of 24
-
-- id: 601
-- title: ملتقى وورشة بيت الشعر العربي — 6 ديسمبر
-- event_type: ورشة كتابة
-- book_title: (not published)
-- start_date: 2026-12-06
-- start_time: 17:00
-- start_datetime: 2026-12-06T17:00:00+02:00
-- end_date: (not published)
-- end_time: (not published)
-- end_datetime: (not published)
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: القاهرة
-- venue: بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة
-- organizer: بيت الشعر العربي
-- guest_moderator: (not published)
-- price: (not published)
-- registration_url: (not published)
-- source_url: https://www.cdf.gov.eg/?q=node/26614
-- description: ملتقى وورشة بيت الشعر العربي لمناقشة الأعمال الشعرية الجديدة ولاستقبال تجارب الشعراء الشباب، في بيت الشعر العربي بمنزل الست وسيلة خلف الجامع الأزهر.
-- details: ملتقى وورشة بيت الشعر العربي لمناقشة الأعمال الشعرية الجديدة ولاستقبال تجارب الشعراء الشباب، في بيت الشعر العربي بمنزل الست وسيلة خلف الجامع الأزهر. الموعد: الأحد 6 ديسمبر 2026 في الخامسة مساءً. لم يُعلن موعد الانتهاء، ولم تُعلن رسوم أو طريقة تسجيل. كل لقاء أسبوعي مُدرج كفعالية مستقلة. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: بيت الشعر العربي. صفحة الفعالية لدى صندوق التنمية الثقافية: https://www.cdf.gov.eg/?q=node/26614 آخر تحقق من المصدر الرسمي: 1 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-6-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
-- last_modified: 2026-12-01T18:19:54Z
-- status: started
-- status_label: بدأت الفعالية — لم يُعلن موعد انتهائها
-- cancelled: no
-- postponed: no
-
-## Event 2 of 24
-
-- id: 572
-- title: مناقشة وتوقيع كتاب «حياة أمنحتب ابن حابو وإرثه» — Aidan Dodson
-- event_type: ندوة كتاب
-- book_title: Amenhotep-son-of-Hapu, High Official, Architect, Demigod: His Life and Afterlife — Aidan Dodson وKenneth Griffin
-- start_date: 2026-12-06
-- start_time: 19:00
-- start_datetime: 2026-12-06T19:00:00+02:00
-- end_date: (not published)
-- end_time: (not published)
-- end_datetime: (not published)
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: القاهرة
-- venue: Oriental Hall، الجامعة الأمريكية بالقاهرة – ميدان التحرير
-- organizer: دار نشر الجامعة الأمريكية بالقاهرة (AUC Press)
-- guest_moderator: (not published)
-- price: مجاني — دون تسجيل مسبق، والمقاعد بأسبقية الحضور
-- registration_url: (not published)
-- source_url: https://aucpress.com/events/writing-lives-and-afterlives-with-aidan-dodson/
-- description: محاضرة ولقاء بعنوان «Writing Lives and Afterlives» يقدمه أستاذ علم المصريات Aidan Dodson عن كتاب «Amenhotep-son-of-Hapu, High Official, Architect, Demigod: His Life and Afterlife» من تأليفه مع Kenneth Griffin، وهو كتاب قيد الصدور ضمن سلسلة Lives and Afterlives. تستمر المحاضرة نحو ساعة، يليها نقاش مفتوح ثم توقيع الكتب.
-- details: محاضرة ولقاء بعنوان «Writing Lives and Afterlives» يقدمه أستاذ علم المصريات Aidan Dodson عن كتاب «Amenhotep-son-of-Hapu, High Official, Architect, Demigod: His Life and Afterlife» من تأليفه مع Kenneth Griffin، وهو كتاب قيد الصدور ضمن سلسلة Lives and Afterlives. تستمر المحاضرة نحو ساعة، يليها نقاش مفتوح ثم توقيع الكتب. العنوان الرسمي: In-Person Book Talk: ‘Writing Lives and Afterlives’ with Aidan Dodson الحضور مجاني ومفتوح للجمهور دون تسجيل مسبق، والمقاعد محدودة وتُتاح بأسبقية الحضور، ويُنصح بالوصول مبكرًا. تتوفر في الفعالية كتب من سلسلة Lives and Afterlives للشراء، وتُبث المحاضرة مباشرة على صفحة دار نشر الجامعة الأمريكية بالقاهرة على فيسبوك. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: دار نشر الجامعة الأمريكية بالقاهرة (AUC Press). المصدر الرسمي: https://aucpress.com/events/writing-lives-and-afterlives-with-aidan-dodson/ آخر تحقق من المصدر الرسمي: 17 نوفمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d9%88%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d9%83%d8%aa%d8%a7%d8%a8-%d8%ad%d9%8a%d8%a7%d8%a9-%d8%a3%d9%85%d9%86%d8%ad%d8%aa%d8%a8-%d8%a7%d8%a8%d9%86-%d8%ad%d8%a7/
-- last_modified: 2026-11-17T09:03:31Z
-- status: started
-- status_label: بدأت الفعالية — لم يُعلن موعد انتهائها
-- cancelled: no
-- postponed: no
-
-## Event 3 of 24
-
-- id: 606
-- title: منتدى بيت الشعر العربي: مناقشة ديوان «والخطوة ليها عيون»
-- event_type: ندوة كتاب
-- book_title: «والخطوة ليها عيون» — جمال فتحي
-- start_date: 2026-12-06
-- start_time: 19:00
-- start_datetime: 2026-12-06T19:00:00+02:00
-- end_date: (not published)
-- end_time: (not published)
-- end_datetime: (not published)
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: القاهرة
-- venue: بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة
-- organizer: بيت الشعر العربي
-- guest_moderator: (not published)
-- price: (not published)
-- registration_url: (not published)
-- source_url: https://www.cdf.gov.eg/?q=node/26608
-- description: منتدى بيت الشعر العربي يناقش ديوان «والخطوة ليها عيون» للشاعر جمال فتحي، في بيت الشعر العربي بمنزل الست وسيلة خلف الجامع الأزهر.
-- details: منتدى بيت الشعر العربي يناقش ديوان «والخطوة ليها عيون» للشاعر جمال فتحي، في بيت الشعر العربي بمنزل الست وسيلة خلف الجامع الأزهر. الموعد: الأحد 6 ديسمبر 2026 في السابعة مساءً. لم يُعلن موعد الانتهاء، ولم تُعلن رسوم أو طريقة تسجيل. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: بيت الشعر العربي. صفحة الفعالية لدى صندوق التنمية الثقافية: https://www.cdf.gov.eg/?q=node/26608 آخر تحقق من المصدر الرسمي: 1 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d9%85%d9%86%d8%aa%d8%af%d9%89-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%af%d9%8a%d9%88%d8%a7%d9%86-%d9%88/
-- last_modified: 2026-12-01T18:19:55Z
-- status: started
-- status_label: بدأت الفعالية — لم يُعلن موعد انتهائها
-- cancelled: no
-- postponed: no
-
-## Event 4 of 24
+## Event 1 of 21
 
 - id: 595
 - title: لقاءات «أجمل ما قرأت» — 8 ديسمبر
@@ -157,7 +61,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 5 of 24
+## Event 2 of 21
 
 - id: 587
 - title: لقاء مع مؤلفة كتاب Focus Like A Dentist
@@ -189,7 +93,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 6 of 24
+## Event 3 of 21
 
 - id: 421
 - title: حفل جائزة نجيب محفوظ للأدب 2026
@@ -221,7 +125,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 7 of 24
+## Event 4 of 21
 
 - id: 594
 - title: مغامرات حكي كتاب «ونس» مع سماء أيمن
@@ -253,7 +157,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 8 of 24
+## Event 5 of 21
 
 - id: 588
 - title: ألاعيب كتابة
@@ -285,7 +189,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 9 of 24
+## Event 6 of 21
 
 - id: 589
 - title: ورشة الكتابة الإبداعية وصناعة الزينز
@@ -317,7 +221,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 10 of 24
+## Event 7 of 21
 
 - id: 599
 - title: ملتقى وورشة بيت الشعر العربي
@@ -349,7 +253,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 11 of 24
+## Event 8 of 21
 
 - id: 602
 - title: ملتقى وورشة بيت الشعر العربي — 13 ديسمبر
@@ -381,7 +285,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 12 of 24
+## Event 9 of 21
 
 - id: 607
 - title: منتدى بيت الشعر العربي: مناقشة ديوان «يمشون في السماء»
@@ -413,7 +317,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 13 of 24
+## Event 10 of 21
 
 - id: 596
 - title: لقاءات «أجمل ما قرأت» — 15 ديسمبر
@@ -445,7 +349,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 14 of 24
+## Event 11 of 21
 
 - id: 590
 - title: مغامرات حكي قصة الأختين هنا وشفا
@@ -477,7 +381,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 15 of 24
+## Event 12 of 21
 
 - id: 591
 - title: جلسة حكي The Cat in the Hat — 18 ديسمبر
@@ -509,7 +413,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 16 of 24
+## Event 13 of 21
 
 - id: 603
 - title: ملتقى وورشة بيت الشعر العربي — 19 ديسمبر
@@ -541,7 +445,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 17 of 24
+## Event 14 of 21
 
 - id: 604
 - title: ملتقى وورشة بيت الشعر العربي — 20 ديسمبر
@@ -573,7 +477,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 18 of 24
+## Event 15 of 21
 
 - id: 608
 - title: صالون الشاعر أحمد عبد المعطي حجازي: الاحتفال باليوم العالمي للغة العربية
@@ -605,7 +509,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 19 of 24
+## Event 16 of 21
 
 - id: 597
 - title: لقاءات «أجمل ما قرأت» — 22 ديسمبر
@@ -637,7 +541,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 20 of 24
+## Event 17 of 21
 
 - id: 592
 - title: حفل توقيع ونقاش كتاب غواية
@@ -669,7 +573,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 21 of 24
+## Event 18 of 21
 
 - id: 605
 - title: ملتقى وورشة بيت الشعر العربي — 26 ديسمبر
@@ -701,7 +605,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 22 of 24
+## Event 19 of 21
 
 - id: 609
 - title: حلقة القاهرة النقدية: «ناقد ومشروع.. معجب الزهراني»
@@ -733,7 +637,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 23 of 24
+## Event 20 of 21
 
 - id: 598
 - title: لقاءات «أجمل ما قرأت» — 29 ديسمبر
@@ -765,7 +669,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 24 of 24
+## Event 21 of 21
 
 - id: 423
 - title: معرض القاهرة الدولي للكتاب — الدورة 58
@@ -800,6 +704,6 @@ Status describes the moment source_generated_at. Times are Cairo time.
 ## END OF INVENTORY
 
 - marker: END OF INVENTORY
-- returned_count: 24
+- returned_count: 21
 - last_event_id: 423
-- snapshot_id: 20261206T181709Z-fe9da195
+- snapshot_id: 20261207T004054Z-a7545607
