@@ -11,25 +11,25 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: upcoming-events
 - scope: upcoming
-- snapshot_id: 20261208T083731Z-a7545607
+- snapshot_id: 20261208T170158Z-8da401c6
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-12-08T08:37:31Z
-- mirrored_at: 2026-12-08T08:37:31Z
-- stale_after: 2026-12-08T11:37:31Z
+- source_generated_at: 2026-12-08T17:01:57Z
+- mirrored_at: 2026-12-08T17:01:58Z
+- stale_after: 2026-12-08T20:01:58Z
 - timezone: Africa/Cairo
-- total_published: 59
-- total_upcoming: 21
+- total_published: 64
+- total_upcoming: 26
 - total_archive: 38
-- returned_count: 21
+- returned_count: 26
 - source_pages: 1
 - source_pages_read: 1
 - pagination_complete: yes
-- records_sha256: ba972e44b11f2d16e49c1b2394a92da62f1e309bef8e9bd836cb48f44684f6a5
+- records_sha256: e9ff980e94758549a5c2284f79077e4e502272d373b3175f1036eb84c90106be
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
-## Event 1 of 21
+## Event 1 of 26
 
 - id: 595
 - title: لقاءات «أجمل ما قرأت» — 8 ديسمبر
@@ -56,12 +56,12 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - listing: external
 - url: https://thesalonculture.com/salon-event/%d9%84%d9%82%d8%a7%d8%a1%d8%a7%d8%aa-%d8%a3%d8%ac%d9%85%d9%84-%d9%85%d8%a7-%d9%82%d8%b1%d8%a3%d8%aa-8-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
 - last_modified: 2026-12-01T17:39:12Z
-- status: upcoming
-- status_label: فعالية قادمة
+- status: started
+- status_label: بدأت الفعالية — لم يُعلن موعد انتهائها
 - cancelled: no
 - postponed: no
 
-## Event 2 of 21
+## Event 2 of 26
 
 - id: 587
 - title: لقاء مع مؤلفة كتاب Focus Like A Dentist
@@ -93,7 +93,39 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 3 of 21
+## Event 3 of 26
+
+- id: 612
+- title: مناقشة كتاب «تحت سطح العالم»
+- event_type: ندوة كتاب
+- book_title: «تحت سطح العالم» — د. غادة لبيب
+- start_date: 2026-12-10
+- start_time: 18:30
+- start_datetime: 2026-12-10T18:30:00+02:00
+- end_date: (not published)
+- end_time: (not published)
+- end_datetime: (not published)
+- is_multi_day: no
+- timezone: Africa/Cairo
+- attendance: حضوري
+- city: الشيخ زايد
+- venue: مكتبة ببليوتك – أركان بلازا، مبنى 10، الدور الثاني، الشيخ زايد
+- organizer: نادي الكتاب العربي «لقاء» بالتعاون مع مكتبة ببليوتك
+- guest_moderator: (not published)
+- price: الدعوة عامة
+- registration_url: (not published)
+- source_url: https://bibliothek-eg.com/ar/blogs/art-exhibitions-cairo-literary-events/%D9%86%D8%A7%D8%AF%D9%89-%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A8-%D8%A8%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%89-3
+- description: نادي الكتاب العربي «لقاء» يناقش كتاب «تحت سطح العالم» للدكتورة غادة لبيب، ويدير الحوار د. لنا عبد الرحمن وأ. منى أبو النصر، في مكتبة ببليوتك بالشيخ زايد.
+- details: نادي الكتاب العربي «لقاء» يناقش كتاب «تحت سطح العالم» للدكتورة غادة لبيب، ويدير الحوار د. لنا عبد الرحمن وأ. منى أبو النصر، في مكتبة ببليوتك بالشيخ زايد. الموعد: الخميس 10 ديسمبر 2026 في السادسة والنصف مساءً. الدعوة عامة للحضور. لم يُعلن موعد الانتهاء. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: نادي الكتاب العربي «لقاء» بالتعاون مع مكتبة ببليوتك. صفحة الفعالية لدى مكتبة ببليوتك: https://bibliothek-eg.com/ar/blogs/art-exhibitions-cairo-literary-events/نادى-الكتاب-بالعربى-3 آخر تحقق من المصدر الرسمي: 8 ديسمبر 2026.
+- listing: external
+- url: https://thesalonculture.com/salon-event/%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8-%d8%aa%d8%ad%d8%aa-%d8%b3%d8%b7%d8%ad-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85/
+- last_modified: 2026-12-08T16:58:22Z
+- status: upcoming
+- status_label: فعالية قادمة
+- cancelled: no
+- postponed: no
+
+## Event 4 of 26
 
 - id: 421
 - title: حفل جائزة نجيب محفوظ للأدب 2026
@@ -125,7 +157,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 4 of 21
+## Event 5 of 26
 
 - id: 594
 - title: مغامرات حكي كتاب «ونس» مع سماء أيمن
@@ -157,7 +189,71 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 5 of 21
+## Event 6 of 26
+
+- id: 613
+- title: تعليم الكتابة الإبداعية للأطفال مع سماح أبو بكر عزت
+- event_type: ورشة كتابة
+- book_title: (not published)
+- start_date: 2026-12-11
+- start_time: 11:00
+- start_datetime: 2026-12-11T11:00:00+02:00
+- end_date: (not published)
+- end_time: (not published)
+- end_datetime: (not published)
+- is_multi_day: no
+- timezone: Africa/Cairo
+- attendance: حضوري
+- city: الجيزة
+- venue: مكتبة مصر العامة الرئيسية – 4 شارع جمال حمدان، متفرع من شارع النيل، الدقي، الجيزة
+- organizer: مكتبة مصر العامة
+- guest_moderator: (not published)
+- price: مجاني بأسبقية التسجيل
+- registration_url: (not published)
+- source_url: https://mpl.org.eg/en/samah-abu-bakr-ezzat-at-the-misr-public-library-a-workshop-to-discover-childrens-talents-in-creative-writing/
+- description: ورشة «تعليم الكتابة الإبداعية للأطفال» تقدمها الإعلامية والكاتبة سماح أبو بكر عزت في مكتبة مصر العامة الرئيسية بالدقي، للأطفال من 8 إلى 14 عامًا.
+- details: ورشة «تعليم الكتابة الإبداعية للأطفال» تقدمها الإعلامية والكاتبة سماح أبو بكر عزت في مكتبة مصر العامة الرئيسية بالدقي، للأطفال من 8 إلى 14 عامًا. الموعد: الجمعة 11 ديسمبر 2026 في الحادية عشرة صباحًا. الفئة العمرية: من 8 إلى 14 سنة. الحضور مجاني بأسبقية التسجيل، والتسجيل عبر واتساب مكتبة الأطفال كما هو منشور في صفحة الفعالية لدى مكتبة مصر العامة. لم يُعلن موعد الانتهاء. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: مكتبة مصر العامة. صفحة الفعالية لدى مكتبة مصر العامة: https://mpl.org.eg/en/samah-abu-bakr-ezzat-at-the-misr-public-library-a-workshop-to-discover-childrens-talents-in-creative-writing/ آخر تحقق من المصدر الرسمي: 8 ديسمبر 2026.
+- listing: external
+- url: https://thesalonculture.com/salon-event/%d8%aa%d8%b9%d9%84%d9%8a%d9%85-%d8%a7%d9%84%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d8%a5%d8%a8%d8%af%d8%a7%d8%b9%d9%8a%d8%a9-%d9%84%d9%84%d8%a3%d8%b7%d9%81%d8%a7%d9%84-%d9%85%d8%b9-%d8%b3%d9%85/
+- last_modified: 2026-12-08T16:58:22Z
+- status: upcoming
+- status_label: فعالية قادمة
+- cancelled: no
+- postponed: no
+
+## Event 7 of 26
+
+- id: 614
+- title: عن الشعر والسفر — فصول من كتاب جديد للشاعر زين العابدين فؤاد
+- event_type: ندوة كتاب
+- book_title: فصول من كتاب جديد — زين العابدين فؤاد
+- start_date: 2026-12-11
+- start_time: 17:30
+- start_datetime: 2026-12-11T17:30:00+02:00
+- end_date: (not published)
+- end_time: (not published)
+- end_datetime: (not published)
+- is_multi_day: no
+- timezone: Africa/Cairo
+- attendance: حضوري
+- city: القاهرة
+- venue: مكتبة مصر الجديدة العامة – 42 شارع العروبة، تقاطع شارع بيروت، مصر الجديدة، القاهرة
+- organizer: مكتبة مصر الجديدة العامة (جمعية مصر الجديدة)
+- guest_moderator: (not published)
+- price: دعوة عامة ومجانية
+- registration_url: (not published)
+- source_url: https://misralgadeda.org/event/%d8%b9%d9%86-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d9%88%d8%a7%d9%84%d8%b3%d9%81%d8%b1-%d8%a8%d9%85%d9%83%d8%aa%d8%a8%d8%a9-%d9%85%d8%b5%d8%b1-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d8%a7%d9%84/
+- description: أمسية «عن الشعر والسفر» يقدم فيها الشاعر زين العابدين فؤاد فصولًا من كتاب جديد، في مكتبة مصر الجديدة العامة.
+- details: أمسية «عن الشعر والسفر» يقدم فيها الشاعر زين العابدين فؤاد فصولًا من كتاب جديد، في مكتبة مصر الجديدة العامة. الموعد: الجمعة 11 ديسمبر 2026 في الخامسة والنصف مساءً. الدعوة عامة ومجانية. لم يُعلن موعد الانتهاء. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: مكتبة مصر الجديدة العامة (جمعية مصر الجديدة). صفحة الفعالية لدى جمعية مصر الجديدة: https://misralgadeda.org/event/عن-الشعر-والسفر-بمكتبة-مصر-الجديدة-ال/ آخر تحقق من المصدر الرسمي: 8 ديسمبر 2026.
+- listing: external
+- url: https://thesalonculture.com/salon-event/%d8%b9%d9%86-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d9%88%d8%a7%d9%84%d8%b3%d9%81%d8%b1-%d9%81%d8%b5%d9%88%d9%84-%d9%85%d9%86-%d9%83%d8%aa%d8%a7%d8%a8-%d8%ac%d8%af%d9%8a%d8%af-%d9%84%d9%84%d8%b4/
+- last_modified: 2026-12-08T16:58:22Z
+- status: upcoming
+- status_label: فعالية قادمة
+- cancelled: no
+- postponed: no
+
+## Event 8 of 26
 
 - id: 588
 - title: ألاعيب كتابة
@@ -189,7 +285,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 6 of 21
+## Event 9 of 26
 
 - id: 589
 - title: ورشة الكتابة الإبداعية وصناعة الزينز
@@ -221,7 +317,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 7 of 21
+## Event 10 of 26
 
 - id: 599
 - title: ملتقى وورشة بيت الشعر العربي
@@ -253,7 +349,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 8 of 21
+## Event 11 of 26
 
 - id: 602
 - title: ملتقى وورشة بيت الشعر العربي — 13 ديسمبر
@@ -285,7 +381,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 9 of 21
+## Event 12 of 26
 
 - id: 607
 - title: منتدى بيت الشعر العربي: مناقشة ديوان «يمشون في السماء»
@@ -317,7 +413,39 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 10 of 21
+## Event 13 of 26
+
+- id: 615
+- title: حفل توقيع ومناقشة كتاب «المسكوت عنه.. بالرغم من كل الصعاب»
+- event_type: حفل توقيع
+- book_title: «المسكوت عنه.. بالرغم من كل الصعاب» (Invisibilities: Against All Odds) — تحرير إسماعيل فايد
+- start_date: 2026-12-14
+- start_time: 18:00
+- start_datetime: 2026-12-14T18:00:00+02:00
+- end_date: (not published)
+- end_time: (not published)
+- end_datetime: (not published)
+- is_multi_day: no
+- timezone: Africa/Cairo
+- attendance: حضوري
+- city: الشيخ زايد
+- venue: مكتبة ببليوتك – أركان بلازا، مبنى 10، الدور الثاني، الشيخ زايد
+- organizer: مكتبة ببليوتك (Bibliothek)
+- guest_moderator: (not published)
+- price: الدعوة عامة
+- registration_url: (not published)
+- source_url: https://bibliothek-eg.com/ar/blogs/art-exhibitions-cairo-literary-events/book-signing-11
+- description: حفل توقيع ومناقشة كتاب «المسكوت عنه.. بالرغم من كل الصعاب» (Invisibilities: Against All Odds) من تحرير إسماعيل فايد، بمشاركة الفنانات إيمان إبراهيم ومروة السيد ومروة عبد المنعم، في مكتبة ببليوتك بالشيخ زايد.
+- details: حفل توقيع ومناقشة كتاب «المسكوت عنه.. بالرغم من كل الصعاب» (Invisibilities: Against All Odds) من تحرير إسماعيل فايد، بمشاركة الفنانات إيمان إبراهيم ومروة السيد ومروة عبد المنعم، في مكتبة ببليوتك بالشيخ زايد. الموعد: الاثنين 14 ديسمبر 2026 في السادسة مساءً. الدعوة عامة. لم يُعلن موعد الانتهاء. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: مكتبة ببليوتك (Bibliothek). صفحة الفعالية لدى مكتبة ببليوتك: https://bibliothek-eg.com/ar/blogs/art-exhibitions-cairo-literary-events/book-signing-11 آخر تحقق من المصدر الرسمي: 8 ديسمبر 2026.
+- listing: external
+- url: https://thesalonculture.com/salon-event/%d8%ad%d9%81%d9%84-%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d9%88%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d9%85%d8%b3%d9%83%d9%88%d8%aa-%d8%b9%d9%86%d9%87-%d8%a8%d8%a7/
+- last_modified: 2026-12-08T16:58:23Z
+- status: upcoming
+- status_label: فعالية قادمة
+- cancelled: no
+- postponed: no
+
+## Event 14 of 26
 
 - id: 596
 - title: لقاءات «أجمل ما قرأت» — 15 ديسمبر
@@ -349,7 +477,39 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 11 of 21
+## Event 15 of 26
+
+- id: 616
+- title: ما وراء الغلاف — لقاء مع الروائي أسامة عبد الرؤوف الشاذلي
+- event_type: ندوة كتاب
+- book_title: (not published)
+- start_date: 2026-12-17
+- start_time: 18:30
+- start_datetime: 2026-12-17T18:30:00+02:00
+- end_date: (not published)
+- end_time: (not published)
+- end_datetime: (not published)
+- is_multi_day: no
+- timezone: Africa/Cairo
+- attendance: حضوري
+- city: الشيخ زايد
+- venue: مكتبة ببليوتك – أركان بلازا، مبنى 10، الدور الثاني، الشيخ زايد
+- organizer: مكتبة ببليوتك (Bibliothek)
+- guest_moderator: (not published)
+- price: الدعوة عامة
+- registration_url: (not published)
+- source_url: https://bibliothek-eg.com/ar/blogs/art-exhibitions-cairo-literary-events/%D8%AD%D9%88%D8%A7%D8%B1-%D9%88-%D9%85%D9%86%D8%A7%D9%82%D8%B4%D8%A9-3
+- description: لقاء «ما وراء الغلاف» الختامي لعام 2026 مع الروائي د. أسامة عبد الرؤوف الشاذلي، صاحب «أوراق شمعون المصري» و«عهد دميانة» و«يأجوج ومأجوج» و«نبي أرض الشمال»، حوار عن الكتابة والتاريخ والإنسان في مكتبة ببليوتك بالشيخ زايد.
+- details: لقاء «ما وراء الغلاف» الختامي لعام 2026 مع الروائي د. أسامة عبد الرؤوف الشاذلي، صاحب «أوراق شمعون المصري» و«عهد دميانة» و«يأجوج ومأجوج» و«نبي أرض الشمال»، حوار عن الكتابة والتاريخ والإنسان في مكتبة ببليوتك بالشيخ زايد. الموعد: الخميس 17 ديسمبر 2026 في السادسة والنصف مساءً. الدعوة عامة للحضور. لم يُعلن موعد الانتهاء. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: مكتبة ببليوتك (Bibliothek). صفحة الفعالية لدى مكتبة ببليوتك: https://bibliothek-eg.com/ar/blogs/art-exhibitions-cairo-literary-events/حوار-و-مناقشة-3 آخر تحقق من المصدر الرسمي: 8 ديسمبر 2026.
+- listing: external
+- url: https://thesalonculture.com/salon-event/%d9%85%d8%a7-%d9%88%d8%b1%d8%a7%d8%a1-%d8%a7%d9%84%d8%ba%d9%84%d8%a7%d9%81-%d9%84%d9%82%d8%a7%d8%a1-%d9%85%d8%b9-%d8%a7%d9%84%d8%b1%d9%88%d8%a7%d8%a6%d9%8a-%d8%a3%d8%b3%d8%a7%d9%85%d8%a9/
+- last_modified: 2026-12-08T16:58:23Z
+- status: upcoming
+- status_label: فعالية قادمة
+- cancelled: no
+- postponed: no
+
+## Event 16 of 26
 
 - id: 590
 - title: مغامرات حكي قصة الأختين هنا وشفا
@@ -381,7 +541,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 12 of 21
+## Event 17 of 26
 
 - id: 591
 - title: جلسة حكي The Cat in the Hat — 18 ديسمبر
@@ -413,7 +573,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 13 of 21
+## Event 18 of 26
 
 - id: 603
 - title: ملتقى وورشة بيت الشعر العربي — 19 ديسمبر
@@ -445,7 +605,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 14 of 21
+## Event 19 of 26
 
 - id: 604
 - title: ملتقى وورشة بيت الشعر العربي — 20 ديسمبر
@@ -477,7 +637,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 15 of 21
+## Event 20 of 26
 
 - id: 608
 - title: صالون الشاعر أحمد عبد المعطي حجازي: الاحتفال باليوم العالمي للغة العربية
@@ -509,7 +669,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 16 of 21
+## Event 21 of 26
 
 - id: 597
 - title: لقاءات «أجمل ما قرأت» — 22 ديسمبر
@@ -541,7 +701,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 17 of 21
+## Event 22 of 26
 
 - id: 592
 - title: حفل توقيع ونقاش كتاب غواية
@@ -573,7 +733,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 18 of 21
+## Event 23 of 26
 
 - id: 605
 - title: ملتقى وورشة بيت الشعر العربي — 26 ديسمبر
@@ -605,7 +765,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 19 of 21
+## Event 24 of 26
 
 - id: 609
 - title: حلقة القاهرة النقدية: «ناقد ومشروع.. معجب الزهراني»
@@ -637,7 +797,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 20 of 21
+## Event 25 of 26
 
 - id: 598
 - title: لقاءات «أجمل ما قرأت» — 29 ديسمبر
@@ -669,7 +829,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 21 of 21
+## Event 26 of 26
 
 - id: 423
 - title: معرض القاهرة الدولي للكتاب — الدورة 58
@@ -704,6 +864,6 @@ Status describes the moment source_generated_at. Times are Cairo time.
 ## END OF INVENTORY
 
 - marker: END OF INVENTORY
-- returned_count: 21
+- returned_count: 26
 - last_event_id: 423
-- snapshot_id: 20261208T083731Z-a7545607
+- snapshot_id: 20261208T170158Z-8da401c6

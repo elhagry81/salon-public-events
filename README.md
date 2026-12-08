@@ -6,15 +6,15 @@ The website is the authority. This repository holds only what visitors can alrea
 ## Snapshot
 
 - schema_version: 1.0
-- snapshot_id: 20261208T083731Z-a7545607
+- snapshot_id: 20261208T170158Z-8da401c6
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
-- source_generated_at: 2026-12-08T08:37:31Z
-- mirrored_at: 2026-12-08T08:37:31Z
-- stale_after: 2026-12-08T11:37:31Z
-- total_published: 59
-- total_upcoming: 21
+- source_generated_at: 2026-12-08T17:01:57Z
+- mirrored_at: 2026-12-08T17:01:58Z
+- stale_after: 2026-12-08T20:01:58Z
+- total_published: 64
+- total_upcoming: 26
 - total_archive: 38
-- returned_count: 59
+- returned_count: 64
 - pagination_complete: yes
 
 ## Is it fresh and complete?
@@ -42,16 +42,21 @@ The list below is a short form. The files above hold every public field of every
 
 ## Upcoming and current events
 
-- ID 595 | 2026-12-08 12:30 | upcoming | لقاءات «أجمل ما قرأت» — 8 ديسمبر | مركز جمال عبد الناصر الثقافي – 12 شارع قنواتي، باكوس، الإسكندرية | مركز جمال عبد الناصر الثقافي (صندوق التنمية الثقافية) | https://thesalonculture.com/salon-event/%d9%84%d9%82%d8%a7%d8%a1%d8%a7%d8%aa-%d8%a3%d8%ac%d9%85%d9%84-%d9%85%d8%a7-%d9%82%d8%b1%d8%a3%d8%aa-8-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
+- ID 595 | 2026-12-08 12:30 | started | لقاءات «أجمل ما قرأت» — 8 ديسمبر | مركز جمال عبد الناصر الثقافي – 12 شارع قنواتي، باكوس، الإسكندرية | مركز جمال عبد الناصر الثقافي (صندوق التنمية الثقافية) | https://thesalonculture.com/salon-event/%d9%84%d9%82%d8%a7%d8%a1%d8%a7%d8%aa-%d8%a3%d8%ac%d9%85%d9%84-%d9%85%d8%a7-%d9%82%d8%b1%d8%a3%d8%aa-8-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
 - ID 587 | 2026-12-10 10:30 to 12:00 | upcoming | لقاء مع مؤلفة كتاب Focus Like A Dentist | ديوان الجونة (Diwan Gouna) – الجونة، البحر الأحمر | ديوان بالتعاون مع Gouna Photo Week | https://thesalonculture.com/salon-event/%d9%84%d9%82%d8%a7%d8%a1-%d9%85%d8%b9-%d9%85%d8%a4%d9%84%d9%81%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8-focus-like-a-dentist/
+- ID 612 | 2026-12-10 18:30 | upcoming | مناقشة كتاب «تحت سطح العالم» | مكتبة ببليوتك – أركان بلازا، مبنى 10، الدور الثاني، الشيخ زايد | نادي الكتاب العربي «لقاء» بالتعاون مع مكتبة ببليوتك | https://thesalonculture.com/salon-event/%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8-%d8%aa%d8%ad%d8%aa-%d8%b3%d8%b7%d8%ad-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85/
 - ID 421 | 2026-12-10 19:00 | upcoming | حفل جائزة نجيب محفوظ للأدب 2026 | Oriental Hall، الجامعة الأمريكية بالقاهرة – ميدان التحرير | دار نشر الجامعة الأمريكية بالقاهرة (AUC Press) | https://thesalonculture.com/salon-event/%d8%ad%d9%81%d9%84-%d8%ac%d8%a7%d8%a6%d8%b2%d8%a9-%d9%86%d8%ac%d9%8a%d8%a8-%d9%85%d8%ad%d9%81%d9%88%d8%b8-%d9%84%d9%84%d8%a3%d8%af%d8%a8-2026/
 - ID 594 | 2026-12-11 09:30 to 11:00 | upcoming | مغامرات حكي كتاب «ونس» مع سماء أيمن | ديوان الجونة (Diwan Gouna) – الجونة، البحر الأحمر | Diwan Kids بالتعاون مع El Gouna Photo Week | https://thesalonculture.com/salon-event/%d9%85%d8%ba%d8%a7%d9%85%d8%b1%d8%a7%d8%aa-%d8%ad%d9%83%d9%8a-%d9%83%d8%aa%d8%a7%d8%a8-%d9%88%d9%86%d8%b3-%d9%85%d8%b9-%d8%b3%d9%85%d8%a7%d8%a1-%d8%a3%d9%8a%d9%85%d9%86/
+- ID 613 | 2026-12-11 11:00 | upcoming | تعليم الكتابة الإبداعية للأطفال مع سماح أبو بكر عزت | مكتبة مصر العامة الرئيسية – 4 شارع جمال حمدان، متفرع من شارع النيل، الدقي، الجيزة | مكتبة مصر العامة | https://thesalonculture.com/salon-event/%d8%aa%d8%b9%d9%84%d9%8a%d9%85-%d8%a7%d9%84%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d8%a5%d8%a8%d8%af%d8%a7%d8%b9%d9%8a%d8%a9-%d9%84%d9%84%d8%a3%d8%b7%d9%81%d8%a7%d9%84-%d9%85%d8%b9-%d8%b3%d9%85/
+- ID 614 | 2026-12-11 17:30 | upcoming | عن الشعر والسفر — فصول من كتاب جديد للشاعر زين العابدين فؤاد | مكتبة مصر الجديدة العامة – 42 شارع العروبة، تقاطع شارع بيروت، مصر الجديدة، القاهرة | مكتبة مصر الجديدة العامة (جمعية مصر الجديدة) | https://thesalonculture.com/salon-event/%d8%b9%d9%86-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d9%88%d8%a7%d9%84%d8%b3%d9%81%d8%b1-%d9%81%d8%b5%d9%88%d9%84-%d9%85%d9%86-%d9%83%d8%aa%d8%a7%d8%a8-%d8%ac%d8%af%d9%8a%d8%af-%d9%84%d9%84%d8%b4/
 - ID 588 | 2026-12-12 13:00 to 17:00 | upcoming | ألاعيب كتابة | Jrny Office – المعادي، القاهرة | أميرة الجوهري | https://thesalonculture.com/salon-event/%d8%a3%d9%84%d8%a7%d8%b9%d9%8a%d8%a8-%d9%83%d8%aa%d8%a7%d8%a8%d8%a9/
 - ID 589 | 2026-12-12 15:00 to 20:00 | upcoming | ورشة الكتابة الإبداعية وصناعة الزينز | El Ashry Studios – الزمالك، القاهرة | El Ashry Studios | https://thesalonculture.com/salon-event/%d9%88%d8%b1%d8%b4%d8%a9-%d8%a7%d9%84%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d8%a5%d8%a8%d8%af%d8%a7%d8%b9%d9%8a%d8%a9-%d9%88%d8%b5%d9%86%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%b2%d9%8a%d9%86%d8%b2/
 - ID 599 | 2026-12-12 17:00 | upcoming | ملتقى وورشة بيت الشعر العربي | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a/
 - ID 602 | 2026-12-13 17:00 | upcoming | ملتقى وورشة بيت الشعر العربي — 13 ديسمبر | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-13-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
 - ID 607 | 2026-12-13 19:00 | upcoming | منتدى بيت الشعر العربي: مناقشة ديوان «يمشون في السماء» | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d9%85%d9%86%d8%aa%d8%af%d9%89-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%af%d9%8a%d9%88%d8%a7%d9%86-%d9%8a/
+- ID 615 | 2026-12-14 18:00 | upcoming | حفل توقيع ومناقشة كتاب «المسكوت عنه.. بالرغم من كل الصعاب» | مكتبة ببليوتك – أركان بلازا، مبنى 10، الدور الثاني، الشيخ زايد | مكتبة ببليوتك (Bibliothek) | https://thesalonculture.com/salon-event/%d8%ad%d9%81%d9%84-%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d9%88%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d9%85%d8%b3%d9%83%d9%88%d8%aa-%d8%b9%d9%86%d9%87-%d8%a8%d8%a7/
 - ID 596 | 2026-12-15 12:30 | upcoming | لقاءات «أجمل ما قرأت» — 15 ديسمبر | مركز جمال عبد الناصر الثقافي – 12 شارع قنواتي، باكوس، الإسكندرية | مركز جمال عبد الناصر الثقافي (صندوق التنمية الثقافية) | https://thesalonculture.com/salon-event/%d9%84%d9%82%d8%a7%d8%a1%d8%a7%d8%aa-%d8%a3%d8%ac%d9%85%d9%84-%d9%85%d8%a7-%d9%82%d8%b1%d8%a3%d8%aa-15-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
+- ID 616 | 2026-12-17 18:30 | upcoming | ما وراء الغلاف — لقاء مع الروائي أسامة عبد الرؤوف الشاذلي | مكتبة ببليوتك – أركان بلازا، مبنى 10، الدور الثاني، الشيخ زايد | مكتبة ببليوتك (Bibliothek) | https://thesalonculture.com/salon-event/%d9%85%d8%a7-%d9%88%d8%b1%d8%a7%d8%a1-%d8%a7%d9%84%d8%ba%d9%84%d8%a7%d9%81-%d9%84%d9%82%d8%a7%d8%a1-%d9%85%d8%b9-%d8%a7%d9%84%d8%b1%d9%88%d8%a7%d8%a6%d9%8a-%d8%a3%d8%b3%d8%a7%d9%85%d8%a9/
 - ID 590 | 2026-12-18 10:00 to 12:00 | upcoming | مغامرات حكي قصة الأختين هنا وشفا | ديوان الجونة (Diwan Gouna) – الجونة، البحر الأحمر | ديوان | https://thesalonculture.com/salon-event/%d9%85%d8%ba%d8%a7%d9%85%d8%b1%d8%a7%d8%aa-%d8%ad%d9%83%d9%8a-%d9%82%d8%b5%d8%a9-%d8%a7%d9%84%d8%a3%d8%ae%d8%aa%d9%8a%d9%86-%d9%87%d9%86%d8%a7-%d9%88%d8%b4%d9%81%d8%a7/
 - ID 591 | 2026-12-18 14:30 to 16:00 | upcoming | جلسة حكي The Cat in the Hat — 18 ديسمبر | ديوان Majarrah – Block 12، محور 26 يوليو، الشيخ زايد | ديوان بالتعاون مع Bookly Ever After | https://thesalonculture.com/salon-event/%d8%ac%d9%84%d8%b3%d8%a9-%d8%ad%d9%83%d9%8a-the-cat-in-the-hat-18-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
 - ID 603 | 2026-12-19 17:00 | upcoming | ملتقى وورشة بيت الشعر العربي — 19 ديسمبر | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-19-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
@@ -107,5 +112,5 @@ The list below is a short form. The files above hold every public field of every
 
 ## END OF INVENTORY
 
-- returned_count: 59
-- snapshot_id: 20261208T083731Z-a7545607
+- returned_count: 64
+- snapshot_id: 20261208T170158Z-8da401c6
