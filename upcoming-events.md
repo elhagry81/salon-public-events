@@ -11,57 +11,25 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: upcoming-events
 - scope: upcoming
-- snapshot_id: 20261208T205344Z-8da401c6
+- snapshot_id: 20261209T061127Z-491e042c
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-12-08T20:53:43Z
-- mirrored_at: 2026-12-08T20:53:44Z
-- stale_after: 2026-12-08T23:53:44Z
+- source_generated_at: 2026-12-09T06:11:27Z
+- mirrored_at: 2026-12-09T06:11:27Z
+- stale_after: 2026-12-09T09:11:27Z
 - timezone: Africa/Cairo
 - total_published: 64
-- total_upcoming: 26
-- total_archive: 38
-- returned_count: 26
+- total_upcoming: 25
+- total_archive: 39
+- returned_count: 25
 - source_pages: 1
 - source_pages_read: 1
 - pagination_complete: yes
-- records_sha256: e9ff980e94758549a5c2284f79077e4e502272d373b3175f1036eb84c90106be
+- records_sha256: 2e362989850d0e0f1fdf2016df30b97d3354baa7b4b1b72d4444685c9d1e0f1d
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
-## Event 1 of 26
-
-- id: 595
-- title: لقاءات «أجمل ما قرأت» — 8 ديسمبر
-- event_type: جلسة قراءة
-- book_title: (not published)
-- start_date: 2026-12-08
-- start_time: 12:30
-- start_datetime: 2026-12-08T12:30:00+02:00
-- end_date: (not published)
-- end_time: (not published)
-- end_datetime: (not published)
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: الإسكندرية
-- venue: مركز جمال عبد الناصر الثقافي – 12 شارع قنواتي، باكوس، الإسكندرية
-- organizer: مركز جمال عبد الناصر الثقافي (صندوق التنمية الثقافية)
-- guest_moderator: (not published)
-- price: (not published)
-- registration_url: (not published)
-- source_url: https://www.cdf.gov.eg/?q=node/26651
-- description: لقاء «أجمل ما قرأت» بإشراف د. سامية صادق في مركز جمال عبد الناصر الثقافي بالإسكندرية، ضمن برنامج اللقاءات الأسبوعية المُدرج في تقويم صندوق التنمية الثقافية.
-- details: لقاء «أجمل ما قرأت» بإشراف د. سامية صادق في مركز جمال عبد الناصر الثقافي بالإسكندرية، ضمن برنامج اللقاءات الأسبوعية المُدرج في تقويم صندوق التنمية الثقافية. لم يُعلن موعد الانتهاء، ولم تُعلن رسوم أو طريقة تسجيل أو فئة عمرية. كل لقاء أسبوعي مُدرج كفعالية مستقلة. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: مركز جمال عبد الناصر الثقافي (صندوق التنمية الثقافية). صفحة الفعالية لدى صندوق التنمية الثقافية: https://www.cdf.gov.eg/?q=node/26651 بيانات التواصل الرسمية للمركز: https://www.gcc.gov.eg/?q=content/للإتصال آخر تحقق من المصدر الرسمي: 1 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d9%84%d9%82%d8%a7%d8%a1%d8%a7%d8%aa-%d8%a3%d8%ac%d9%85%d9%84-%d9%85%d8%a7-%d9%82%d8%b1%d8%a3%d8%aa-8-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
-- last_modified: 2026-12-01T17:39:12Z
-- status: started
-- status_label: بدأت الفعالية — لم يُعلن موعد انتهائها
-- cancelled: no
-- postponed: no
-
-## Event 2 of 26
+## Event 1 of 25
 
 - id: 587
 - title: لقاء مع مؤلفة كتاب Focus Like A Dentist
@@ -93,7 +61,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 3 of 26
+## Event 2 of 25
 
 - id: 612
 - title: مناقشة كتاب «تحت سطح العالم»
@@ -125,7 +93,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 4 of 26
+## Event 3 of 25
 
 - id: 421
 - title: حفل جائزة نجيب محفوظ للأدب 2026
@@ -157,7 +125,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 5 of 26
+## Event 4 of 25
 
 - id: 594
 - title: مغامرات حكي كتاب «ونس» مع سماء أيمن
@@ -189,7 +157,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 6 of 26
+## Event 5 of 25
 
 - id: 613
 - title: تعليم الكتابة الإبداعية للأطفال مع سماح أبو بكر عزت
@@ -221,7 +189,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 7 of 26
+## Event 6 of 25
 
 - id: 614
 - title: عن الشعر والسفر — فصول من كتاب جديد للشاعر زين العابدين فؤاد
@@ -253,7 +221,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 8 of 26
+## Event 7 of 25
 
 - id: 588
 - title: ألاعيب كتابة
@@ -285,7 +253,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 9 of 26
+## Event 8 of 25
 
 - id: 589
 - title: ورشة الكتابة الإبداعية وصناعة الزينز
@@ -317,7 +285,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 10 of 26
+## Event 9 of 25
 
 - id: 599
 - title: ملتقى وورشة بيت الشعر العربي
@@ -349,7 +317,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 11 of 26
+## Event 10 of 25
 
 - id: 602
 - title: ملتقى وورشة بيت الشعر العربي — 13 ديسمبر
@@ -381,7 +349,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 12 of 26
+## Event 11 of 25
 
 - id: 607
 - title: منتدى بيت الشعر العربي: مناقشة ديوان «يمشون في السماء»
@@ -413,7 +381,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 13 of 26
+## Event 12 of 25
 
 - id: 615
 - title: حفل توقيع ومناقشة كتاب «المسكوت عنه.. بالرغم من كل الصعاب»
@@ -445,7 +413,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 14 of 26
+## Event 13 of 25
 
 - id: 596
 - title: لقاءات «أجمل ما قرأت» — 15 ديسمبر
@@ -477,7 +445,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 15 of 26
+## Event 14 of 25
 
 - id: 616
 - title: ما وراء الغلاف — لقاء مع الروائي أسامة عبد الرؤوف الشاذلي
@@ -509,7 +477,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 16 of 26
+## Event 15 of 25
 
 - id: 590
 - title: مغامرات حكي قصة الأختين هنا وشفا
@@ -541,7 +509,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 17 of 26
+## Event 16 of 25
 
 - id: 591
 - title: جلسة حكي The Cat in the Hat — 18 ديسمبر
@@ -573,7 +541,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 18 of 26
+## Event 17 of 25
 
 - id: 603
 - title: ملتقى وورشة بيت الشعر العربي — 19 ديسمبر
@@ -605,7 +573,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 19 of 26
+## Event 18 of 25
 
 - id: 604
 - title: ملتقى وورشة بيت الشعر العربي — 20 ديسمبر
@@ -637,7 +605,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 20 of 26
+## Event 19 of 25
 
 - id: 608
 - title: صالون الشاعر أحمد عبد المعطي حجازي: الاحتفال باليوم العالمي للغة العربية
@@ -669,7 +637,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 21 of 26
+## Event 20 of 25
 
 - id: 597
 - title: لقاءات «أجمل ما قرأت» — 22 ديسمبر
@@ -701,7 +669,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 22 of 26
+## Event 21 of 25
 
 - id: 592
 - title: حفل توقيع ونقاش كتاب غواية
@@ -733,7 +701,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 23 of 26
+## Event 22 of 25
 
 - id: 605
 - title: ملتقى وورشة بيت الشعر العربي — 26 ديسمبر
@@ -765,7 +733,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 24 of 26
+## Event 23 of 25
 
 - id: 609
 - title: حلقة القاهرة النقدية: «ناقد ومشروع.. معجب الزهراني»
@@ -797,7 +765,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 25 of 26
+## Event 24 of 25
 
 - id: 598
 - title: لقاءات «أجمل ما قرأت» — 29 ديسمبر
@@ -829,7 +797,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 26 of 26
+## Event 25 of 25
 
 - id: 423
 - title: معرض القاهرة الدولي للكتاب — الدورة 58
@@ -864,6 +832,6 @@ Status describes the moment source_generated_at. Times are Cairo time.
 ## END OF INVENTORY
 
 - marker: END OF INVENTORY
-- returned_count: 26
+- returned_count: 25
 - last_event_id: 423
-- snapshot_id: 20261208T205344Z-8da401c6
+- snapshot_id: 20261209T061127Z-491e042c
