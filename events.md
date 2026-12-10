@@ -11,21 +11,21 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: events
 - scope: all
-- snapshot_id: 20261209T214533Z-491e042c
+- snapshot_id: 20261210T105107Z-1c78e5e4
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-12-09T21:45:32Z
-- mirrored_at: 2026-12-09T21:45:33Z
-- stale_after: 2026-12-10T00:45:33Z
+- source_generated_at: 2026-12-10T10:51:06Z
+- mirrored_at: 2026-12-10T10:51:07Z
+- stale_after: 2026-12-10T13:51:07Z
 - timezone: Africa/Cairo
 - total_published: 64
-- total_upcoming: 25
-- total_archive: 39
+- total_upcoming: 24
+- total_archive: 40
 - returned_count: 64
 - source_pages: 1
 - source_pages_read: 1
 - pagination_complete: yes
-- records_sha256: 491e042ccc106a1ac4b37769399f39c96d6446301ee3848b8c79ef1d1b1ec12e
+- records_sha256: 1c78e5e4478a049e6b0e02435f583f97819001b7eb7a5f5457c30ff5990acd22
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
@@ -1304,8 +1304,8 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - listing: external
 - url: https://thesalonculture.com/salon-event/%d9%84%d9%82%d8%a7%d8%a1-%d9%85%d8%b9-%d9%85%d8%a4%d9%84%d9%81%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8-focus-like-a-dentist/
 - last_modified: 2026-12-01T11:07:28Z
-- status: upcoming
-- status_label: فعالية قادمة
+- status: ended
+- status_label: فعالية منتهية
 - cancelled: no
 - postponed: no
 
@@ -2082,4 +2082,4 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - marker: END OF INVENTORY
 - returned_count: 64
 - last_event_id: 423
-- snapshot_id: 20261209T214533Z-491e042c
+- snapshot_id: 20261210T105107Z-1c78e5e4

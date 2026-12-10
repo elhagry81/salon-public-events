@@ -6,14 +6,14 @@ The website is the authority. This repository holds only what visitors can alrea
 ## Snapshot
 
 - schema_version: 1.0
-- snapshot_id: 20261209T214533Z-491e042c
+- snapshot_id: 20261210T105107Z-1c78e5e4
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
-- source_generated_at: 2026-12-09T21:45:32Z
-- mirrored_at: 2026-12-09T21:45:33Z
-- stale_after: 2026-12-10T00:45:33Z
+- source_generated_at: 2026-12-10T10:51:06Z
+- mirrored_at: 2026-12-10T10:51:07Z
+- stale_after: 2026-12-10T13:51:07Z
 - total_published: 64
-- total_upcoming: 25
-- total_archive: 39
+- total_upcoming: 24
+- total_archive: 40
 - returned_count: 64
 - pagination_complete: yes
 
@@ -42,7 +42,6 @@ The list below is a short form. The files above hold every public field of every
 
 ## Upcoming and current events
 
-- ID 587 | 2026-12-10 10:30 to 12:00 | upcoming | لقاء مع مؤلفة كتاب Focus Like A Dentist | ديوان الجونة (Diwan Gouna) – الجونة، البحر الأحمر | ديوان بالتعاون مع Gouna Photo Week | https://thesalonculture.com/salon-event/%d9%84%d9%82%d8%a7%d8%a1-%d9%85%d8%b9-%d9%85%d8%a4%d9%84%d9%81%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8-focus-like-a-dentist/
 - ID 612 | 2026-12-10 18:30 | upcoming | مناقشة كتاب «تحت سطح العالم» | مكتبة ببليوتك – أركان بلازا، مبنى 10، الدور الثاني، الشيخ زايد | نادي الكتاب العربي «لقاء» بالتعاون مع مكتبة ببليوتك | https://thesalonculture.com/salon-event/%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8-%d8%aa%d8%ad%d8%aa-%d8%b3%d8%b7%d8%ad-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85/
 - ID 421 | 2026-12-10 19:00 | upcoming | حفل جائزة نجيب محفوظ للأدب 2026 | Oriental Hall، الجامعة الأمريكية بالقاهرة – ميدان التحرير | دار نشر الجامعة الأمريكية بالقاهرة (AUC Press) | https://thesalonculture.com/salon-event/%d8%ad%d9%81%d9%84-%d8%ac%d8%a7%d8%a6%d8%b2%d8%a9-%d9%86%d8%ac%d9%8a%d8%a8-%d9%85%d8%ad%d9%81%d9%88%d8%b8-%d9%84%d9%84%d8%a3%d8%af%d8%a8-2026/
 - ID 594 | 2026-12-11 09:30 to 11:00 | upcoming | مغامرات حكي كتاب «ونس» مع سماء أيمن | ديوان الجونة (Diwan Gouna) – الجونة، البحر الأحمر | Diwan Kids بالتعاون مع El Gouna Photo Week | https://thesalonculture.com/salon-event/%d9%85%d8%ba%d8%a7%d9%85%d8%b1%d8%a7%d8%aa-%d8%ad%d9%83%d9%8a-%d9%83%d8%aa%d8%a7%d8%a8-%d9%88%d9%86%d8%b3-%d9%85%d8%b9-%d8%b3%d9%85%d8%a7%d8%a1-%d8%a3%d9%8a%d9%85%d9%86/
@@ -109,8 +108,9 @@ The list below is a short form. The files above hold every public field of every
 - ID 572 | 2026-12-06 19:00 | ended | مناقشة وتوقيع كتاب «حياة أمنحتب ابن حابو وإرثه» — Aidan Dodson | Oriental Hall، الجامعة الأمريكية بالقاهرة – ميدان التحرير | دار نشر الجامعة الأمريكية بالقاهرة (AUC Press) | https://thesalonculture.com/salon-event/%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d9%88%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d9%83%d8%aa%d8%a7%d8%a8-%d8%ad%d9%8a%d8%a7%d8%a9-%d8%a3%d9%85%d9%86%d8%ad%d8%aa%d8%a8-%d8%a7%d8%a8%d9%86-%d8%ad%d8%a7/
 - ID 606 | 2026-12-06 19:00 | ended | منتدى بيت الشعر العربي: مناقشة ديوان «والخطوة ليها عيون» | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d9%85%d9%86%d8%aa%d8%af%d9%89-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%af%d9%8a%d9%88%d8%a7%d9%86-%d9%88/
 - ID 595 | 2026-12-08 12:30 | ended | لقاءات «أجمل ما قرأت» — 8 ديسمبر | مركز جمال عبد الناصر الثقافي – 12 شارع قنواتي، باكوس، الإسكندرية | مركز جمال عبد الناصر الثقافي (صندوق التنمية الثقافية) | https://thesalonculture.com/salon-event/%d9%84%d9%82%d8%a7%d8%a1%d8%a7%d8%aa-%d8%a3%d8%ac%d9%85%d9%84-%d9%85%d8%a7-%d9%82%d8%b1%d8%a3%d8%aa-8-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
+- ID 587 | 2026-12-10 10:30 to 12:00 | ended | لقاء مع مؤلفة كتاب Focus Like A Dentist | ديوان الجونة (Diwan Gouna) – الجونة، البحر الأحمر | ديوان بالتعاون مع Gouna Photo Week | https://thesalonculture.com/salon-event/%d9%84%d9%82%d8%a7%d8%a1-%d9%85%d8%b9-%d9%85%d8%a4%d9%84%d9%81%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8-focus-like-a-dentist/
 
 ## END OF INVENTORY
 
 - returned_count: 64
-- snapshot_id: 20261209T214533Z-491e042c
+- snapshot_id: 20261210T105107Z-1c78e5e4
