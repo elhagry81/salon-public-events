@@ -11,89 +11,25 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: upcoming-events
 - scope: upcoming
-- snapshot_id: 20261210T105107Z-1c78e5e4
+- snapshot_id: 20261211T044731Z-b7e19145
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-12-10T10:51:06Z
-- mirrored_at: 2026-12-10T10:51:07Z
-- stale_after: 2026-12-10T13:51:07Z
+- source_generated_at: 2026-12-11T04:47:30Z
+- mirrored_at: 2026-12-11T04:47:31Z
+- stale_after: 2026-12-11T07:47:31Z
 - timezone: Africa/Cairo
 - total_published: 64
-- total_upcoming: 24
-- total_archive: 40
-- returned_count: 24
+- total_upcoming: 22
+- total_archive: 42
+- returned_count: 22
 - source_pages: 1
 - source_pages_read: 1
 - pagination_complete: yes
-- records_sha256: 40478c7043b4a072ed277d42b6d5850be237293c5377374f27cd62364eb11256
+- records_sha256: bcf37befc8e7504522054e00bb3b5b7ae9c765900299481f2d7585768233e9d3
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
-## Event 1 of 24
-
-- id: 612
-- title: مناقشة كتاب «تحت سطح العالم»
-- event_type: ندوة كتاب
-- book_title: «تحت سطح العالم» — د. غادة لبيب
-- start_date: 2026-12-10
-- start_time: 18:30
-- start_datetime: 2026-12-10T18:30:00+02:00
-- end_date: (not published)
-- end_time: (not published)
-- end_datetime: (not published)
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: الشيخ زايد
-- venue: مكتبة ببليوتك – أركان بلازا، مبنى 10، الدور الثاني، الشيخ زايد
-- organizer: نادي الكتاب العربي «لقاء» بالتعاون مع مكتبة ببليوتك
-- guest_moderator: (not published)
-- price: الدعوة عامة
-- registration_url: (not published)
-- source_url: https://bibliothek-eg.com/ar/blogs/art-exhibitions-cairo-literary-events/%D9%86%D8%A7%D8%AF%D9%89-%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A8-%D8%A8%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%89-3
-- description: نادي الكتاب العربي «لقاء» يناقش كتاب «تحت سطح العالم» للدكتورة غادة لبيب، ويدير الحوار د. لنا عبد الرحمن وأ. منى أبو النصر، في مكتبة ببليوتك بالشيخ زايد.
-- details: نادي الكتاب العربي «لقاء» يناقش كتاب «تحت سطح العالم» للدكتورة غادة لبيب، ويدير الحوار د. لنا عبد الرحمن وأ. منى أبو النصر، في مكتبة ببليوتك بالشيخ زايد. الموعد: الخميس 10 ديسمبر 2026 في السادسة والنصف مساءً. الدعوة عامة للحضور. لم يُعلن موعد الانتهاء. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: نادي الكتاب العربي «لقاء» بالتعاون مع مكتبة ببليوتك. صفحة الفعالية لدى مكتبة ببليوتك: https://bibliothek-eg.com/ar/blogs/art-exhibitions-cairo-literary-events/نادى-الكتاب-بالعربى-3 آخر تحقق من المصدر الرسمي: 8 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8-%d8%aa%d8%ad%d8%aa-%d8%b3%d8%b7%d8%ad-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85/
-- last_modified: 2026-12-08T16:58:22Z
-- status: upcoming
-- status_label: فعالية قادمة
-- cancelled: no
-- postponed: no
-
-## Event 2 of 24
-
-- id: 421
-- title: حفل جائزة نجيب محفوظ للأدب 2026
-- event_type: فعالية ثقافية
-- book_title: الروايات المرشحة لميدالية نجيب محفوظ للأدب 2026
-- start_date: 2026-12-10
-- start_time: 19:00
-- start_datetime: 2026-12-10T19:00:00+02:00
-- end_date: (not published)
-- end_time: (not published)
-- end_datetime: (not published)
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: القاهرة
-- venue: Oriental Hall، الجامعة الأمريكية بالقاهرة – ميدان التحرير
-- organizer: دار نشر الجامعة الأمريكية بالقاهرة (AUC Press)
-- guest_moderator: (not published)
-- price: مفتوح للجمهور بتسجيل مسبق
-- registration_url: https://forms.gle/ga6QF1YDy8ZeSPPDA
-- source_url: https://aucpress.com/events/the-naguib-mahfouz-medal-for-literature-award-ceremony-2026/
-- description: حفل ميدالية نجيب محفوظ للأدب لعام 2026، ويُعلن فيه اسم الرواية الفائزة من بين ست روايات في القائمة القصيرة. الحفل باللغة العربية ومفتوح للجمهور بتسجيل مسبق.
-- details: حفل ميدالية نجيب محفوظ للأدب لعام 2026، ويُعلن فيه اسم الرواية الفائزة من بين ست روايات في القائمة القصيرة. الحفل باللغة العربية ومفتوح للجمهور بتسجيل مسبق. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: دار نشر الجامعة الأمريكية بالقاهرة (AUC Press). صفحة الحفل لدى AUC Press: https://aucpress.com/events/the-naguib-mahfouz-medal-for-literature-award-ceremony-2026/ نموذج التسجيل من AUC Press: https://forms.gle/ga6QF1YDy8ZeSPPDA آخر تحقق من المصدر الرسمي: 11 نوفمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d8%ad%d9%81%d9%84-%d8%ac%d8%a7%d8%a6%d8%b2%d8%a9-%d9%86%d8%ac%d9%8a%d8%a8-%d9%85%d8%ad%d9%81%d9%88%d8%b8-%d9%84%d9%84%d8%a3%d8%af%d8%a8-2026/
-- last_modified: 2026-11-11T11:24:30Z
-- status: upcoming
-- status_label: فعالية قادمة
-- cancelled: no
-- postponed: no
-
-## Event 3 of 24
+## Event 1 of 22
 
 - id: 594
 - title: مغامرات حكي كتاب «ونس» مع سماء أيمن
@@ -125,7 +61,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 4 of 24
+## Event 2 of 22
 
 - id: 613
 - title: تعليم الكتابة الإبداعية للأطفال مع سماح أبو بكر عزت
@@ -157,7 +93,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 5 of 24
+## Event 3 of 22
 
 - id: 614
 - title: عن الشعر والسفر — فصول من كتاب جديد للشاعر زين العابدين فؤاد
@@ -189,7 +125,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 6 of 24
+## Event 4 of 22
 
 - id: 588
 - title: ألاعيب كتابة
@@ -221,7 +157,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 7 of 24
+## Event 5 of 22
 
 - id: 589
 - title: ورشة الكتابة الإبداعية وصناعة الزينز
@@ -253,7 +189,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 8 of 24
+## Event 6 of 22
 
 - id: 599
 - title: ملتقى وورشة بيت الشعر العربي
@@ -285,7 +221,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 9 of 24
+## Event 7 of 22
 
 - id: 602
 - title: ملتقى وورشة بيت الشعر العربي — 13 ديسمبر
@@ -317,7 +253,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 10 of 24
+## Event 8 of 22
 
 - id: 607
 - title: منتدى بيت الشعر العربي: مناقشة ديوان «يمشون في السماء»
@@ -349,7 +285,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 11 of 24
+## Event 9 of 22
 
 - id: 615
 - title: حفل توقيع ومناقشة كتاب «المسكوت عنه.. بالرغم من كل الصعاب»
@@ -381,7 +317,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 12 of 24
+## Event 10 of 22
 
 - id: 596
 - title: لقاءات «أجمل ما قرأت» — 15 ديسمبر
@@ -413,7 +349,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 13 of 24
+## Event 11 of 22
 
 - id: 616
 - title: ما وراء الغلاف — لقاء مع الروائي أسامة عبد الرؤوف الشاذلي
@@ -445,7 +381,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 14 of 24
+## Event 12 of 22
 
 - id: 590
 - title: مغامرات حكي قصة الأختين هنا وشفا
@@ -477,7 +413,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 15 of 24
+## Event 13 of 22
 
 - id: 591
 - title: جلسة حكي The Cat in the Hat — 18 ديسمبر
@@ -509,7 +445,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 16 of 24
+## Event 14 of 22
 
 - id: 603
 - title: ملتقى وورشة بيت الشعر العربي — 19 ديسمبر
@@ -541,7 +477,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 17 of 24
+## Event 15 of 22
 
 - id: 604
 - title: ملتقى وورشة بيت الشعر العربي — 20 ديسمبر
@@ -573,7 +509,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 18 of 24
+## Event 16 of 22
 
 - id: 608
 - title: صالون الشاعر أحمد عبد المعطي حجازي: الاحتفال باليوم العالمي للغة العربية
@@ -605,7 +541,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 19 of 24
+## Event 17 of 22
 
 - id: 597
 - title: لقاءات «أجمل ما قرأت» — 22 ديسمبر
@@ -637,7 +573,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 20 of 24
+## Event 18 of 22
 
 - id: 592
 - title: حفل توقيع ونقاش كتاب غواية
@@ -669,7 +605,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 21 of 24
+## Event 19 of 22
 
 - id: 605
 - title: ملتقى وورشة بيت الشعر العربي — 26 ديسمبر
@@ -701,7 +637,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 22 of 24
+## Event 20 of 22
 
 - id: 609
 - title: حلقة القاهرة النقدية: «ناقد ومشروع.. معجب الزهراني»
@@ -733,7 +669,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 23 of 24
+## Event 21 of 22
 
 - id: 598
 - title: لقاءات «أجمل ما قرأت» — 29 ديسمبر
@@ -765,7 +701,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 24 of 24
+## Event 22 of 22
 
 - id: 423
 - title: معرض القاهرة الدولي للكتاب — الدورة 58
@@ -800,6 +736,6 @@ Status describes the moment source_generated_at. Times are Cairo time.
 ## END OF INVENTORY
 
 - marker: END OF INVENTORY
-- returned_count: 24
+- returned_count: 22
 - last_event_id: 423
-- snapshot_id: 20261210T105107Z-1c78e5e4
+- snapshot_id: 20261211T044731Z-b7e19145

@@ -6,14 +6,14 @@ The website is the authority. This repository holds only what visitors can alrea
 ## Snapshot
 
 - schema_version: 1.0
-- snapshot_id: 20261210T105107Z-1c78e5e4
+- snapshot_id: 20261211T044731Z-b7e19145
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
-- source_generated_at: 2026-12-10T10:51:06Z
-- mirrored_at: 2026-12-10T10:51:07Z
-- stale_after: 2026-12-10T13:51:07Z
+- source_generated_at: 2026-12-11T04:47:30Z
+- mirrored_at: 2026-12-11T04:47:31Z
+- stale_after: 2026-12-11T07:47:31Z
 - total_published: 64
-- total_upcoming: 24
-- total_archive: 40
+- total_upcoming: 22
+- total_archive: 42
 - returned_count: 64
 - pagination_complete: yes
 
@@ -42,8 +42,6 @@ The list below is a short form. The files above hold every public field of every
 
 ## Upcoming and current events
 
-- ID 612 | 2026-12-10 18:30 | upcoming | مناقشة كتاب «تحت سطح العالم» | مكتبة ببليوتك – أركان بلازا، مبنى 10، الدور الثاني، الشيخ زايد | نادي الكتاب العربي «لقاء» بالتعاون مع مكتبة ببليوتك | https://thesalonculture.com/salon-event/%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8-%d8%aa%d8%ad%d8%aa-%d8%b3%d8%b7%d8%ad-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85/
-- ID 421 | 2026-12-10 19:00 | upcoming | حفل جائزة نجيب محفوظ للأدب 2026 | Oriental Hall، الجامعة الأمريكية بالقاهرة – ميدان التحرير | دار نشر الجامعة الأمريكية بالقاهرة (AUC Press) | https://thesalonculture.com/salon-event/%d8%ad%d9%81%d9%84-%d8%ac%d8%a7%d8%a6%d8%b2%d8%a9-%d9%86%d8%ac%d9%8a%d8%a8-%d9%85%d8%ad%d9%81%d9%88%d8%b8-%d9%84%d9%84%d8%a3%d8%af%d8%a8-2026/
 - ID 594 | 2026-12-11 09:30 to 11:00 | upcoming | مغامرات حكي كتاب «ونس» مع سماء أيمن | ديوان الجونة (Diwan Gouna) – الجونة، البحر الأحمر | Diwan Kids بالتعاون مع El Gouna Photo Week | https://thesalonculture.com/salon-event/%d9%85%d8%ba%d8%a7%d9%85%d8%b1%d8%a7%d8%aa-%d8%ad%d9%83%d9%8a-%d9%83%d8%aa%d8%a7%d8%a8-%d9%88%d9%86%d8%b3-%d9%85%d8%b9-%d8%b3%d9%85%d8%a7%d8%a1-%d8%a3%d9%8a%d9%85%d9%86/
 - ID 613 | 2026-12-11 11:00 | upcoming | تعليم الكتابة الإبداعية للأطفال مع سماح أبو بكر عزت | مكتبة مصر العامة الرئيسية – 4 شارع جمال حمدان، متفرع من شارع النيل، الدقي، الجيزة | مكتبة مصر العامة | https://thesalonculture.com/salon-event/%d8%aa%d8%b9%d9%84%d9%8a%d9%85-%d8%a7%d9%84%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d8%a5%d8%a8%d8%af%d8%a7%d8%b9%d9%8a%d8%a9-%d9%84%d9%84%d8%a3%d8%b7%d9%81%d8%a7%d9%84-%d9%85%d8%b9-%d8%b3%d9%85/
 - ID 614 | 2026-12-11 17:30 | upcoming | عن الشعر والسفر — فصول من كتاب جديد للشاعر زين العابدين فؤاد | مكتبة مصر الجديدة العامة – 42 شارع العروبة، تقاطع شارع بيروت، مصر الجديدة، القاهرة | مكتبة مصر الجديدة العامة (جمعية مصر الجديدة) | https://thesalonculture.com/salon-event/%d8%b9%d9%86-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d9%88%d8%a7%d9%84%d8%b3%d9%81%d8%b1-%d9%81%d8%b5%d9%88%d9%84-%d9%85%d9%86-%d9%83%d8%aa%d8%a7%d8%a8-%d8%ac%d8%af%d9%8a%d8%af-%d9%84%d9%84%d8%b4/
@@ -109,8 +107,10 @@ The list below is a short form. The files above hold every public field of every
 - ID 606 | 2026-12-06 19:00 | ended | منتدى بيت الشعر العربي: مناقشة ديوان «والخطوة ليها عيون» | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d9%85%d9%86%d8%aa%d8%af%d9%89-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%af%d9%8a%d9%88%d8%a7%d9%86-%d9%88/
 - ID 595 | 2026-12-08 12:30 | ended | لقاءات «أجمل ما قرأت» — 8 ديسمبر | مركز جمال عبد الناصر الثقافي – 12 شارع قنواتي، باكوس، الإسكندرية | مركز جمال عبد الناصر الثقافي (صندوق التنمية الثقافية) | https://thesalonculture.com/salon-event/%d9%84%d9%82%d8%a7%d8%a1%d8%a7%d8%aa-%d8%a3%d8%ac%d9%85%d9%84-%d9%85%d8%a7-%d9%82%d8%b1%d8%a3%d8%aa-8-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
 - ID 587 | 2026-12-10 10:30 to 12:00 | ended | لقاء مع مؤلفة كتاب Focus Like A Dentist | ديوان الجونة (Diwan Gouna) – الجونة، البحر الأحمر | ديوان بالتعاون مع Gouna Photo Week | https://thesalonculture.com/salon-event/%d9%84%d9%82%d8%a7%d8%a1-%d9%85%d8%b9-%d9%85%d8%a4%d9%84%d9%81%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8-focus-like-a-dentist/
+- ID 612 | 2026-12-10 18:30 | ended | مناقشة كتاب «تحت سطح العالم» | مكتبة ببليوتك – أركان بلازا، مبنى 10، الدور الثاني، الشيخ زايد | نادي الكتاب العربي «لقاء» بالتعاون مع مكتبة ببليوتك | https://thesalonculture.com/salon-event/%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8-%d8%aa%d8%ad%d8%aa-%d8%b3%d8%b7%d8%ad-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85/
+- ID 421 | 2026-12-10 19:00 | ended | حفل جائزة نجيب محفوظ للأدب 2026 | Oriental Hall، الجامعة الأمريكية بالقاهرة – ميدان التحرير | دار نشر الجامعة الأمريكية بالقاهرة (AUC Press) | https://thesalonculture.com/salon-event/%d8%ad%d9%81%d9%84-%d8%ac%d8%a7%d8%a6%d8%b2%d8%a9-%d9%86%d8%ac%d9%8a%d8%a8-%d9%85%d8%ad%d9%81%d9%88%d8%b8-%d9%84%d9%84%d8%a3%d8%af%d8%a8-2026/
 
 ## END OF INVENTORY
 
 - returned_count: 64
-- snapshot_id: 20261210T105107Z-1c78e5e4
+- snapshot_id: 20261211T044731Z-b7e19145
