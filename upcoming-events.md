@@ -11,121 +11,25 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: upcoming-events
 - scope: upcoming
-- snapshot_id: 20261211T044731Z-b7e19145
+- snapshot_id: 20261211T222725Z-4db5b13e
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-12-11T04:47:30Z
-- mirrored_at: 2026-12-11T04:47:31Z
-- stale_after: 2026-12-11T07:47:31Z
+- source_generated_at: 2026-12-11T22:27:24Z
+- mirrored_at: 2026-12-11T22:27:25Z
+- stale_after: 2026-12-12T01:27:25Z
 - timezone: Africa/Cairo
 - total_published: 64
-- total_upcoming: 22
-- total_archive: 42
-- returned_count: 22
+- total_upcoming: 19
+- total_archive: 45
+- returned_count: 19
 - source_pages: 1
 - source_pages_read: 1
 - pagination_complete: yes
-- records_sha256: bcf37befc8e7504522054e00bb3b5b7ae9c765900299481f2d7585768233e9d3
+- records_sha256: 3bab4c627e6d301db09a1d2df0bb1aaa12f6eae1e4c86bf5ffc017c7c8e53914
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
-## Event 1 of 22
-
-- id: 594
-- title: مغامرات حكي كتاب «ونس» مع سماء أيمن
-- event_type: جلسة قراءة
-- book_title: «ونس»
-- start_date: 2026-12-11
-- start_time: 09:30
-- start_datetime: 2026-12-11T09:30:00+02:00
-- end_date: (not published)
-- end_time: 11:00
-- end_datetime: 2026-12-11T11:00:00+02:00
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: الجونة
-- venue: ديوان الجونة (Diwan Gouna) – الجونة، البحر الأحمر
-- organizer: Diwan Kids بالتعاون مع El Gouna Photo Week
-- guest_moderator: (not published)
-- price: (not published)
-- registration_url: (not published)
-- source_url: https://diwanegypt.com/event/storytime-adventures-ونس/
-- description: جلسة حكي للأطفال من سن 7 سنوات لكتاب «ونس» مع سماء أيمن في ديوان الجونة، ضمن Gouna Photo Week بالتعاون مع ديوان.
-- details: جلسة حكي للأطفال من سن 7 سنوات لكتاب «ونس» مع سماء أيمن في ديوان الجونة، ضمن Gouna Photo Week بالتعاون مع ديوان. لم تُعلن رسوم أو طريقة تسجيل. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: Diwan Kids بالتعاون مع El Gouna Photo Week. صفحة الفعالية لدى ديوان: https://diwanegypt.com/event/storytime-adventures-ونس/ الملصق الرسمي لدى ديوان: https://diwanegypt.com/wp-content/uploads/2026/11/مغامرات-حكي.jpg-ديسمبر.jpg-website.jpg آخر تحقق من المصدر الرسمي: 1 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d9%85%d8%ba%d8%a7%d9%85%d8%b1%d8%a7%d8%aa-%d8%ad%d9%83%d9%8a-%d9%83%d8%aa%d8%a7%d8%a8-%d9%88%d9%86%d8%b3-%d9%85%d8%b9-%d8%b3%d9%85%d8%a7%d8%a1-%d8%a3%d9%8a%d9%85%d9%86/
-- last_modified: 2026-12-01T17:39:12Z
-- status: upcoming
-- status_label: فعالية قادمة
-- cancelled: no
-- postponed: no
-
-## Event 2 of 22
-
-- id: 613
-- title: تعليم الكتابة الإبداعية للأطفال مع سماح أبو بكر عزت
-- event_type: ورشة كتابة
-- book_title: (not published)
-- start_date: 2026-12-11
-- start_time: 11:00
-- start_datetime: 2026-12-11T11:00:00+02:00
-- end_date: (not published)
-- end_time: (not published)
-- end_datetime: (not published)
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: الجيزة
-- venue: مكتبة مصر العامة الرئيسية – 4 شارع جمال حمدان، متفرع من شارع النيل، الدقي، الجيزة
-- organizer: مكتبة مصر العامة
-- guest_moderator: (not published)
-- price: مجاني بأسبقية التسجيل
-- registration_url: (not published)
-- source_url: https://mpl.org.eg/en/samah-abu-bakr-ezzat-at-the-misr-public-library-a-workshop-to-discover-childrens-talents-in-creative-writing/
-- description: ورشة «تعليم الكتابة الإبداعية للأطفال» تقدمها الإعلامية والكاتبة سماح أبو بكر عزت في مكتبة مصر العامة الرئيسية بالدقي، للأطفال من 8 إلى 14 عامًا.
-- details: ورشة «تعليم الكتابة الإبداعية للأطفال» تقدمها الإعلامية والكاتبة سماح أبو بكر عزت في مكتبة مصر العامة الرئيسية بالدقي، للأطفال من 8 إلى 14 عامًا. الموعد: الجمعة 11 ديسمبر 2026 في الحادية عشرة صباحًا. الفئة العمرية: من 8 إلى 14 سنة. الحضور مجاني بأسبقية التسجيل، والتسجيل عبر واتساب مكتبة الأطفال كما هو منشور في صفحة الفعالية لدى مكتبة مصر العامة. لم يُعلن موعد الانتهاء. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: مكتبة مصر العامة. صفحة الفعالية لدى مكتبة مصر العامة: https://mpl.org.eg/en/samah-abu-bakr-ezzat-at-the-misr-public-library-a-workshop-to-discover-childrens-talents-in-creative-writing/ آخر تحقق من المصدر الرسمي: 8 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d8%aa%d8%b9%d9%84%d9%8a%d9%85-%d8%a7%d9%84%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d8%a5%d8%a8%d8%af%d8%a7%d8%b9%d9%8a%d8%a9-%d9%84%d9%84%d8%a3%d8%b7%d9%81%d8%a7%d9%84-%d9%85%d8%b9-%d8%b3%d9%85/
-- last_modified: 2026-12-08T16:58:22Z
-- status: upcoming
-- status_label: فعالية قادمة
-- cancelled: no
-- postponed: no
-
-## Event 3 of 22
-
-- id: 614
-- title: عن الشعر والسفر — فصول من كتاب جديد للشاعر زين العابدين فؤاد
-- event_type: ندوة كتاب
-- book_title: فصول من كتاب جديد — زين العابدين فؤاد
-- start_date: 2026-12-11
-- start_time: 17:30
-- start_datetime: 2026-12-11T17:30:00+02:00
-- end_date: (not published)
-- end_time: (not published)
-- end_datetime: (not published)
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: القاهرة
-- venue: مكتبة مصر الجديدة العامة – 42 شارع العروبة، تقاطع شارع بيروت، مصر الجديدة، القاهرة
-- organizer: مكتبة مصر الجديدة العامة (جمعية مصر الجديدة)
-- guest_moderator: (not published)
-- price: دعوة عامة ومجانية
-- registration_url: (not published)
-- source_url: https://misralgadeda.org/event/%d8%b9%d9%86-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d9%88%d8%a7%d9%84%d8%b3%d9%81%d8%b1-%d8%a8%d9%85%d9%83%d8%aa%d8%a8%d8%a9-%d9%85%d8%b5%d8%b1-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d8%a7%d9%84/
-- description: أمسية «عن الشعر والسفر» يقدم فيها الشاعر زين العابدين فؤاد فصولًا من كتاب جديد، في مكتبة مصر الجديدة العامة.
-- details: أمسية «عن الشعر والسفر» يقدم فيها الشاعر زين العابدين فؤاد فصولًا من كتاب جديد، في مكتبة مصر الجديدة العامة. الموعد: الجمعة 11 ديسمبر 2026 في الخامسة والنصف مساءً. الدعوة عامة ومجانية. لم يُعلن موعد الانتهاء. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: مكتبة مصر الجديدة العامة (جمعية مصر الجديدة). صفحة الفعالية لدى جمعية مصر الجديدة: https://misralgadeda.org/event/عن-الشعر-والسفر-بمكتبة-مصر-الجديدة-ال/ آخر تحقق من المصدر الرسمي: 8 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d8%b9%d9%86-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d9%88%d8%a7%d9%84%d8%b3%d9%81%d8%b1-%d9%81%d8%b5%d9%88%d9%84-%d9%85%d9%86-%d9%83%d8%aa%d8%a7%d8%a8-%d8%ac%d8%af%d9%8a%d8%af-%d9%84%d9%84%d8%b4/
-- last_modified: 2026-12-08T16:58:22Z
-- status: upcoming
-- status_label: فعالية قادمة
-- cancelled: no
-- postponed: no
-
-## Event 4 of 22
+## Event 1 of 19
 
 - id: 588
 - title: ألاعيب كتابة
@@ -157,7 +61,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 5 of 22
+## Event 2 of 19
 
 - id: 589
 - title: ورشة الكتابة الإبداعية وصناعة الزينز
@@ -189,7 +93,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 6 of 22
+## Event 3 of 19
 
 - id: 599
 - title: ملتقى وورشة بيت الشعر العربي
@@ -221,7 +125,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 7 of 22
+## Event 4 of 19
 
 - id: 602
 - title: ملتقى وورشة بيت الشعر العربي — 13 ديسمبر
@@ -253,7 +157,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 8 of 22
+## Event 5 of 19
 
 - id: 607
 - title: منتدى بيت الشعر العربي: مناقشة ديوان «يمشون في السماء»
@@ -285,7 +189,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 9 of 22
+## Event 6 of 19
 
 - id: 615
 - title: حفل توقيع ومناقشة كتاب «المسكوت عنه.. بالرغم من كل الصعاب»
@@ -317,7 +221,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 10 of 22
+## Event 7 of 19
 
 - id: 596
 - title: لقاءات «أجمل ما قرأت» — 15 ديسمبر
@@ -349,7 +253,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 11 of 22
+## Event 8 of 19
 
 - id: 616
 - title: ما وراء الغلاف — لقاء مع الروائي أسامة عبد الرؤوف الشاذلي
@@ -381,7 +285,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 12 of 22
+## Event 9 of 19
 
 - id: 590
 - title: مغامرات حكي قصة الأختين هنا وشفا
@@ -413,7 +317,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 13 of 22
+## Event 10 of 19
 
 - id: 591
 - title: جلسة حكي The Cat in the Hat — 18 ديسمبر
@@ -445,7 +349,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 14 of 22
+## Event 11 of 19
 
 - id: 603
 - title: ملتقى وورشة بيت الشعر العربي — 19 ديسمبر
@@ -477,7 +381,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 15 of 22
+## Event 12 of 19
 
 - id: 604
 - title: ملتقى وورشة بيت الشعر العربي — 20 ديسمبر
@@ -509,7 +413,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 16 of 22
+## Event 13 of 19
 
 - id: 608
 - title: صالون الشاعر أحمد عبد المعطي حجازي: الاحتفال باليوم العالمي للغة العربية
@@ -541,7 +445,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 17 of 22
+## Event 14 of 19
 
 - id: 597
 - title: لقاءات «أجمل ما قرأت» — 22 ديسمبر
@@ -573,7 +477,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 18 of 22
+## Event 15 of 19
 
 - id: 592
 - title: حفل توقيع ونقاش كتاب غواية
@@ -605,7 +509,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 19 of 22
+## Event 16 of 19
 
 - id: 605
 - title: ملتقى وورشة بيت الشعر العربي — 26 ديسمبر
@@ -637,7 +541,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 20 of 22
+## Event 17 of 19
 
 - id: 609
 - title: حلقة القاهرة النقدية: «ناقد ومشروع.. معجب الزهراني»
@@ -669,7 +573,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 21 of 22
+## Event 18 of 19
 
 - id: 598
 - title: لقاءات «أجمل ما قرأت» — 29 ديسمبر
@@ -701,7 +605,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 22 of 22
+## Event 19 of 19
 
 - id: 423
 - title: معرض القاهرة الدولي للكتاب — الدورة 58
@@ -736,6 +640,6 @@ Status describes the moment source_generated_at. Times are Cairo time.
 ## END OF INVENTORY
 
 - marker: END OF INVENTORY
-- returned_count: 22
+- returned_count: 19
 - last_event_id: 423
-- snapshot_id: 20261211T044731Z-b7e19145
+- snapshot_id: 20261211T222725Z-4db5b13e
