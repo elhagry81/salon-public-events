@@ -6,11 +6,11 @@ The website is the authority. This repository holds only what visitors can alrea
 ## Snapshot
 
 - schema_version: 1.0
-- snapshot_id: 20261211T222725Z-4db5b13e
+- snapshot_id: 20261212T115924Z-c0158feb
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
-- source_generated_at: 2026-12-11T22:27:24Z
-- mirrored_at: 2026-12-11T22:27:25Z
-- stale_after: 2026-12-12T01:27:25Z
+- source_generated_at: 2026-12-12T11:59:24Z
+- mirrored_at: 2026-12-12T11:59:24Z
+- stale_after: 2026-12-12T14:59:24Z
 - total_published: 64
 - total_upcoming: 19
 - total_archive: 45
@@ -42,7 +42,7 @@ The list below is a short form. The files above hold every public field of every
 
 ## Upcoming and current events
 
-- ID 588 | 2026-12-12 13:00 to 17:00 | upcoming | ألاعيب كتابة | Jrny Office – المعادي، القاهرة | أميرة الجوهري | https://thesalonculture.com/salon-event/%d8%a3%d9%84%d8%a7%d8%b9%d9%8a%d8%a8-%d9%83%d8%aa%d8%a7%d8%a8%d8%a9/
+- ID 588 | 2026-12-12 13:00 to 17:00 | ongoing | ألاعيب كتابة | Jrny Office – المعادي، القاهرة | أميرة الجوهري | https://thesalonculture.com/salon-event/%d8%a3%d9%84%d8%a7%d8%b9%d9%8a%d8%a8-%d9%83%d8%aa%d8%a7%d8%a8%d8%a9/
 - ID 589 | 2026-12-12 15:00 to 20:00 | upcoming | ورشة الكتابة الإبداعية وصناعة الزينز | El Ashry Studios – الزمالك، القاهرة | El Ashry Studios | https://thesalonculture.com/salon-event/%d9%88%d8%b1%d8%b4%d8%a9-%d8%a7%d9%84%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d8%a5%d8%a8%d8%af%d8%a7%d8%b9%d9%8a%d8%a9-%d9%88%d8%b5%d9%86%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%b2%d9%8a%d9%86%d8%b2/
 - ID 599 | 2026-12-12 17:00 | upcoming | ملتقى وورشة بيت الشعر العربي | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a/
 - ID 602 | 2026-12-13 17:00 | upcoming | ملتقى وورشة بيت الشعر العربي — 13 ديسمبر | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-13-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
@@ -113,4 +113,4 @@ The list below is a short form. The files above hold every public field of every
 ## END OF INVENTORY
 
 - returned_count: 64
-- snapshot_id: 20261211T222725Z-4db5b13e
+- snapshot_id: 20261212T115924Z-c0158feb
