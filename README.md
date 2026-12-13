@@ -6,14 +6,14 @@ The website is the authority. This repository holds only what visitors can alrea
 ## Snapshot
 
 - schema_version: 1.0
-- snapshot_id: 20261212T115924Z-c0158feb
+- snapshot_id: 20261213T045545Z-c740437c
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
-- source_generated_at: 2026-12-12T11:59:24Z
-- mirrored_at: 2026-12-12T11:59:24Z
-- stale_after: 2026-12-12T14:59:24Z
+- source_generated_at: 2026-12-13T04:55:45Z
+- mirrored_at: 2026-12-13T04:55:45Z
+- stale_after: 2026-12-13T07:55:45Z
 - total_published: 64
-- total_upcoming: 19
-- total_archive: 45
+- total_upcoming: 16
+- total_archive: 48
 - returned_count: 64
 - pagination_complete: yes
 
@@ -42,9 +42,6 @@ The list below is a short form. The files above hold every public field of every
 
 ## Upcoming and current events
 
-- ID 588 | 2026-12-12 13:00 to 17:00 | ongoing | ألاعيب كتابة | Jrny Office – المعادي، القاهرة | أميرة الجوهري | https://thesalonculture.com/salon-event/%d8%a3%d9%84%d8%a7%d8%b9%d9%8a%d8%a8-%d9%83%d8%aa%d8%a7%d8%a8%d8%a9/
-- ID 589 | 2026-12-12 15:00 to 20:00 | upcoming | ورشة الكتابة الإبداعية وصناعة الزينز | El Ashry Studios – الزمالك، القاهرة | El Ashry Studios | https://thesalonculture.com/salon-event/%d9%88%d8%b1%d8%b4%d8%a9-%d8%a7%d9%84%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d8%a5%d8%a8%d8%af%d8%a7%d8%b9%d9%8a%d8%a9-%d9%88%d8%b5%d9%86%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%b2%d9%8a%d9%86%d8%b2/
-- ID 599 | 2026-12-12 17:00 | upcoming | ملتقى وورشة بيت الشعر العربي | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a/
 - ID 602 | 2026-12-13 17:00 | upcoming | ملتقى وورشة بيت الشعر العربي — 13 ديسمبر | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-13-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
 - ID 607 | 2026-12-13 19:00 | upcoming | منتدى بيت الشعر العربي: مناقشة ديوان «يمشون في السماء» | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d9%85%d9%86%d8%aa%d8%af%d9%89-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%af%d9%8a%d9%88%d8%a7%d9%86-%d9%8a/
 - ID 615 | 2026-12-14 18:00 | upcoming | حفل توقيع ومناقشة كتاب «المسكوت عنه.. بالرغم من كل الصعاب» | مكتبة ببليوتك – أركان بلازا، مبنى 10، الدور الثاني، الشيخ زايد | مكتبة ببليوتك (Bibliothek) | https://thesalonculture.com/salon-event/%d8%ad%d9%81%d9%84-%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d9%88%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d9%85%d8%b3%d9%83%d9%88%d8%aa-%d8%b9%d9%86%d9%87-%d8%a8%d8%a7/
@@ -109,8 +106,11 @@ The list below is a short form. The files above hold every public field of every
 - ID 594 | 2026-12-11 09:30 to 11:00 | ended | مغامرات حكي كتاب «ونس» مع سماء أيمن | ديوان الجونة (Diwan Gouna) – الجونة، البحر الأحمر | Diwan Kids بالتعاون مع El Gouna Photo Week | https://thesalonculture.com/salon-event/%d9%85%d8%ba%d8%a7%d9%85%d8%b1%d8%a7%d8%aa-%d8%ad%d9%83%d9%8a-%d9%83%d8%aa%d8%a7%d8%a8-%d9%88%d9%86%d8%b3-%d9%85%d8%b9-%d8%b3%d9%85%d8%a7%d8%a1-%d8%a3%d9%8a%d9%85%d9%86/
 - ID 613 | 2026-12-11 11:00 | ended | تعليم الكتابة الإبداعية للأطفال مع سماح أبو بكر عزت | مكتبة مصر العامة الرئيسية – 4 شارع جمال حمدان، متفرع من شارع النيل، الدقي، الجيزة | مكتبة مصر العامة | https://thesalonculture.com/salon-event/%d8%aa%d8%b9%d9%84%d9%8a%d9%85-%d8%a7%d9%84%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d8%a5%d8%a8%d8%af%d8%a7%d8%b9%d9%8a%d8%a9-%d9%84%d9%84%d8%a3%d8%b7%d9%81%d8%a7%d9%84-%d9%85%d8%b9-%d8%b3%d9%85/
 - ID 614 | 2026-12-11 17:30 | ended | عن الشعر والسفر — فصول من كتاب جديد للشاعر زين العابدين فؤاد | مكتبة مصر الجديدة العامة – 42 شارع العروبة، تقاطع شارع بيروت، مصر الجديدة، القاهرة | مكتبة مصر الجديدة العامة (جمعية مصر الجديدة) | https://thesalonculture.com/salon-event/%d8%b9%d9%86-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d9%88%d8%a7%d9%84%d8%b3%d9%81%d8%b1-%d9%81%d8%b5%d9%88%d9%84-%d9%85%d9%86-%d9%83%d8%aa%d8%a7%d8%a8-%d8%ac%d8%af%d9%8a%d8%af-%d9%84%d9%84%d8%b4/
+- ID 588 | 2026-12-12 13:00 to 17:00 | ended | ألاعيب كتابة | Jrny Office – المعادي، القاهرة | أميرة الجوهري | https://thesalonculture.com/salon-event/%d8%a3%d9%84%d8%a7%d8%b9%d9%8a%d8%a8-%d9%83%d8%aa%d8%a7%d8%a8%d8%a9/
+- ID 589 | 2026-12-12 15:00 to 20:00 | ended | ورشة الكتابة الإبداعية وصناعة الزينز | El Ashry Studios – الزمالك، القاهرة | El Ashry Studios | https://thesalonculture.com/salon-event/%d9%88%d8%b1%d8%b4%d8%a9-%d8%a7%d9%84%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d8%a5%d8%a8%d8%af%d8%a7%d8%b9%d9%8a%d8%a9-%d9%88%d8%b5%d9%86%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%b2%d9%8a%d9%86%d8%b2/
+- ID 599 | 2026-12-12 17:00 | ended | ملتقى وورشة بيت الشعر العربي | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a/
 
 ## END OF INVENTORY
 
 - returned_count: 64
-- snapshot_id: 20261212T115924Z-c0158feb
+- snapshot_id: 20261213T045545Z-c740437c

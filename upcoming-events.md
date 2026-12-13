@@ -11,121 +11,25 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: upcoming-events
 - scope: upcoming
-- snapshot_id: 20261212T115924Z-c0158feb
+- snapshot_id: 20261213T045545Z-c740437c
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-12-12T11:59:24Z
-- mirrored_at: 2026-12-12T11:59:24Z
-- stale_after: 2026-12-12T14:59:24Z
+- source_generated_at: 2026-12-13T04:55:45Z
+- mirrored_at: 2026-12-13T04:55:45Z
+- stale_after: 2026-12-13T07:55:45Z
 - timezone: Africa/Cairo
 - total_published: 64
-- total_upcoming: 19
-- total_archive: 45
-- returned_count: 19
+- total_upcoming: 16
+- total_archive: 48
+- returned_count: 16
 - source_pages: 1
 - source_pages_read: 1
 - pagination_complete: yes
-- records_sha256: f3833a50c6fa390c90accbd604a706ea77c1055161220b8ab33be59a119352bd
+- records_sha256: 95dde501c26f8866cb89832ae77a97065eb709e62b8cd8f3cf9a5d297dedf990
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
-## Event 1 of 19
-
-- id: 588
-- title: ألاعيب كتابة
-- event_type: ورشة كتابة
-- book_title: (not published)
-- start_date: 2026-12-12
-- start_time: 13:00
-- start_datetime: 2026-12-12T13:00:00+02:00
-- end_date: (not published)
-- end_time: 17:00
-- end_datetime: 2026-12-12T17:00:00+02:00
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: القاهرة
-- venue: Jrny Office – المعادي، القاهرة
-- organizer: أميرة الجوهري
-- guest_moderator: (not published)
-- price: 375 جنيه
-- registration_url: https://forms.gle/jizMRG1bkSidmpSh9
-- source_url: https://www.instagram.com/p/DgWsTXzofkt/
-- description: يوم كتابة على شكل لعبة جماعية تيسّره الكاتبة أميرة الجوهري، مؤلفة «هيدرا وأخريات»، بألعاب إبداعية وتمارين عملية تساعد المشاركين على كتابة قصة قصيرة كاملة. لا يشترط خبرة سابقة.
-- details: يوم كتابة على شكل لعبة جماعية تيسّره الكاتبة أميرة الجوهري، مؤلفة «هيدرا وأخريات»، بألعاب إبداعية وتمارين عملية تساعد المشاركين على كتابة قصة قصيرة كاملة. لا يشترط خبرة سابقة. الرسوم المعلنة: 375 جنيهًا. العدد المعلن: 12 مشاركًا فقط. الحجز عبر نموذج المنظِّمة، ولا يؤكد صالون توفر أماكن. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: أميرة الجوهري. إعلان الورشة لدى المنظِّمة على إنستجرام: https://www.instagram.com/p/DgWsTXzofkt/ رابط التسجيل لدى الجهة المنظمة: https://forms.gle/jizMRG1bkSidmpSh9 آخر تحقق من المصدر الرسمي: 1 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d8%a3%d9%84%d8%a7%d8%b9%d9%8a%d8%a8-%d9%83%d8%aa%d8%a7%d8%a8%d8%a9/
-- last_modified: 2026-12-01T11:07:29Z
-- status: ongoing
-- status_label: فعالية جارية الآن
-- cancelled: no
-- postponed: no
-
-## Event 2 of 19
-
-- id: 589
-- title: ورشة الكتابة الإبداعية وصناعة الزينز
-- event_type: ورشة كتابة
-- book_title: (not published)
-- start_date: 2026-12-12
-- start_time: 15:00
-- start_datetime: 2026-12-12T15:00:00+02:00
-- end_date: (not published)
-- end_time: 20:00
-- end_datetime: 2026-12-12T20:00:00+02:00
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: القاهرة
-- venue: El Ashry Studios – الزمالك، القاهرة
-- organizer: El Ashry Studios
-- guest_moderator: (not published)
-- price: 1100 جنيه
-- registration_url: https://elashrystudios.com/products/creative-writing-zines-making
-- source_url: https://elashrystudios.com/products/creative-writing-zines-making
-- description: ورشة مكثفة لمدة خمس ساعات مع Fatma El Zahraa في El Ashry Studios بالزمالك، تجمع الكتابة الإبداعية والحكي والرسم والكولاج وصناعة الزينز، مع فرصة لنشر أعمال المشاركين إلكترونيًا عبر «Millennial 3al A5er». لا تشترط خبرة سابقة.
-- details: ورشة مكثفة لمدة خمس ساعات مع Fatma El Zahraa في El Ashry Studios بالزمالك، تجمع الكتابة الإبداعية والحكي والرسم والكولاج وصناعة الزينز، مع فرصة لنشر أعمال المشاركين إلكترونيًا عبر «Millennial 3al A5er». لا تشترط خبرة سابقة. الرسوم المعلنة: 1100 جنيه، والحجز من صفحة الورشة لدى El Ashry Studios. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: El Ashry Studios. صفحة الورشة لدى El Ashry Studios: https://elashrystudios.com/products/creative-writing-zines-making آخر تحقق من المصدر الرسمي: 1 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d9%88%d8%b1%d8%b4%d8%a9-%d8%a7%d9%84%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d8%a5%d8%a8%d8%af%d8%a7%d8%b9%d9%8a%d8%a9-%d9%88%d8%b5%d9%86%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%b2%d9%8a%d9%86%d8%b2/
-- last_modified: 2026-12-01T11:07:29Z
-- status: upcoming
-- status_label: فعالية قادمة
-- cancelled: no
-- postponed: no
-
-## Event 3 of 19
-
-- id: 599
-- title: ملتقى وورشة بيت الشعر العربي
-- event_type: ورشة كتابة
-- book_title: (not published)
-- start_date: 2026-12-12
-- start_time: 17:00
-- start_datetime: 2026-12-12T17:00:00+02:00
-- end_date: (not published)
-- end_time: (not published)
-- end_datetime: (not published)
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: القاهرة
-- venue: بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة
-- organizer: بيت الشعر العربي
-- guest_moderator: (not published)
-- price: (not published)
-- registration_url: (not published)
-- source_url: https://www.cdf.gov.eg/?q=node/26614
-- description: ملتقى وورشة بيت الشعر العربي لمناقشة الأعمال الشعرية الجديدة ولاستقبال تجارب الشعراء الشباب، في بيت الشعر العربي بمنزل الست وسيلة خلف الجامع الأزهر.
-- details: ملتقى وورشة بيت الشعر العربي لمناقشة الأعمال الشعرية الجديدة ولاستقبال تجارب الشعراء الشباب، في بيت الشعر العربي بمنزل الست وسيلة خلف الجامع الأزهر. الموعد: السبت 12 ديسمبر 2026 في الخامسة مساءً. لم يُعلن موعد الانتهاء، ولم تُعلن رسوم أو طريقة تسجيل. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: بيت الشعر العربي. صفحة الفعالية لدى صندوق التنمية الثقافية: https://www.cdf.gov.eg/?q=node/26614 آخر تحقق من المصدر الرسمي: 1 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a/
-- last_modified: 2026-12-01T17:39:13Z
-- status: upcoming
-- status_label: فعالية قادمة
-- cancelled: no
-- postponed: no
-
-## Event 4 of 19
+## Event 1 of 16
 
 - id: 602
 - title: ملتقى وورشة بيت الشعر العربي — 13 ديسمبر
@@ -157,7 +61,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 5 of 19
+## Event 2 of 16
 
 - id: 607
 - title: منتدى بيت الشعر العربي: مناقشة ديوان «يمشون في السماء»
@@ -189,7 +93,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 6 of 19
+## Event 3 of 16
 
 - id: 615
 - title: حفل توقيع ومناقشة كتاب «المسكوت عنه.. بالرغم من كل الصعاب»
@@ -221,7 +125,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 7 of 19
+## Event 4 of 16
 
 - id: 596
 - title: لقاءات «أجمل ما قرأت» — 15 ديسمبر
@@ -253,7 +157,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 8 of 19
+## Event 5 of 16
 
 - id: 616
 - title: ما وراء الغلاف — لقاء مع الروائي أسامة عبد الرؤوف الشاذلي
@@ -285,7 +189,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 9 of 19
+## Event 6 of 16
 
 - id: 590
 - title: مغامرات حكي قصة الأختين هنا وشفا
@@ -317,7 +221,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 10 of 19
+## Event 7 of 16
 
 - id: 591
 - title: جلسة حكي The Cat in the Hat — 18 ديسمبر
@@ -349,7 +253,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 11 of 19
+## Event 8 of 16
 
 - id: 603
 - title: ملتقى وورشة بيت الشعر العربي — 19 ديسمبر
@@ -381,7 +285,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 12 of 19
+## Event 9 of 16
 
 - id: 604
 - title: ملتقى وورشة بيت الشعر العربي — 20 ديسمبر
@@ -413,7 +317,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 13 of 19
+## Event 10 of 16
 
 - id: 608
 - title: صالون الشاعر أحمد عبد المعطي حجازي: الاحتفال باليوم العالمي للغة العربية
@@ -445,7 +349,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 14 of 19
+## Event 11 of 16
 
 - id: 597
 - title: لقاءات «أجمل ما قرأت» — 22 ديسمبر
@@ -477,7 +381,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 15 of 19
+## Event 12 of 16
 
 - id: 592
 - title: حفل توقيع ونقاش كتاب غواية
@@ -509,7 +413,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 16 of 19
+## Event 13 of 16
 
 - id: 605
 - title: ملتقى وورشة بيت الشعر العربي — 26 ديسمبر
@@ -541,7 +445,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 17 of 19
+## Event 14 of 16
 
 - id: 609
 - title: حلقة القاهرة النقدية: «ناقد ومشروع.. معجب الزهراني»
@@ -573,7 +477,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 18 of 19
+## Event 15 of 16
 
 - id: 598
 - title: لقاءات «أجمل ما قرأت» — 29 ديسمبر
@@ -605,7 +509,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 19 of 19
+## Event 16 of 16
 
 - id: 423
 - title: معرض القاهرة الدولي للكتاب — الدورة 58
@@ -640,6 +544,6 @@ Status describes the moment source_generated_at. Times are Cairo time.
 ## END OF INVENTORY
 
 - marker: END OF INVENTORY
-- returned_count: 19
+- returned_count: 16
 - last_event_id: 423
-- snapshot_id: 20261212T115924Z-c0158feb
+- snapshot_id: 20261213T045545Z-c740437c
