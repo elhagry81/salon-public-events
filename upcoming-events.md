@@ -11,89 +11,25 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: upcoming-events
 - scope: upcoming
-- snapshot_id: 20261213T202458Z-965ff79e
+- snapshot_id: 20261213T223001Z-fbd2608e
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-12-13T20:24:58Z
-- mirrored_at: 2026-12-13T20:24:58Z
-- stale_after: 2026-12-13T23:24:58Z
+- source_generated_at: 2026-12-13T22:30:01Z
+- mirrored_at: 2026-12-13T22:30:01Z
+- stale_after: 2026-12-14T01:30:01Z
 - timezone: Africa/Cairo
-- total_published: 64
-- total_upcoming: 16
-- total_archive: 48
-- returned_count: 16
+- total_published: 70
+- total_upcoming: 20
+- total_archive: 50
+- returned_count: 20
 - source_pages: 1
 - source_pages_read: 1
 - pagination_complete: yes
-- records_sha256: b765c4df7576d7ca5dd9fa41001cb7237637f0625c9bc7a5d7ed5d1495be8e74
+- records_sha256: c9c2c4410be8c38c0a0c0544d431c3f61f2914a81a722e4713d0dcea01f4d741
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
-## Event 1 of 16
-
-- id: 602
-- title: ملتقى وورشة بيت الشعر العربي — 13 ديسمبر
-- event_type: ورشة كتابة
-- book_title: (not published)
-- start_date: 2026-12-13
-- start_time: 17:00
-- start_datetime: 2026-12-13T17:00:00+02:00
-- end_date: (not published)
-- end_time: (not published)
-- end_datetime: (not published)
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: القاهرة
-- venue: بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة
-- organizer: بيت الشعر العربي
-- guest_moderator: (not published)
-- price: (not published)
-- registration_url: (not published)
-- source_url: https://www.cdf.gov.eg/?q=node/26614
-- description: ملتقى وورشة بيت الشعر العربي لمناقشة الأعمال الشعرية الجديدة ولاستقبال تجارب الشعراء الشباب، في بيت الشعر العربي بمنزل الست وسيلة خلف الجامع الأزهر.
-- details: ملتقى وورشة بيت الشعر العربي لمناقشة الأعمال الشعرية الجديدة ولاستقبال تجارب الشعراء الشباب، في بيت الشعر العربي بمنزل الست وسيلة خلف الجامع الأزهر. الموعد: الأحد 13 ديسمبر 2026 في الخامسة مساءً. لم يُعلن موعد الانتهاء، ولم تُعلن رسوم أو طريقة تسجيل. كل لقاء أسبوعي مُدرج كفعالية مستقلة. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: بيت الشعر العربي. صفحة الفعالية لدى صندوق التنمية الثقافية: https://www.cdf.gov.eg/?q=node/26614 آخر تحقق من المصدر الرسمي: 1 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-13-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
-- last_modified: 2026-12-01T18:19:54Z
-- status: started
-- status_label: بدأت الفعالية — لم يُعلن موعد انتهائها
-- cancelled: no
-- postponed: no
-
-## Event 2 of 16
-
-- id: 607
-- title: منتدى بيت الشعر العربي: مناقشة ديوان «يمشون في السماء»
-- event_type: ندوة كتاب
-- book_title: «يمشون في السماء» — أحمد الشهاوي
-- start_date: 2026-12-13
-- start_time: 19:00
-- start_datetime: 2026-12-13T19:00:00+02:00
-- end_date: (not published)
-- end_time: (not published)
-- end_datetime: (not published)
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: القاهرة
-- venue: بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة
-- organizer: بيت الشعر العربي
-- guest_moderator: (not published)
-- price: (not published)
-- registration_url: (not published)
-- source_url: https://www.cdf.gov.eg/?q=node/26609
-- description: منتدى بيت الشعر العربي يناقش ديوان «يمشون في السماء» للشاعر أحمد الشهاوي، في بيت الشعر العربي بمنزل الست وسيلة خلف الجامع الأزهر.
-- details: منتدى بيت الشعر العربي يناقش ديوان «يمشون في السماء» للشاعر أحمد الشهاوي، في بيت الشعر العربي بمنزل الست وسيلة خلف الجامع الأزهر. الموعد: الأحد 13 ديسمبر 2026 في السابعة مساءً. لم يُعلن موعد الانتهاء، ولم تُعلن رسوم أو طريقة تسجيل. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: بيت الشعر العربي. صفحة الفعالية لدى صندوق التنمية الثقافية: https://www.cdf.gov.eg/?q=node/26609 آخر تحقق من المصدر الرسمي: 1 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d9%85%d9%86%d8%aa%d8%af%d9%89-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%af%d9%8a%d9%88%d8%a7%d9%86-%d9%8a/
-- last_modified: 2026-12-01T18:19:55Z
-- status: started
-- status_label: بدأت الفعالية — لم يُعلن موعد انتهائها
-- cancelled: no
-- postponed: no
-
-## Event 3 of 16
+## Event 1 of 20
 
 - id: 615
 - title: حفل توقيع ومناقشة كتاب «المسكوت عنه.. بالرغم من كل الصعاب»
@@ -125,7 +61,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 4 of 16
+## Event 2 of 20
 
 - id: 596
 - title: لقاءات «أجمل ما قرأت» — 15 ديسمبر
@@ -157,7 +93,39 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 5 of 16
+## Event 3 of 20
+
+- id: 618
+- title: ورشة الكتابة الإبداعية للمبتدئين مع فاطمة الزهراء — 15 ديسمبر
+- event_type: ورشة كتابة
+- book_title: (not published)
+- start_date: 2026-12-15
+- start_time: 17:00
+- start_datetime: 2026-12-15T17:00:00+02:00
+- end_date: (not published)
+- end_time: 21:00
+- end_datetime: 2026-12-15T21:00:00+02:00
+- is_multi_day: no
+- timezone: Africa/Cairo
+- attendance: حضوري
+- city: القاهرة
+- venue: ديوان مصر الجديدة – 105 شارع أبو بكر الصديق، مصر الجديدة
+- organizer: ديوان
+- guest_moderator: (not published)
+- price: 800 جنيه
+- registration_url: https://diwanegypt.com/product/%D9%88%D8%B1%D8%B4%D8%A9-%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%A5%D8%A8%D8%AF%D8%A7%D8%B9%D9%8A%D8%A9-%D9%84%D9%84%D9%85%D8%A8%D8%AA%D8%AF%D8%A6%D9%8A%D9%86-%D9%85%D8%B9-%D9%81%D8%A7/
+- source_url: https://diwanegypt.com/event/158419/
+- description: ورشة كتابة إبداعية للمبتدئين تقدمها فاطمة الزهراء في ديوان مصر الجديدة، ولا تشترط خبرة سابقة.
+- details: ورشة كتابة إبداعية للمبتدئين تقدمها فاطمة الزهراء في ديوان مصر الجديدة، ولا تشترط خبرة سابقة. الموعد: الثلاثاء 15 ديسمبر 2026 من الخامسة حتى التاسعة مساءً. الرسوم: 800 جنيه، والحجز لدى ديوان. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: ديوان. صفحة الفعالية لدى ديوان: https://diwanegypt.com/event/158419/ الحجز لدى ديوان: https://diwanegypt.com/product/ورشة-الكتاب-الإبداعية-للمبتدئين-مع-فا/ آخر تحقق من المصدر الرسمي: 14 ديسمبر 2026.
+- listing: external
+- url: https://thesalonculture.com/salon-event/%d9%88%d8%b1%d8%b4%d8%a9-%d8%a7%d9%84%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d8%a5%d8%a8%d8%af%d8%a7%d8%b9%d9%8a%d8%a9-%d9%84%d9%84%d9%85%d8%a8%d8%aa%d8%af%d8%a6%d9%8a%d9%86-%d9%85%d8%b9-%d9%81-2/
+- last_modified: 2026-12-13T22:27:24Z
+- status: upcoming
+- status_label: فعالية قادمة
+- cancelled: no
+- postponed: no
+
+## Event 4 of 20
 
 - id: 616
 - title: ما وراء الغلاف — لقاء مع الروائي أسامة عبد الرؤوف الشاذلي
@@ -189,7 +157,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 6 of 16
+## Event 5 of 20
 
 - id: 590
 - title: مغامرات حكي قصة الأختين هنا وشفا
@@ -221,7 +189,39 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 7 of 16
+## Event 6 of 20
+
+- id: 621
+- title: ورشة الكتابة الإبداعية للمبتدئين مع فاطمة الزهراء في El Ashry Studios
+- event_type: ورشة كتابة
+- book_title: (not published)
+- start_date: 2026-12-18
+- start_time: 14:00
+- start_datetime: 2026-12-18T14:00:00+02:00
+- end_date: (not published)
+- end_time: 18:00
+- end_datetime: 2026-12-18T18:00:00+02:00
+- is_multi_day: no
+- timezone: Africa/Cairo
+- attendance: حضوري
+- city: القاهرة
+- venue: El Ashry Studios – الزمالك، القاهرة
+- organizer: El Ashry Studios
+- guest_moderator: (not published)
+- price: 800 جنيه
+- registration_url: https://elashrystudios.com/products/creative-writing-for-beginners-with-fatma-el-zahraa
+- source_url: https://elashrystudios.com/products/creative-writing-for-beginners-with-fatma-el-zahraa
+- description: ورشة كتابة إبداعية للمبتدئين مدتها أربع ساعات تقدمها فاطمة الزهراء في El Ashry Studios بالزمالك، تجمع بين النقاش وتمارين الكتابة ولا تشترط خبرة سابقة، مع فرصة لنشر إنتاج الورشة على منصة «ملنيل ع الآخر».
+- details: ورشة كتابة إبداعية للمبتدئين مدتها أربع ساعات تقدمها فاطمة الزهراء في El Ashry Studios بالزمالك، تجمع بين النقاش وتمارين الكتابة ولا تشترط خبرة سابقة، مع فرصة لنشر إنتاج الورشة على منصة «ملنيل ع الآخر». الموعد: الجمعة 18 ديسمبر 2026 من الثانية ظهرًا حتى السادسة مساءً. الرسوم: 800 جنيه، والحجز لدى El Ashry Studios. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: El Ashry Studios. صفحة الورشة والحجز لدى El Ashry Studios: https://elashrystudios.com/products/creative-writing-for-beginners-with-fatma-el-zahraa آخر تحقق من المصدر الرسمي: 14 ديسمبر 2026.
+- listing: external
+- url: https://thesalonculture.com/salon-event/%d9%88%d8%b1%d8%b4%d8%a9-%d8%a7%d9%84%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d8%a5%d8%a8%d8%af%d8%a7%d8%b9%d9%8a%d8%a9-%d9%84%d9%84%d9%85%d8%a8%d8%aa%d8%af%d8%a6%d9%8a%d9%86-%d9%85%d8%b9-%d9%81-3/
+- last_modified: 2026-12-13T22:27:24Z
+- status: upcoming
+- status_label: فعالية قادمة
+- cancelled: no
+- postponed: no
+
+## Event 7 of 20
 
 - id: 591
 - title: جلسة حكي The Cat in the Hat — 18 ديسمبر
@@ -253,7 +253,39 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 8 of 16
+## Event 8 of 20
+
+- id: 622
+- title: اللغة العربية تنبض إبداعًا — لقاء اليوم العالمي للغة العربية
+- event_type: فعالية ثقافية
+- book_title: (not published)
+- start_date: 2026-12-18
+- start_time: 17:00
+- start_datetime: 2026-12-18T17:00:00+02:00
+- end_date: (not published)
+- end_time: (not published)
+- end_datetime: (not published)
+- is_multi_day: no
+- timezone: Africa/Cairo
+- attendance: حضوري
+- city: القاهرة
+- venue: مكتبة مصر الجديدة العامة – 42 شارع العروبة، تقاطع شارع بيروت، مصر الجديدة، القاهرة
+- organizer: مكتبة مصر الجديدة العامة (جمعية مصر الجديدة)
+- guest_moderator: (not published)
+- price: دعوة عامة
+- registration_url: (not published)
+- source_url: https://misralgadeda.org/event/%d8%a7%d9%84%d9%84%d8%ba%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d8%aa%d9%86%d8%a8%d8%b6-%d8%a7%d8%a8%d8%af%d8%a7%d8%b9%d8%a7-%d8%a8%d9%85%d9%83%d8%aa%d8%a8%d8%a9-%d9%85%d8%b5%d8%b1-%d8%a7/
+- description: لقاء «اللغة العربية تنبض إبداعًا» بمناسبة اليوم العالمي للغة العربية في مكتبة مصر الجديدة العامة، بمشاركة أساتذة اللغة العربية وآدابها والشعراء د. شيرين العدوي وأ. محمود حسن وأ. أشرف البنا.
+- details: لقاء «اللغة العربية تنبض إبداعًا» بمناسبة اليوم العالمي للغة العربية في مكتبة مصر الجديدة العامة، بمشاركة أساتذة اللغة العربية وآدابها والشعراء د. شيرين العدوي وأ. محمود حسن وأ. أشرف البنا. ضيوف اللقاء: أ.د. حافظ شمس الدين (عضو مجمع اللغة العربية وأمين المجلس)، أ.د. حسين حمودة (أستاذ اللغة العربية وآدابها بجامعة القاهرة)، أ.د. أحمد عفيفي (أستاذ اللغة العربية وآدابها بكلية دار العلوم، جامعة القاهرة)، أ.د. حسام جايل (أستاذ اللغة العربية وآدابها بكلية الألسن بالأقصر)، والشعراء د. شيرين العدوي وأ. محمود حسن وأ. أشرف البنا. تنسيق: د. هدى عطية وأ.د. طارق منصور. الموعد: الجمعة 18 ديسمبر 2026 في الخامسة مساءً بقاعة الندوات. دعوة عامة. لم يُعلن موعد الانتهاء. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: مكتبة مصر الجديدة العامة (جمعية مصر الجديدة). صفحة الفعالية لدى جمعية مصر الجديدة: https://misralgadeda.org/event/اللغة-العربية-تنبض-ابداعا-بمكتبة-مصر-ا/ آخر تحقق من المصدر الرسمي: 14 ديسمبر 2026.
+- listing: external
+- url: https://thesalonculture.com/salon-event/%d8%a7%d9%84%d9%84%d8%ba%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d8%aa%d9%86%d8%a8%d8%b6-%d8%a5%d8%a8%d8%af%d8%a7%d8%b9%d9%8b%d8%a7-%d9%84%d9%82%d8%a7%d8%a1-%d8%a7%d9%84%d9%8a/
+- last_modified: 2026-12-13T22:27:24Z
+- status: upcoming
+- status_label: فعالية قادمة
+- cancelled: no
+- postponed: no
+
+## Event 9 of 20
 
 - id: 603
 - title: ملتقى وورشة بيت الشعر العربي — 19 ديسمبر
@@ -285,7 +317,39 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 9 of 16
+## Event 10 of 20
+
+- id: 619
+- title: لقاء جماعة الترجمة بإشراف أ.د. محسن فرجاني
+- event_type: فعالية ثقافية
+- book_title: (not published)
+- start_date: 2026-12-19
+- start_time: 18:00
+- start_datetime: 2026-12-19T18:00:00+02:00
+- end_date: (not published)
+- end_time: (not published)
+- end_datetime: (not published)
+- is_multi_day: no
+- timezone: Africa/Cairo
+- attendance: حضوري
+- city: القاهرة
+- venue: متحف نجيب محفوظ – تكية محمد بك أبو الدهب، شارع التبليطة بجوار الجامع الأزهر، أمام وكالة الغوري، القاهرة
+- organizer: متحف ومركز إبداع نجيب محفوظ (صندوق التنمية الثقافية)
+- guest_moderator: (not published)
+- price: (not published)
+- registration_url: (not published)
+- source_url: https://www.cdf.gov.eg/?q=node/26673
+- description: لقاء «جماعة الترجمة» في متحف نجيب محفوظ بإشراف أ.د. محسن فرجاني، وهي جماعة لترجمة الأدب والفكر الصيني إلى العربية أطلقها المتحف في يناير 2026.
+- details: لقاء «جماعة الترجمة» في متحف نجيب محفوظ بإشراف أ.د. محسن فرجاني، وهي جماعة لترجمة الأدب والفكر الصيني إلى العربية أطلقها المتحف في يناير 2026. الموعد: السبت 19 ديسمبر 2026 في السادسة مساءً. لم يُعلن موعد الانتهاء، ولم تُعلن رسوم أو طريقة تسجيل. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: متحف ومركز إبداع نجيب محفوظ (صندوق التنمية الثقافية). صفحة الفعالية لدى صندوق التنمية الثقافية: https://www.cdf.gov.eg/?q=node/26673 آخر تحقق من المصدر الرسمي: 14 ديسمبر 2026.
+- listing: external
+- url: https://thesalonculture.com/salon-event/%d9%84%d9%82%d8%a7%d8%a1-%d8%ac%d9%85%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a8%d8%a5%d8%b4%d8%b1%d8%a7%d9%81-%d8%a3-%d8%af-%d9%85%d8%ad%d8%b3%d9%86-%d9%81%d8%b1%d8%ac%d8%a7/
+- last_modified: 2026-12-13T22:27:24Z
+- status: upcoming
+- status_label: فعالية قادمة
+- cancelled: no
+- postponed: no
+
+## Event 11 of 20
 
 - id: 604
 - title: ملتقى وورشة بيت الشعر العربي — 20 ديسمبر
@@ -317,7 +381,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 10 of 16
+## Event 12 of 20
 
 - id: 608
 - title: صالون الشاعر أحمد عبد المعطي حجازي: الاحتفال باليوم العالمي للغة العربية
@@ -349,7 +413,39 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 11 of 16
+## Event 13 of 20
+
+- id: 623
+- title: ورشة «كتابة القصة القصيرة» مع الكاتبة أميمة صبحي — أونلاين
+- event_type: ورشة كتابة
+- book_title: (not published)
+- start_date: 2026-12-21
+- start_time: (not published)
+- start_datetime: (not published)
+- end_date: (not published)
+- end_time: (not published)
+- end_datetime: (not published)
+- is_multi_day: no
+- timezone: Africa/Cairo
+- attendance: أونلاين
+- city: (not published)
+- venue: https://forms.gle/TE9Natxm9trBHmSm7
+- organizer: مركز بُساط الثقافي (Bosat)
+- guest_moderator: (not published)
+- price: 3000 جنيه
+- registration_url: https://forms.gle/TE9Natxm9trBHmSm7
+- source_url: https://www.facebook.com/Bosatculture/posts/pfbid02BNS4HiVZv6rn5H8qKPJ6jyhrrYondFLGuki3ipe5vmqpGaGL7hZF12try3bhY9oTl
+- description: ورشة أونلاين لكتابة القصة القصيرة من ثماني محاضرات أسبوعية، تقدمها الكاتبة والمترجمة والمحررة أميمة صبحي مع مركز بُساط الثقافي، وتتناول بناء القصة من خلال أربعة عناصر: الشخصيات والصراع والمكان والزمان.
+- details: ورشة أونلاين لكتابة القصة القصيرة من ثماني محاضرات أسبوعية، تقدمها الكاتبة والمترجمة والمحررة أميمة صبحي مع مركز بُساط الثقافي، وتتناول بناء القصة من خلال أربعة عناصر: الشخصيات والصراع والمكان والزمان. البداية: الإثنين 21 ديسمبر 2026، ثم محاضرة واحدة كل أسبوع (8 محاضرات أونلاين). لم يُعلن المنظم مواعيد المحاضرات ولا المنصة المستخدمة. شروط الاشتراك كما أعلنها المنظم: السن 21 سنة فأكثر، والعدد محدود من 5 إلى 10 مشتركين، ويُشترط إرفاق نموذج قصة قصيرة من كتابة المتقدم مع استمارة التسجيل. آخر موعد لاستلام النماذج حسب إعلان المنظم: 14 ديسمبر 2026. سعر الاشتراك: 3000 جنيه مصري، كما تذكره استمارة التسجيل الرسمية. يسجّل المتقدم بياناته في الاستمارة، ثم يتواصل فريق بُساط معه لاستكمال تفاصيل الاشتراك. أميمة صبحي كاتبة مصرية ومترجمة ومحررة، حاصلة على جائزة ساويرس الثقافية للقصة القصيرة لعام 2021، بحسب إعلان المنظم. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: مركز بُساط الثقافي (Bosat). إعلان الورشة لدى مركز بُساط: https://www.facebook.com/Bosatculture/posts/pfbid02BNS4HiVZv6rn5H8qKPJ6jyhrrYondFLGuki3ipe5vmqpGaGL7hZF12try3bhY9oTl استمارة التسجيل الرسمية: https://forms.gle/TE9Natxm9trBHmSm7 آخر تحقق من المصدر الرسمي: 14 ديسمبر 2026.
+- listing: external
+- url: https://thesalonculture.com/salon-event/%d9%88%d8%b1%d8%b4%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d9%82%d8%b5%d8%a9-%d8%a7%d9%84%d9%82%d8%b5%d9%8a%d8%b1%d8%a9-%d9%85%d8%b9-%d8%a7%d9%84%d9%83%d8%a7%d8%aa%d8%a8%d8%a9/
+- last_modified: 2026-12-13T22:27:24Z
+- status: upcoming
+- status_label: فعالية قادمة
+- cancelled: no
+- postponed: no
+
+## Event 14 of 20
 
 - id: 597
 - title: لقاءات «أجمل ما قرأت» — 22 ديسمبر
@@ -381,7 +477,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 12 of 16
+## Event 15 of 20
 
 - id: 592
 - title: حفل توقيع ونقاش كتاب غواية
@@ -413,7 +509,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 13 of 16
+## Event 16 of 20
 
 - id: 605
 - title: ملتقى وورشة بيت الشعر العربي — 26 ديسمبر
@@ -445,7 +541,39 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 14 of 16
+## Event 17 of 20
+
+- id: 620
+- title: لقاء «نادي السيرة للكتاب» — متحف نجيب محفوظ ومبادرة «سيرة القاهرة»
+- event_type: ندوة كتاب
+- book_title: (not published)
+- start_date: 2026-12-27
+- start_time: 18:00
+- start_datetime: 2026-12-27T18:00:00+02:00
+- end_date: (not published)
+- end_time: (not published)
+- end_datetime: (not published)
+- is_multi_day: no
+- timezone: Africa/Cairo
+- attendance: حضوري
+- city: القاهرة
+- venue: متحف نجيب محفوظ – تكية محمد بك أبو الدهب، شارع التبليطة بجوار الجامع الأزهر، أمام وكالة الغوري، القاهرة
+- organizer: مبادرة «سيرة القاهرة» ومتحف نجيب محفوظ (صندوق التنمية الثقافية)
+- guest_moderator: (not published)
+- price: (not published)
+- registration_url: (not published)
+- source_url: https://www.cdf.gov.eg/?q=node/26671
+- description: لقاء ديسمبر من «نادي السيرة للكتاب»، النادي الشهري لمبادرة «سيرة القاهرة» بالتعاون مع متحف نجيب محفوظ لمناقشة كتب عن القاهرة وتاريخها الاجتماعي والثقافي، بإشراف الباحث عبد العظيم فهمي.
+- details: لقاء ديسمبر من «نادي السيرة للكتاب»، النادي الشهري لمبادرة «سيرة القاهرة» بالتعاون مع متحف نجيب محفوظ لمناقشة كتب عن القاهرة وتاريخها الاجتماعي والثقافي، بإشراف الباحث عبد العظيم فهمي. الموعد: الأحد 27 ديسمبر 2026 في السادسة مساءً. لم يُعلن عنوان كتاب هذا اللقاء ولا موعد الانتهاء، ولم تُعلن رسوم أو طريقة تسجيل. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: مبادرة «سيرة القاهرة» ومتحف نجيب محفوظ (صندوق التنمية الثقافية). صفحة الفعالية لدى صندوق التنمية الثقافية: https://www.cdf.gov.eg/?q=node/26671 آخر تحقق من المصدر الرسمي: 14 ديسمبر 2026.
+- listing: external
+- url: https://thesalonculture.com/salon-event/%d9%84%d9%82%d8%a7%d8%a1-%d9%86%d8%a7%d8%af%d9%8a-%d8%a7%d9%84%d8%b3%d9%8a%d8%b1%d8%a9-%d9%84%d9%84%d9%83%d8%aa%d8%a7%d8%a8-%d9%85%d8%aa%d8%ad%d9%81-%d9%86%d8%ac%d9%8a%d8%a8/
+- last_modified: 2026-12-13T22:27:24Z
+- status: upcoming
+- status_label: فعالية قادمة
+- cancelled: no
+- postponed: no
+
+## Event 18 of 20
 
 - id: 609
 - title: حلقة القاهرة النقدية: «ناقد ومشروع.. معجب الزهراني»
@@ -477,7 +605,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 15 of 16
+## Event 19 of 20
 
 - id: 598
 - title: لقاءات «أجمل ما قرأت» — 29 ديسمبر
@@ -509,7 +637,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 16 of 16
+## Event 20 of 20
 
 - id: 423
 - title: معرض القاهرة الدولي للكتاب — الدورة 58
@@ -544,6 +672,6 @@ Status describes the moment source_generated_at. Times are Cairo time.
 ## END OF INVENTORY
 
 - marker: END OF INVENTORY
-- returned_count: 16
+- returned_count: 20
 - last_event_id: 423
-- snapshot_id: 20261213T202458Z-965ff79e
+- snapshot_id: 20261213T223001Z-fbd2608e
