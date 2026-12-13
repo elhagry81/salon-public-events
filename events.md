@@ -11,12 +11,12 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: events
 - scope: all
-- snapshot_id: 20261213T045545Z-c740437c
+- snapshot_id: 20261213T202458Z-965ff79e
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-12-13T04:55:45Z
-- mirrored_at: 2026-12-13T04:55:45Z
-- stale_after: 2026-12-13T07:55:45Z
+- source_generated_at: 2026-12-13T20:24:58Z
+- mirrored_at: 2026-12-13T20:24:58Z
+- stale_after: 2026-12-13T23:24:58Z
 - timezone: Africa/Cairo
 - total_published: 64
 - total_upcoming: 16
@@ -25,7 +25,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - source_pages: 1
 - source_pages_read: 1
 - pagination_complete: yes
-- records_sha256: c740437c19c34fab045234deb851e7c77ef93243baaa89f274ad7f26225f7af2
+- records_sha256: 965ff79e0660f745916df7d00e6a5003cce23cf3d11cfb4b520fd8befba74816
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
@@ -1592,8 +1592,8 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - listing: external
 - url: https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-13-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
 - last_modified: 2026-12-01T18:19:54Z
-- status: upcoming
-- status_label: فعالية قادمة
+- status: started
+- status_label: بدأت الفعالية — لم يُعلن موعد انتهائها
 - cancelled: no
 - postponed: no
 
@@ -1624,8 +1624,8 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - listing: external
 - url: https://thesalonculture.com/salon-event/%d9%85%d9%86%d8%aa%d8%af%d9%89-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%af%d9%8a%d9%88%d8%a7%d9%86-%d9%8a/
 - last_modified: 2026-12-01T18:19:55Z
-- status: upcoming
-- status_label: فعالية قادمة
+- status: started
+- status_label: بدأت الفعالية — لم يُعلن موعد انتهائها
 - cancelled: no
 - postponed: no
 
@@ -2082,4 +2082,4 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - marker: END OF INVENTORY
 - returned_count: 64
 - last_event_id: 423
-- snapshot_id: 20261213T045545Z-c740437c
+- snapshot_id: 20261213T202458Z-965ff79e

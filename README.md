@@ -6,11 +6,11 @@ The website is the authority. This repository holds only what visitors can alrea
 ## Snapshot
 
 - schema_version: 1.0
-- snapshot_id: 20261213T045545Z-c740437c
+- snapshot_id: 20261213T202458Z-965ff79e
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
-- source_generated_at: 2026-12-13T04:55:45Z
-- mirrored_at: 2026-12-13T04:55:45Z
-- stale_after: 2026-12-13T07:55:45Z
+- source_generated_at: 2026-12-13T20:24:58Z
+- mirrored_at: 2026-12-13T20:24:58Z
+- stale_after: 2026-12-13T23:24:58Z
 - total_published: 64
 - total_upcoming: 16
 - total_archive: 48
@@ -42,8 +42,8 @@ The list below is a short form. The files above hold every public field of every
 
 ## Upcoming and current events
 
-- ID 602 | 2026-12-13 17:00 | upcoming | ملتقى وورشة بيت الشعر العربي — 13 ديسمبر | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-13-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
-- ID 607 | 2026-12-13 19:00 | upcoming | منتدى بيت الشعر العربي: مناقشة ديوان «يمشون في السماء» | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d9%85%d9%86%d8%aa%d8%af%d9%89-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%af%d9%8a%d9%88%d8%a7%d9%86-%d9%8a/
+- ID 602 | 2026-12-13 17:00 | started | ملتقى وورشة بيت الشعر العربي — 13 ديسمبر | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-13-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
+- ID 607 | 2026-12-13 19:00 | started | منتدى بيت الشعر العربي: مناقشة ديوان «يمشون في السماء» | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d9%85%d9%86%d8%aa%d8%af%d9%89-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%af%d9%8a%d9%88%d8%a7%d9%86-%d9%8a/
 - ID 615 | 2026-12-14 18:00 | upcoming | حفل توقيع ومناقشة كتاب «المسكوت عنه.. بالرغم من كل الصعاب» | مكتبة ببليوتك – أركان بلازا، مبنى 10، الدور الثاني، الشيخ زايد | مكتبة ببليوتك (Bibliothek) | https://thesalonculture.com/salon-event/%d8%ad%d9%81%d9%84-%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d9%88%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d9%85%d8%b3%d9%83%d9%88%d8%aa-%d8%b9%d9%86%d9%87-%d8%a8%d8%a7/
 - ID 596 | 2026-12-15 12:30 | upcoming | لقاءات «أجمل ما قرأت» — 15 ديسمبر | مركز جمال عبد الناصر الثقافي – 12 شارع قنواتي، باكوس، الإسكندرية | مركز جمال عبد الناصر الثقافي (صندوق التنمية الثقافية) | https://thesalonculture.com/salon-event/%d9%84%d9%82%d8%a7%d8%a1%d8%a7%d8%aa-%d8%a3%d8%ac%d9%85%d9%84-%d9%85%d8%a7-%d9%82%d8%b1%d8%a3%d8%aa-15-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
 - ID 616 | 2026-12-17 18:30 | upcoming | ما وراء الغلاف — لقاء مع الروائي أسامة عبد الرؤوف الشاذلي | مكتبة ببليوتك – أركان بلازا، مبنى 10، الدور الثاني، الشيخ زايد | مكتبة ببليوتك (Bibliothek) | https://thesalonculture.com/salon-event/%d9%85%d8%a7-%d9%88%d8%b1%d8%a7%d8%a1-%d8%a7%d9%84%d8%ba%d9%84%d8%a7%d9%81-%d9%84%d9%82%d8%a7%d8%a1-%d9%85%d8%b9-%d8%a7%d9%84%d8%b1%d9%88%d8%a7%d8%a6%d9%8a-%d8%a3%d8%b3%d8%a7%d9%85%d8%a9/
@@ -113,4 +113,4 @@ The list below is a short form. The files above hold every public field of every
 ## END OF INVENTORY
 
 - returned_count: 64
-- snapshot_id: 20261213T045545Z-c740437c
+- snapshot_id: 20261213T202458Z-965ff79e

@@ -3,12 +3,12 @@
  "schema_version": "1.0",
  "file": "upcoming-events",
  "scope": "upcoming",
- "snapshot_id": "20261213T045545Z-c740437c",
+ "snapshot_id": "20261213T202458Z-965ff79e",
  "source_url": "https://thesalonculture.com/wp-json/salon/v1/events",
  "source_feed_version": 1,
- "source_generated_at": "2026-12-13T04:55:45Z",
- "mirrored_at": "2026-12-13T04:55:45Z",
- "stale_after": "2026-12-13T07:55:45Z",
+ "source_generated_at": "2026-12-13T20:24:58Z",
+ "mirrored_at": "2026-12-13T20:24:58Z",
+ "stale_after": "2026-12-13T23:24:58Z",
  "timezone": "Africa/Cairo",
  "total_published": 64,
  "total_upcoming": 16,
@@ -17,7 +17,7 @@
  "source_pages": 1,
  "source_pages_read": 1,
  "pagination_complete": true,
- "records_sha256": "95dde501c26f8866cb89832ae77a97065eb709e62b8cd8f3cf9a5d297dedf990",
+ "records_sha256": "b765c4df7576d7ca5dd9fa41001cb7237637f0625c9bc7a5d7ed5d1495be8e74",
  "events_page": "https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/",
  "calendar_page": "https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/",
  "event_ids": [
@@ -65,8 +65,8 @@
    "listing": "external",
    "url": "https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-13-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/",
    "last_modified": "2026-12-01T18:19:54Z",
-   "status": "upcoming",
-   "status_label": "فعالية قادمة",
+   "status": "started",
+   "status_label": "بدأت الفعالية — لم يُعلن موعد انتهائها",
    "cancelled": false,
    "postponed": false
   },
@@ -96,8 +96,8 @@
    "listing": "external",
    "url": "https://thesalonculture.com/salon-event/%d9%85%d9%86%d8%aa%d8%af%d9%89-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%af%d9%8a%d9%88%d8%a7%d9%86-%d9%8a/",
    "last_modified": "2026-12-01T18:19:55Z",
-   "status": "upcoming",
-   "status_label": "فعالية قادمة",
+   "status": "started",
+   "status_label": "بدأت الفعالية — لم يُعلن موعد انتهائها",
    "cancelled": false,
    "postponed": false
   },
@@ -540,6 +540,6 @@
   "marker": "END OF INVENTORY",
   "returned_count": 16,
   "last_event_id": 423,
-  "snapshot_id": "20261213T045545Z-c740437c"
+  "snapshot_id": "20261213T202458Z-965ff79e"
  }
 }
