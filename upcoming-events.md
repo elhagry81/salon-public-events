@@ -11,57 +11,25 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: upcoming-events
 - scope: upcoming
-- snapshot_id: 20261214T113552Z-7ac266f9
+- snapshot_id: 20261215T070616Z-659ba1b6
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-12-14T11:35:52Z
-- mirrored_at: 2026-12-14T11:35:52Z
-- stale_after: 2026-12-14T14:35:52Z
+- source_generated_at: 2026-12-15T07:06:16Z
+- mirrored_at: 2026-12-15T07:06:16Z
+- stale_after: 2026-12-15T10:06:16Z
 - timezone: Africa/Cairo
 - total_published: 72
-- total_upcoming: 22
-- total_archive: 50
-- returned_count: 22
+- total_upcoming: 21
+- total_archive: 51
+- returned_count: 21
 - source_pages: 1
 - source_pages_read: 1
 - pagination_complete: yes
-- records_sha256: 685af5efb4f9c0d55131c2b63743918b906a72ec93d6f01ca88fec977d91eda9
+- records_sha256: ced029ea1b5f4eb90a4165d9d81e06ea848ba307167369b87cbf178e9cd8a086
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
-## Event 1 of 22
-
-- id: 615
-- title: حفل توقيع ومناقشة كتاب «المسكوت عنه.. بالرغم من كل الصعاب»
-- event_type: حفل توقيع
-- book_title: «المسكوت عنه.. بالرغم من كل الصعاب» (Invisibilities: Against All Odds) — تحرير إسماعيل فايد
-- start_date: 2026-12-14
-- start_time: 18:00
-- start_datetime: 2026-12-14T18:00:00+02:00
-- end_date: (not published)
-- end_time: (not published)
-- end_datetime: (not published)
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: الشيخ زايد
-- venue: مكتبة ببليوتك – أركان بلازا، مبنى 10، الدور الثاني، الشيخ زايد
-- organizer: مكتبة ببليوتك (Bibliothek)
-- guest_moderator: (not published)
-- price: الدعوة عامة
-- registration_url: (not published)
-- source_url: https://bibliothek-eg.com/ar/blogs/art-exhibitions-cairo-literary-events/book-signing-11
-- description: حفل توقيع ومناقشة كتاب «المسكوت عنه.. بالرغم من كل الصعاب» (Invisibilities: Against All Odds) من تحرير إسماعيل فايد، بمشاركة الفنانات إيمان إبراهيم ومروة السيد ومروة عبد المنعم، في مكتبة ببليوتك بالشيخ زايد.
-- details: حفل توقيع ومناقشة كتاب «المسكوت عنه.. بالرغم من كل الصعاب» (Invisibilities: Against All Odds) من تحرير إسماعيل فايد، بمشاركة الفنانات إيمان إبراهيم ومروة السيد ومروة عبد المنعم، في مكتبة ببليوتك بالشيخ زايد. الموعد: الاثنين 14 ديسمبر 2026 في السادسة مساءً. الدعوة عامة. لم يُعلن موعد الانتهاء. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: مكتبة ببليوتك (Bibliothek). صفحة الفعالية لدى مكتبة ببليوتك: https://bibliothek-eg.com/ar/blogs/art-exhibitions-cairo-literary-events/book-signing-11 آخر تحقق من المصدر الرسمي: 8 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d8%ad%d9%81%d9%84-%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d9%88%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d9%85%d8%b3%d9%83%d9%88%d8%aa-%d8%b9%d9%86%d9%87-%d8%a8%d8%a7/
-- last_modified: 2026-12-08T16:58:23Z
-- status: upcoming
-- status_label: فعالية قادمة
-- cancelled: no
-- postponed: no
-
-## Event 2 of 22
+## Event 1 of 21
 
 - id: 596
 - title: لقاءات «أجمل ما قرأت» — 15 ديسمبر
@@ -93,7 +61,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 3 of 22
+## Event 2 of 21
 
 - id: 618
 - title: ورشة الكتابة الإبداعية للمبتدئين مع فاطمة الزهراء — 15 ديسمبر
@@ -125,7 +93,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 4 of 22
+## Event 3 of 21
 
 - id: 624
 - title: مناقشة رواية «السماء لا تمطر حكايات» مع الكاتبة زينب عفيفي
@@ -157,7 +125,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 5 of 22
+## Event 4 of 21
 
 - id: 616
 - title: ما وراء الغلاف — لقاء مع الروائي أسامة عبد الرؤوف الشاذلي
@@ -189,7 +157,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 6 of 22
+## Event 5 of 21
 
 - id: 590
 - title: مغامرات حكي قصة الأختين هنا وشفا
@@ -221,7 +189,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 7 of 22
+## Event 6 of 21
 
 - id: 621
 - title: ورشة الكتابة الإبداعية للمبتدئين مع فاطمة الزهراء في El Ashry Studios
@@ -253,7 +221,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 8 of 22
+## Event 7 of 21
 
 - id: 591
 - title: جلسة حكي Stick Man — 18 ديسمبر
@@ -285,7 +253,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 9 of 22
+## Event 8 of 21
 
 - id: 622
 - title: اللغة العربية تنبض إبداعًا — لقاء اليوم العالمي للغة العربية
@@ -317,7 +285,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 10 of 22
+## Event 9 of 21
 
 - id: 603
 - title: ملتقى وورشة بيت الشعر العربي — 19 ديسمبر
@@ -349,7 +317,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 11 of 22
+## Event 10 of 21
 
 - id: 619
 - title: لقاء جماعة الترجمة بإشراف أ.د. محسن فرجاني
@@ -381,7 +349,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 12 of 22
+## Event 11 of 21
 
 - id: 625
 - title: حفل توقيع ومناقشة رواية «آخر الماء أول الملح» للكاتب خالد الخميسي
@@ -413,7 +381,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 13 of 22
+## Event 12 of 21
 
 - id: 604
 - title: ملتقى وورشة بيت الشعر العربي — 20 ديسمبر
@@ -445,7 +413,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 14 of 22
+## Event 13 of 21
 
 - id: 608
 - title: صالون الشاعر أحمد عبد المعطي حجازي: الاحتفال باليوم العالمي للغة العربية
@@ -477,7 +445,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 15 of 22
+## Event 14 of 21
 
 - id: 623
 - title: ورشة «كتابة القصة القصيرة» مع الكاتبة أميمة صبحي — أونلاين
@@ -509,7 +477,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 16 of 22
+## Event 15 of 21
 
 - id: 597
 - title: لقاءات «أجمل ما قرأت» — 22 ديسمبر
@@ -541,7 +509,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 17 of 22
+## Event 16 of 21
 
 - id: 592
 - title: حفل توقيع ونقاش كتاب غواية
@@ -573,7 +541,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 18 of 22
+## Event 17 of 21
 
 - id: 605
 - title: ملتقى وورشة بيت الشعر العربي — 26 ديسمبر
@@ -605,7 +573,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 19 of 22
+## Event 18 of 21
 
 - id: 620
 - title: لقاء «نادي السيرة للكتاب» — متحف نجيب محفوظ ومبادرة «سيرة القاهرة»
@@ -637,7 +605,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 20 of 22
+## Event 19 of 21
 
 - id: 609
 - title: حلقة القاهرة النقدية: «ناقد ومشروع.. معجب الزهراني»
@@ -669,7 +637,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 21 of 22
+## Event 20 of 21
 
 - id: 598
 - title: لقاءات «أجمل ما قرأت» — 29 ديسمبر
@@ -701,7 +669,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 22 of 22
+## Event 21 of 21
 
 - id: 423
 - title: معرض القاهرة الدولي للكتاب — الدورة 58
@@ -736,6 +704,6 @@ Status describes the moment source_generated_at. Times are Cairo time.
 ## END OF INVENTORY
 
 - marker: END OF INVENTORY
-- returned_count: 22
+- returned_count: 21
 - last_event_id: 423
-- snapshot_id: 20261214T113552Z-7ac266f9
+- snapshot_id: 20261215T070616Z-659ba1b6
