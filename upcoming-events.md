@@ -11,57 +11,25 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: upcoming-events
 - scope: upcoming
-- snapshot_id: 20261216T145446Z-490959d0
+- snapshot_id: 20261216T224707Z-d3bf8dd8
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-12-16T14:54:45Z
-- mirrored_at: 2026-12-16T14:54:46Z
-- stale_after: 2026-12-16T17:54:46Z
+- source_generated_at: 2026-12-16T22:47:07Z
+- mirrored_at: 2026-12-16T22:47:07Z
+- stale_after: 2026-12-17T01:47:07Z
 - timezone: Africa/Cairo
 - total_published: 72
-- total_upcoming: 19
-- total_archive: 53
-- returned_count: 19
+- total_upcoming: 18
+- total_archive: 54
+- returned_count: 18
 - source_pages: 1
 - source_pages_read: 1
 - pagination_complete: yes
-- records_sha256: 50a72741e59068266aa66e127bc85f48f60bf4fbc9736b601b5b58a206232004
+- records_sha256: 115ee93c9cc48458cf0b57e6a06167d7961b2985a6f51f3ecef773fc36e58457
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
-## Event 1 of 19
-
-- id: 624
-- title: مناقشة رواية «السماء لا تمطر حكايات» مع الكاتبة زينب عفيفي
-- event_type: ندوة كتاب
-- book_title: «السماء لا تمطر حكايات» — زينب عفيفي
-- start_date: 2026-12-16
-- start_time: 18:30
-- start_datetime: 2026-12-16T18:30:00+02:00
-- end_date: (not published)
-- end_time: (not published)
-- end_datetime: (not published)
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: الشيخ زايد
-- venue: مكتبة ببليوتك – أركان بلازا، مبنى 10، الدور الثاني، الشيخ زايد
-- organizer: نادي الكتاب «لقاء»
-- guest_moderator: (not published)
-- price: الدعوة عامة
-- registration_url: (not published)
-- source_url: https://bibliothek-eg.com/ar/blogs/art-exhibitions-cairo-literary-events/%D9%84%D9%82%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D8%A7%D8%A1
-- description: يستضيف نادي الكتاب «لقاء» الكاتبة زينب عفيفي لمناقشة روايتها «السماء لا تمطر حكايات» الصادرة عن الدار المصرية اللبنانية، ويدير الحوار والنقاش د. لنا عبد الرحمن وأ. منى أبو النصر، في مكتبة ببليوتك بالشيخ زايد.
-- details: يستضيف نادي الكتاب «لقاء» الكاتبة زينب عفيفي لمناقشة روايتها «السماء لا تمطر حكايات» الصادرة عن الدار المصرية اللبنانية، ويدير الحوار والنقاش د. لنا عبد الرحمن وأ. منى أبو النصر، في مكتبة ببليوتك بالشيخ زايد. الموعد: الأربعاء 16 ديسمبر 2026 في السادسة والنصف مساءً. الدعوة عامة للحضور. لم يُعلن موعد الانتهاء. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: نادي الكتاب «لقاء». صفحة الفعالية لدى مكتبة ببليوتك: https://bibliothek-eg.com/ar/blogs/art-exhibitions-cairo-literary-events/لقـــــــــــــاء آخر تحقق من المصدر الرسمي: 14 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d8%a7%d9%84%d8%b3%d9%85%d8%a7%d8%a1-%d9%84%d8%a7-%d8%aa%d9%85%d8%b7%d8%b1-%d8%ad%d9%83%d8%a7%d9%8a%d8%a7%d8%aa-%d9%85/
-- last_modified: 2026-12-14T11:32:43Z
-- status: upcoming
-- status_label: فعالية قادمة
-- cancelled: no
-- postponed: no
-
-## Event 2 of 19
+## Event 1 of 18
 
 - id: 616
 - title: ما وراء الغلاف — لقاء مع الروائي أسامة عبد الرؤوف الشاذلي
@@ -93,7 +61,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 3 of 19
+## Event 2 of 18
 
 - id: 590
 - title: مغامرات حكي قصة الأختين هنا وشفا
@@ -125,7 +93,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 4 of 19
+## Event 3 of 18
 
 - id: 621
 - title: ورشة الكتابة الإبداعية للمبتدئين مع فاطمة الزهراء في El Ashry Studios
@@ -157,7 +125,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 5 of 19
+## Event 4 of 18
 
 - id: 591
 - title: جلسة حكي Stick Man — 18 ديسمبر
@@ -189,7 +157,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 6 of 19
+## Event 5 of 18
 
 - id: 622
 - title: اللغة العربية تنبض إبداعًا — لقاء اليوم العالمي للغة العربية
@@ -221,7 +189,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 7 of 19
+## Event 6 of 18
 
 - id: 603
 - title: ملتقى وورشة بيت الشعر العربي — 19 ديسمبر
@@ -253,7 +221,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 8 of 19
+## Event 7 of 18
 
 - id: 619
 - title: لقاء جماعة الترجمة بإشراف أ.د. محسن فرجاني
@@ -285,7 +253,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 9 of 19
+## Event 8 of 18
 
 - id: 625
 - title: حفل توقيع ومناقشة رواية «آخر الماء أول الملح» للكاتب خالد الخميسي
@@ -317,7 +285,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 10 of 19
+## Event 9 of 18
 
 - id: 604
 - title: ملتقى وورشة بيت الشعر العربي — 20 ديسمبر
@@ -349,7 +317,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 11 of 19
+## Event 10 of 18
 
 - id: 608
 - title: صالون الشاعر أحمد عبد المعطي حجازي: الاحتفال باليوم العالمي للغة العربية
@@ -381,7 +349,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 12 of 19
+## Event 11 of 18
 
 - id: 623
 - title: ورشة «كتابة القصة القصيرة» مع الكاتبة أميمة صبحي — أونلاين
@@ -413,7 +381,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 13 of 19
+## Event 12 of 18
 
 - id: 597
 - title: لقاءات «أجمل ما قرأت» — 22 ديسمبر
@@ -445,7 +413,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 14 of 19
+## Event 13 of 18
 
 - id: 592
 - title: حفل توقيع ونقاش كتاب غواية
@@ -477,7 +445,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 15 of 19
+## Event 14 of 18
 
 - id: 605
 - title: ملتقى وورشة بيت الشعر العربي — 26 ديسمبر
@@ -509,7 +477,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 16 of 19
+## Event 15 of 18
 
 - id: 620
 - title: لقاء «نادي السيرة للكتاب» — متحف نجيب محفوظ ومبادرة «سيرة القاهرة»
@@ -541,7 +509,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 17 of 19
+## Event 16 of 18
 
 - id: 609
 - title: حلقة القاهرة النقدية: «ناقد ومشروع.. معجب الزهراني»
@@ -573,7 +541,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 18 of 19
+## Event 17 of 18
 
 - id: 598
 - title: لقاءات «أجمل ما قرأت» — 29 ديسمبر
@@ -605,7 +573,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 19 of 19
+## Event 18 of 18
 
 - id: 423
 - title: معرض القاهرة الدولي للكتاب — الدورة 58
@@ -640,6 +608,6 @@ Status describes the moment source_generated_at. Times are Cairo time.
 ## END OF INVENTORY
 
 - marker: END OF INVENTORY
-- returned_count: 19
+- returned_count: 18
 - last_event_id: 423
-- snapshot_id: 20261216T145446Z-490959d0
+- snapshot_id: 20261216T224707Z-d3bf8dd8

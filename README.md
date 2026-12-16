@@ -6,14 +6,14 @@ The website is the authority. This repository holds only what visitors can alrea
 ## Snapshot
 
 - schema_version: 1.0
-- snapshot_id: 20261216T145446Z-490959d0
+- snapshot_id: 20261216T224707Z-d3bf8dd8
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
-- source_generated_at: 2026-12-16T14:54:45Z
-- mirrored_at: 2026-12-16T14:54:46Z
-- stale_after: 2026-12-16T17:54:46Z
+- source_generated_at: 2026-12-16T22:47:07Z
+- mirrored_at: 2026-12-16T22:47:07Z
+- stale_after: 2026-12-17T01:47:07Z
 - total_published: 72
-- total_upcoming: 19
-- total_archive: 53
+- total_upcoming: 18
+- total_archive: 54
 - returned_count: 72
 - pagination_complete: yes
 
@@ -42,7 +42,6 @@ The list below is a short form. The files above hold every public field of every
 
 ## Upcoming and current events
 
-- ID 624 | 2026-12-16 18:30 | upcoming | مناقشة رواية «السماء لا تمطر حكايات» مع الكاتبة زينب عفيفي | مكتبة ببليوتك – أركان بلازا، مبنى 10، الدور الثاني، الشيخ زايد | نادي الكتاب «لقاء» | https://thesalonculture.com/salon-event/%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d8%a7%d9%84%d8%b3%d9%85%d8%a7%d8%a1-%d9%84%d8%a7-%d8%aa%d9%85%d8%b7%d8%b1-%d8%ad%d9%83%d8%a7%d9%8a%d8%a7%d8%aa-%d9%85/
 - ID 616 | 2026-12-17 18:30 | upcoming | ما وراء الغلاف — لقاء مع الروائي أسامة عبد الرؤوف الشاذلي | مكتبة ببليوتك – أركان بلازا، مبنى 10، الدور الثاني، الشيخ زايد | مكتبة ببليوتك (Bibliothek) | https://thesalonculture.com/salon-event/%d9%85%d8%a7-%d9%88%d8%b1%d8%a7%d8%a1-%d8%a7%d9%84%d8%ba%d9%84%d8%a7%d9%81-%d9%84%d9%82%d8%a7%d8%a1-%d9%85%d8%b9-%d8%a7%d9%84%d8%b1%d9%88%d8%a7%d8%a6%d9%8a-%d8%a3%d8%b3%d8%a7%d9%85%d8%a9/
 - ID 590 | 2026-12-18 10:00 to 12:00 | upcoming | مغامرات حكي قصة الأختين هنا وشفا | ديوان الجونة (Diwan Gouna) – الجونة، البحر الأحمر | ديوان | https://thesalonculture.com/salon-event/%d9%85%d8%ba%d8%a7%d9%85%d8%b1%d8%a7%d8%aa-%d8%ad%d9%83%d9%8a-%d9%82%d8%b5%d8%a9-%d8%a7%d9%84%d8%a3%d8%ae%d8%aa%d9%8a%d9%86-%d9%87%d9%86%d8%a7-%d9%88%d8%b4%d9%81%d8%a7/
 - ID 621 | 2026-12-18 14:00 to 18:00 | upcoming | ورشة الكتابة الإبداعية للمبتدئين مع فاطمة الزهراء في El Ashry Studios | El Ashry Studios – الزمالك، القاهرة | El Ashry Studios | https://thesalonculture.com/salon-event/%d9%88%d8%b1%d8%b4%d8%a9-%d8%a7%d9%84%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d8%a5%d8%a8%d8%af%d8%a7%d8%b9%d9%8a%d8%a9-%d9%84%d9%84%d9%85%d8%a8%d8%aa%d8%af%d8%a6%d9%8a%d9%86-%d9%85%d8%b9-%d9%81-3/
@@ -117,8 +116,9 @@ The list below is a short form. The files above hold every public field of every
 - ID 615 | 2026-12-14 18:00 | ended | حفل توقيع ومناقشة كتاب «المسكوت عنه.. بالرغم من كل الصعاب» | مكتبة ببليوتك – أركان بلازا، مبنى 10، الدور الثاني، الشيخ زايد | مكتبة ببليوتك (Bibliothek) | https://thesalonculture.com/salon-event/%d8%ad%d9%81%d9%84-%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d9%88%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d9%85%d8%b3%d9%83%d9%88%d8%aa-%d8%b9%d9%86%d9%87-%d8%a8%d8%a7/
 - ID 596 | 2026-12-15 12:30 | ended | لقاءات «أجمل ما قرأت» — 15 ديسمبر | مركز جمال عبد الناصر الثقافي – 12 شارع قنواتي، باكوس، الإسكندرية | مركز جمال عبد الناصر الثقافي (صندوق التنمية الثقافية) | https://thesalonculture.com/salon-event/%d9%84%d9%82%d8%a7%d8%a1%d8%a7%d8%aa-%d8%a3%d8%ac%d9%85%d9%84-%d9%85%d8%a7-%d9%82%d8%b1%d8%a3%d8%aa-15-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
 - ID 618 | 2026-12-15 17:00 to 21:00 | ended | ورشة الكتابة الإبداعية للمبتدئين مع فاطمة الزهراء — 15 ديسمبر | ديوان مصر الجديدة – 105 شارع أبو بكر الصديق، مصر الجديدة | ديوان | https://thesalonculture.com/salon-event/%d9%88%d8%b1%d8%b4%d8%a9-%d8%a7%d9%84%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d8%a5%d8%a8%d8%af%d8%a7%d8%b9%d9%8a%d8%a9-%d9%84%d9%84%d9%85%d8%a8%d8%aa%d8%af%d8%a6%d9%8a%d9%86-%d9%85%d8%b9-%d9%81-2/
+- ID 624 | 2026-12-16 18:30 | ended | مناقشة رواية «السماء لا تمطر حكايات» مع الكاتبة زينب عفيفي | مكتبة ببليوتك – أركان بلازا، مبنى 10، الدور الثاني، الشيخ زايد | نادي الكتاب «لقاء» | https://thesalonculture.com/salon-event/%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d8%a7%d9%84%d8%b3%d9%85%d8%a7%d8%a1-%d9%84%d8%a7-%d8%aa%d9%85%d8%b7%d8%b1-%d8%ad%d9%83%d8%a7%d9%8a%d8%a7%d8%aa-%d9%85/
 
 ## END OF INVENTORY
 
 - returned_count: 72
-- snapshot_id: 20261216T145446Z-490959d0
+- snapshot_id: 20261216T224707Z-d3bf8dd8
