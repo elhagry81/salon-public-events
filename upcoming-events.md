@@ -11,89 +11,25 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: upcoming-events
 - scope: upcoming
-- snapshot_id: 20261215T070616Z-659ba1b6
+- snapshot_id: 20261216T031322Z-490959d0
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-12-15T07:06:16Z
-- mirrored_at: 2026-12-15T07:06:16Z
-- stale_after: 2026-12-15T10:06:16Z
+- source_generated_at: 2026-12-16T03:13:22Z
+- mirrored_at: 2026-12-16T03:13:22Z
+- stale_after: 2026-12-16T06:13:22Z
 - timezone: Africa/Cairo
 - total_published: 72
-- total_upcoming: 21
-- total_archive: 51
-- returned_count: 21
+- total_upcoming: 19
+- total_archive: 53
+- returned_count: 19
 - source_pages: 1
 - source_pages_read: 1
 - pagination_complete: yes
-- records_sha256: ced029ea1b5f4eb90a4165d9d81e06ea848ba307167369b87cbf178e9cd8a086
+- records_sha256: 50a72741e59068266aa66e127bc85f48f60bf4fbc9736b601b5b58a206232004
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
-## Event 1 of 21
-
-- id: 596
-- title: لقاءات «أجمل ما قرأت» — 15 ديسمبر
-- event_type: جلسة قراءة
-- book_title: (not published)
-- start_date: 2026-12-15
-- start_time: 12:30
-- start_datetime: 2026-12-15T12:30:00+02:00
-- end_date: (not published)
-- end_time: (not published)
-- end_datetime: (not published)
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: الإسكندرية
-- venue: مركز جمال عبد الناصر الثقافي – 12 شارع قنواتي، باكوس، الإسكندرية
-- organizer: مركز جمال عبد الناصر الثقافي (صندوق التنمية الثقافية)
-- guest_moderator: (not published)
-- price: (not published)
-- registration_url: (not published)
-- source_url: https://www.cdf.gov.eg/?q=node/26651
-- description: لقاء «أجمل ما قرأت» بإشراف د. سامية صادق في مركز جمال عبد الناصر الثقافي بالإسكندرية، ضمن برنامج اللقاءات الأسبوعية المُدرج في تقويم صندوق التنمية الثقافية.
-- details: لقاء «أجمل ما قرأت» بإشراف د. سامية صادق في مركز جمال عبد الناصر الثقافي بالإسكندرية، ضمن برنامج اللقاءات الأسبوعية المُدرج في تقويم صندوق التنمية الثقافية. لم يُعلن موعد الانتهاء، ولم تُعلن رسوم أو طريقة تسجيل أو فئة عمرية. كل لقاء أسبوعي مُدرج كفعالية مستقلة. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: مركز جمال عبد الناصر الثقافي (صندوق التنمية الثقافية). صفحة الفعالية لدى صندوق التنمية الثقافية: https://www.cdf.gov.eg/?q=node/26651 بيانات التواصل الرسمية للمركز: https://www.gcc.gov.eg/?q=content/للإتصال آخر تحقق من المصدر الرسمي: 1 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d9%84%d9%82%d8%a7%d8%a1%d8%a7%d8%aa-%d8%a3%d8%ac%d9%85%d9%84-%d9%85%d8%a7-%d9%82%d8%b1%d8%a3%d8%aa-15-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
-- last_modified: 2026-12-01T17:39:12Z
-- status: upcoming
-- status_label: فعالية قادمة
-- cancelled: no
-- postponed: no
-
-## Event 2 of 21
-
-- id: 618
-- title: ورشة الكتابة الإبداعية للمبتدئين مع فاطمة الزهراء — 15 ديسمبر
-- event_type: ورشة كتابة
-- book_title: (not published)
-- start_date: 2026-12-15
-- start_time: 17:00
-- start_datetime: 2026-12-15T17:00:00+02:00
-- end_date: (not published)
-- end_time: 21:00
-- end_datetime: 2026-12-15T21:00:00+02:00
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: القاهرة
-- venue: ديوان مصر الجديدة – 105 شارع أبو بكر الصديق، مصر الجديدة
-- organizer: ديوان
-- guest_moderator: (not published)
-- price: 800 جنيه
-- registration_url: https://diwanegypt.com/product/%D9%88%D8%B1%D8%B4%D8%A9-%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%A5%D8%A8%D8%AF%D8%A7%D8%B9%D9%8A%D8%A9-%D9%84%D9%84%D9%85%D8%A8%D8%AA%D8%AF%D8%A6%D9%8A%D9%86-%D9%85%D8%B9-%D9%81%D8%A7/
-- source_url: https://diwanegypt.com/event/158419/
-- description: ورشة كتابة إبداعية للمبتدئين تقدمها فاطمة الزهراء في ديوان مصر الجديدة، ولا تشترط خبرة سابقة.
-- details: ورشة كتابة إبداعية للمبتدئين تقدمها فاطمة الزهراء في ديوان مصر الجديدة، ولا تشترط خبرة سابقة. الموعد: الثلاثاء 15 ديسمبر 2026 من الخامسة حتى التاسعة مساءً. الرسوم: 800 جنيه، والحجز لدى ديوان. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: ديوان. صفحة الفعالية لدى ديوان: https://diwanegypt.com/event/158419/ الحجز لدى ديوان: https://diwanegypt.com/product/ورشة-الكتاب-الإبداعية-للمبتدئين-مع-فا/ آخر تحقق من المصدر الرسمي: 14 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d9%88%d8%b1%d8%b4%d8%a9-%d8%a7%d9%84%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d8%a5%d8%a8%d8%af%d8%a7%d8%b9%d9%8a%d8%a9-%d9%84%d9%84%d9%85%d8%a8%d8%aa%d8%af%d8%a6%d9%8a%d9%86-%d9%85%d8%b9-%d9%81-2/
-- last_modified: 2026-12-13T22:27:24Z
-- status: upcoming
-- status_label: فعالية قادمة
-- cancelled: no
-- postponed: no
-
-## Event 3 of 21
+## Event 1 of 19
 
 - id: 624
 - title: مناقشة رواية «السماء لا تمطر حكايات» مع الكاتبة زينب عفيفي
@@ -125,7 +61,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 4 of 21
+## Event 2 of 19
 
 - id: 616
 - title: ما وراء الغلاف — لقاء مع الروائي أسامة عبد الرؤوف الشاذلي
@@ -157,7 +93,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 5 of 21
+## Event 3 of 19
 
 - id: 590
 - title: مغامرات حكي قصة الأختين هنا وشفا
@@ -189,7 +125,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 6 of 21
+## Event 4 of 19
 
 - id: 621
 - title: ورشة الكتابة الإبداعية للمبتدئين مع فاطمة الزهراء في El Ashry Studios
@@ -221,7 +157,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 7 of 21
+## Event 5 of 19
 
 - id: 591
 - title: جلسة حكي Stick Man — 18 ديسمبر
@@ -253,7 +189,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 8 of 21
+## Event 6 of 19
 
 - id: 622
 - title: اللغة العربية تنبض إبداعًا — لقاء اليوم العالمي للغة العربية
@@ -285,7 +221,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 9 of 21
+## Event 7 of 19
 
 - id: 603
 - title: ملتقى وورشة بيت الشعر العربي — 19 ديسمبر
@@ -317,7 +253,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 10 of 21
+## Event 8 of 19
 
 - id: 619
 - title: لقاء جماعة الترجمة بإشراف أ.د. محسن فرجاني
@@ -349,7 +285,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 11 of 21
+## Event 9 of 19
 
 - id: 625
 - title: حفل توقيع ومناقشة رواية «آخر الماء أول الملح» للكاتب خالد الخميسي
@@ -381,7 +317,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 12 of 21
+## Event 10 of 19
 
 - id: 604
 - title: ملتقى وورشة بيت الشعر العربي — 20 ديسمبر
@@ -413,7 +349,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 13 of 21
+## Event 11 of 19
 
 - id: 608
 - title: صالون الشاعر أحمد عبد المعطي حجازي: الاحتفال باليوم العالمي للغة العربية
@@ -445,7 +381,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 14 of 21
+## Event 12 of 19
 
 - id: 623
 - title: ورشة «كتابة القصة القصيرة» مع الكاتبة أميمة صبحي — أونلاين
@@ -477,7 +413,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 15 of 21
+## Event 13 of 19
 
 - id: 597
 - title: لقاءات «أجمل ما قرأت» — 22 ديسمبر
@@ -509,7 +445,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 16 of 21
+## Event 14 of 19
 
 - id: 592
 - title: حفل توقيع ونقاش كتاب غواية
@@ -541,7 +477,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 17 of 21
+## Event 15 of 19
 
 - id: 605
 - title: ملتقى وورشة بيت الشعر العربي — 26 ديسمبر
@@ -573,7 +509,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 18 of 21
+## Event 16 of 19
 
 - id: 620
 - title: لقاء «نادي السيرة للكتاب» — متحف نجيب محفوظ ومبادرة «سيرة القاهرة»
@@ -605,7 +541,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 19 of 21
+## Event 17 of 19
 
 - id: 609
 - title: حلقة القاهرة النقدية: «ناقد ومشروع.. معجب الزهراني»
@@ -637,7 +573,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 20 of 21
+## Event 18 of 19
 
 - id: 598
 - title: لقاءات «أجمل ما قرأت» — 29 ديسمبر
@@ -669,7 +605,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 21 of 21
+## Event 19 of 19
 
 - id: 423
 - title: معرض القاهرة الدولي للكتاب — الدورة 58
@@ -704,6 +640,6 @@ Status describes the moment source_generated_at. Times are Cairo time.
 ## END OF INVENTORY
 
 - marker: END OF INVENTORY
-- returned_count: 21
+- returned_count: 19
 - last_event_id: 423
-- snapshot_id: 20261215T070616Z-659ba1b6
+- snapshot_id: 20261216T031322Z-490959d0
