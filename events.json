@@ -3,12 +3,12 @@
  "schema_version": "1.0",
  "file": "events",
  "scope": "all",
- "snapshot_id": "20261218T165755Z-046a6a2f",
+ "snapshot_id": "20261218T191737Z-9a6fe101",
  "source_url": "https://thesalonculture.com/wp-json/salon/v1/events",
  "source_feed_version": 1,
- "source_generated_at": "2026-12-18T16:57:54Z",
- "mirrored_at": "2026-12-18T16:57:55Z",
- "stale_after": "2026-12-18T19:57:55Z",
+ "source_generated_at": "2026-12-18T19:17:36Z",
+ "mirrored_at": "2026-12-18T19:17:37Z",
+ "stale_after": "2026-12-18T22:17:37Z",
  "timezone": "Africa/Cairo",
  "total_published": 77,
  "total_upcoming": 19,
@@ -17,7 +17,7 @@
  "source_pages": 1,
  "source_pages_read": 1,
  "pagination_complete": true,
- "records_sha256": "046a6a2facb62b23b12a67368d1d0ca22c7dcc48ff29ee4694ae65bd61fc0f7f",
+ "records_sha256": "9a6fe101b7b7cb5f7937c49349e28c653e76ee19b3227ef7f5133c369ede3788",
  "events_page": "https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/",
  "calendar_page": "https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/",
  "event_ids": [
@@ -2171,7 +2171,7 @@
    "details": "ورشة أونلاين لكتابة القصة القصيرة من ثماني محاضرات أسبوعية، تقدمها الكاتبة والمترجمة والمحررة أميمة صبحي مع مركز بُساط الثقافي، وتتناول بناء القصة من خلال أربعة عناصر: الشخصيات والصراع والمكان والزمان. البداية: الإثنين 21 ديسمبر 2026، ثم محاضرة واحدة كل أسبوع (8 محاضرات أونلاين). لم يُعلن المنظم مواعيد المحاضرات ولا المنصة المستخدمة. شروط الاشتراك كما أعلنها المنظم: السن 21 سنة فأكثر، والعدد محدود من 5 إلى 10 مشتركين، ويُشترط إرفاق نموذج قصة قصيرة من كتابة المتقدم مع استمارة التسجيل. كان آخر موعد معلن لاستلام النماذج 14 ديسمبر 2026. حالة التسجيل: عند آخر تحقق في 18 ديسمبر 2026 كانت استمارة التسجيل الرسمية ما زالت تستقبل الردود بعد انقضاء ذلك الموعد، ولم يُعلن المنظم تمديده ولا إغلاق التسجيل. يُنصح بالتأكد من مركز بُساط من إمكانية الاشتراك قبل التقديم. سعر الاشتراك: 3000 جنيه مصري، كما تذكره استمارة التسجيل الرسمية. يسجّل المتقدم بياناته في الاستمارة، ثم يتواصل فريق بُساط معه لاستكمال تفاصيل الاشتراك. أميمة صبحي كاتبة مصرية ومترجمة ومحررة، حاصلة على جائزة ساويرس الثقافية للقصة القصيرة لعام 2021، بحسب إعلان المنظم. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: مركز بُساط الثقافي (Bosat). إعلان الورشة لدى مركز بُساط: https://www.facebook.com/Bosatculture/posts/pfbid02BNS4HiVZv6rn5H8qKPJ6jyhrrYondFLGuki3ipe5vmqpGaGL7hZF12try3bhY9oTl استمارة التسجيل الرسمية: https://forms.gle/TE9Natxm9trBHmSm7 آخر تحقق من المصدر الرسمي: 18 ديسمبر 2026.",
    "listing": "external",
    "url": "https://thesalonculture.com/salon-event/%d9%88%d8%b1%d8%b4%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d9%82%d8%b5%d8%a9-%d8%a7%d9%84%d9%82%d8%b5%d9%8a%d8%b1%d8%a9-%d9%85%d8%b9-%d8%a7%d9%84%d9%83%d8%a7%d8%aa%d8%a8%d8%a9/",
-   "last_modified": "2026-12-18T16:54:33Z",
+   "last_modified": "2026-12-18T18:20:34Z",
    "status": "upcoming",
    "status_label": "فعالية قادمة",
    "cancelled": false,
@@ -2492,6 +2492,6 @@
   "marker": "END OF INVENTORY",
   "returned_count": 77,
   "last_event_id": 423,
-  "snapshot_id": "20261218T165755Z-046a6a2f"
+  "snapshot_id": "20261218T191737Z-9a6fe101"
  }
 }
