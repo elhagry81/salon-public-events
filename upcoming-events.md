@@ -11,57 +11,25 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: upcoming-events
 - scope: upcoming
-- snapshot_id: 20261217T213058Z-6bb73764
+- snapshot_id: 20261218T010036Z-853b646a
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-12-17T21:30:57Z
-- mirrored_at: 2026-12-17T21:30:58Z
-- stale_after: 2026-12-18T00:30:58Z
+- source_generated_at: 2026-12-18T01:00:36Z
+- mirrored_at: 2026-12-18T01:00:36Z
+- stale_after: 2026-12-18T04:00:36Z
 - timezone: Africa/Cairo
 - total_published: 72
-- total_upcoming: 18
-- total_archive: 54
-- returned_count: 18
+- total_upcoming: 17
+- total_archive: 55
+- returned_count: 17
 - source_pages: 1
 - source_pages_read: 1
 - pagination_complete: yes
-- records_sha256: a52c61d576d6d6fa11d84463f776b4240e76a5293f8773a3254c4e918d51ff90
+- records_sha256: 982cb4bae3c4362cc6a91ab28d038b2ed97a47dd915342dde69cce253b6bd96f
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
-## Event 1 of 18
-
-- id: 616
-- title: ما وراء الغلاف — لقاء مع الروائي أسامة عبد الرؤوف الشاذلي
-- event_type: ندوة كتاب
-- book_title: (not published)
-- start_date: 2026-12-17
-- start_time: 18:30
-- start_datetime: 2026-12-17T18:30:00+02:00
-- end_date: (not published)
-- end_time: (not published)
-- end_datetime: (not published)
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: الشيخ زايد
-- venue: مكتبة ببليوتك – أركان بلازا، مبنى 10، الدور الثاني، الشيخ زايد
-- organizer: مكتبة ببليوتك (Bibliothek)
-- guest_moderator: (not published)
-- price: الدعوة عامة
-- registration_url: (not published)
-- source_url: https://bibliothek-eg.com/ar/blogs/art-exhibitions-cairo-literary-events/%D8%AD%D9%88%D8%A7%D8%B1-%D9%88-%D9%85%D9%86%D8%A7%D9%82%D8%B4%D8%A9-3
-- description: لقاء «ما وراء الغلاف» الختامي لعام 2026 مع الروائي د. أسامة عبد الرؤوف الشاذلي، صاحب «أوراق شمعون المصري» و«عهد دميانة» و«يأجوج ومأجوج» و«نبي أرض الشمال»، حوار عن الكتابة والتاريخ والإنسان في مكتبة ببليوتك بالشيخ زايد.
-- details: لقاء «ما وراء الغلاف» الختامي لعام 2026 مع الروائي د. أسامة عبد الرؤوف الشاذلي، صاحب «أوراق شمعون المصري» و«عهد دميانة» و«يأجوج ومأجوج» و«نبي أرض الشمال»، حوار عن الكتابة والتاريخ والإنسان في مكتبة ببليوتك بالشيخ زايد. الموعد: الخميس 17 ديسمبر 2026 في السادسة والنصف مساءً. الدعوة عامة للحضور. لم يُعلن موعد الانتهاء. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: مكتبة ببليوتك (Bibliothek). صفحة الفعالية لدى مكتبة ببليوتك: https://bibliothek-eg.com/ar/blogs/art-exhibitions-cairo-literary-events/حوار-و-مناقشة-3 آخر تحقق من المصدر الرسمي: 8 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d9%85%d8%a7-%d9%88%d8%b1%d8%a7%d8%a1-%d8%a7%d9%84%d8%ba%d9%84%d8%a7%d9%81-%d9%84%d9%82%d8%a7%d8%a1-%d9%85%d8%b9-%d8%a7%d9%84%d8%b1%d9%88%d8%a7%d8%a6%d9%8a-%d8%a3%d8%b3%d8%a7%d9%85%d8%a9/
-- last_modified: 2026-12-08T16:58:23Z
-- status: started
-- status_label: بدأت الفعالية — لم يُعلن موعد انتهائها
-- cancelled: no
-- postponed: no
-
-## Event 2 of 18
+## Event 1 of 17
 
 - id: 590
 - title: مغامرات حكي قصة الأختين هنا وشفا
@@ -93,7 +61,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 3 of 18
+## Event 2 of 17
 
 - id: 621
 - title: ورشة الكتابة الإبداعية للمبتدئين مع فاطمة الزهراء في El Ashry Studios
@@ -125,7 +93,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 4 of 18
+## Event 3 of 17
 
 - id: 591
 - title: جلسة حكي Stick Man — 18 ديسمبر
@@ -157,7 +125,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 5 of 18
+## Event 4 of 17
 
 - id: 622
 - title: اللغة العربية تنبض إبداعًا — لقاء اليوم العالمي للغة العربية
@@ -189,7 +157,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 6 of 18
+## Event 5 of 17
 
 - id: 603
 - title: ملتقى وورشة بيت الشعر العربي — 19 ديسمبر
@@ -221,7 +189,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 7 of 18
+## Event 6 of 17
 
 - id: 619
 - title: لقاء جماعة الترجمة بإشراف أ.د. محسن فرجاني
@@ -253,7 +221,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 8 of 18
+## Event 7 of 17
 
 - id: 625
 - title: حفل توقيع ومناقشة رواية «آخر الماء أول الملح» للكاتب خالد الخميسي
@@ -285,7 +253,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 9 of 18
+## Event 8 of 17
 
 - id: 604
 - title: ملتقى وورشة بيت الشعر العربي — 20 ديسمبر
@@ -317,7 +285,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 10 of 18
+## Event 9 of 17
 
 - id: 608
 - title: صالون الشاعر أحمد عبد المعطي حجازي: الاحتفال باليوم العالمي للغة العربية
@@ -349,7 +317,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 11 of 18
+## Event 10 of 17
 
 - id: 623
 - title: ورشة «كتابة القصة القصيرة» مع الكاتبة أميمة صبحي — أونلاين
@@ -381,7 +349,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 12 of 18
+## Event 11 of 17
 
 - id: 597
 - title: لقاءات «أجمل ما قرأت» — 22 ديسمبر
@@ -413,7 +381,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 13 of 18
+## Event 12 of 17
 
 - id: 592
 - title: حفل توقيع ونقاش كتاب غواية
@@ -445,7 +413,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 14 of 18
+## Event 13 of 17
 
 - id: 605
 - title: ملتقى وورشة بيت الشعر العربي — 26 ديسمبر
@@ -477,7 +445,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 15 of 18
+## Event 14 of 17
 
 - id: 620
 - title: لقاء «نادي السيرة للكتاب» — متحف نجيب محفوظ ومبادرة «سيرة القاهرة»
@@ -509,7 +477,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 16 of 18
+## Event 15 of 17
 
 - id: 609
 - title: حلقة القاهرة النقدية: «ناقد ومشروع.. معجب الزهراني»
@@ -541,7 +509,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 17 of 18
+## Event 16 of 17
 
 - id: 598
 - title: لقاءات «أجمل ما قرأت» — 29 ديسمبر
@@ -573,7 +541,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 18 of 18
+## Event 17 of 17
 
 - id: 423
 - title: معرض القاهرة الدولي للكتاب — الدورة 58
@@ -608,6 +576,6 @@ Status describes the moment source_generated_at. Times are Cairo time.
 ## END OF INVENTORY
 
 - marker: END OF INVENTORY
-- returned_count: 18
+- returned_count: 17
 - last_event_id: 423
-- snapshot_id: 20261217T213058Z-6bb73764
+- snapshot_id: 20261218T010036Z-853b646a
