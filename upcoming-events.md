@@ -11,57 +11,25 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: upcoming-events
 - scope: upcoming
-- snapshot_id: 20261218T071457Z-853b646a
+- snapshot_id: 20261218T142616Z-288b265d
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-12-18T07:14:57Z
-- mirrored_at: 2026-12-18T07:14:57Z
-- stale_after: 2026-12-18T10:14:57Z
+- source_generated_at: 2026-12-18T14:26:16Z
+- mirrored_at: 2026-12-18T14:26:16Z
+- stale_after: 2026-12-18T17:26:16Z
 - timezone: Africa/Cairo
 - total_published: 72
-- total_upcoming: 17
-- total_archive: 55
-- returned_count: 17
+- total_upcoming: 15
+- total_archive: 57
+- returned_count: 15
 - source_pages: 1
 - source_pages_read: 1
 - pagination_complete: yes
-- records_sha256: 982cb4bae3c4362cc6a91ab28d038b2ed97a47dd915342dde69cce253b6bd96f
+- records_sha256: 48e7552bec43ddd8a69b7ba6a27b5a73381f6b02e61d25449ddcf5355a212b7a
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
-## Event 1 of 17
-
-- id: 590
-- title: مغامرات حكي قصة الأختين هنا وشفا
-- event_type: جلسة قراءة
-- book_title: «قصة الأختين هنا وشفا»
-- start_date: 2026-12-18
-- start_time: 10:00
-- start_datetime: 2026-12-18T10:00:00+02:00
-- end_date: (not published)
-- end_time: 12:00
-- end_datetime: 2026-12-18T12:00:00+02:00
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: الجونة
-- venue: ديوان الجونة (Diwan Gouna) – الجونة، البحر الأحمر
-- organizer: ديوان
-- guest_moderator: (not published)
-- price: (not published)
-- registration_url: (not published)
-- source_url: https://diwanegypt.com/event/storytime-adventures-arabic-مغامرات-حكي-مع-سماء-أيمن-كتاب-قصة/
-- description: جلسة حكي بالعربية لكتاب «قصة الأختين هنا وشفا» مع سماء أيمن في ديوان الجونة، ضمن سلسلة «Storytime Adventures».
-- details: جلسة حكي بالعربية لكتاب «قصة الأختين هنا وشفا» مع سماء أيمن في ديوان الجونة، ضمن سلسلة «Storytime Adventures». فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: ديوان. صفحة الفعالية لدى ديوان: https://diwanegypt.com/event/storytime-adventures-arabic-مغامرات-حكي-مع-سماء-أيمن-كتاب-قصة/ آخر تحقق من المصدر الرسمي: 1 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d9%85%d8%ba%d8%a7%d9%85%d8%b1%d8%a7%d8%aa-%d8%ad%d9%83%d9%8a-%d9%82%d8%b5%d8%a9-%d8%a7%d9%84%d8%a3%d8%ae%d8%aa%d9%8a%d9%86-%d9%87%d9%86%d8%a7-%d9%88%d8%b4%d9%81%d8%a7/
-- last_modified: 2026-12-01T11:07:29Z
-- status: upcoming
-- status_label: فعالية قادمة
-- cancelled: no
-- postponed: no
-
-## Event 2 of 17
+## Event 1 of 15
 
 - id: 621
 - title: ورشة الكتابة الإبداعية للمبتدئين مع فاطمة الزهراء في El Ashry Studios
@@ -88,44 +56,12 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - listing: external
 - url: https://thesalonculture.com/salon-event/%d9%88%d8%b1%d8%b4%d8%a9-%d8%a7%d9%84%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d8%a5%d8%a8%d8%af%d8%a7%d8%b9%d9%8a%d8%a9-%d9%84%d9%84%d9%85%d8%a8%d8%aa%d8%af%d8%a6%d9%8a%d9%86-%d9%85%d8%b9-%d9%81-3/
 - last_modified: 2026-12-13T22:27:24Z
-- status: upcoming
-- status_label: فعالية قادمة
+- status: ongoing
+- status_label: فعالية جارية الآن
 - cancelled: no
 - postponed: no
 
-## Event 3 of 17
-
-- id: 591
-- title: جلسة حكي Stick Man — 18 ديسمبر
-- event_type: جلسة قراءة
-- book_title: «Stick Man»
-- start_date: 2026-12-18
-- start_time: 14:30
-- start_datetime: 2026-12-18T14:30:00+02:00
-- end_date: (not published)
-- end_time: 16:00
-- end_datetime: 2026-12-18T16:00:00+02:00
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: الشيخ زايد
-- venue: ديوان Majarrah – Block 12، محور 26 يوليو، الشيخ زايد
-- organizer: ديوان بالتعاون مع Bookly Ever After
-- guest_moderator: (not published)
-- price: 500 جنيه
-- registration_url: https://docs.google.com/forms/d/e/1FAIpQLSfzjmGsEM1byPjCpXT7mGEjdnKCz-pcmz1WxOX4f66W338VSA/viewform
-- source_url: https://diwanegypt.com/event/bookly-ever-after-december-18th/
-- description: جلسة حكي تفاعلي لقصة «Stick Man» تصاحبها أعمال فنية مستوحاة من القصة ونشاط آخر، يقدّمها Bookly Ever After في ديوان Majarrah بالشيخ زايد.
-- details: جلسة حكي تفاعلي لقصة «Stick Man» تصاحبها أعمال فنية مستوحاة من القصة ونشاط آخر، يقدّمها Bookly Ever After في ديوان Majarrah بالشيخ زايد. الموعد: الجمعة 18 ديسمبر 2026 من 2:30 حتى 4:00 عصرًا. الرسوم: 500 جنيه، والتسجيل عبر نموذج ديوان. تعديل من الجهة المنظمة: كانت هذه الجلسة معلنة سابقًا لقصة «The Cat in the Hat»، ثم عدّل ديوان صفحة الفعالية نفسها في 13 ديسمبر 2026 لتصبح جلسة حكي لقصة «Stick Man» في الموعد والمكان نفسيهما، وأعلن رسومها 500 جنيه. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: ديوان بالتعاون مع Bookly Ever After. صفحة الفعالية لدى ديوان: https://diwanegypt.com/event/bookly-ever-after-december-18th/ رابط التسجيل لدى الجهة المنظمة: https://docs.google.com/forms/d/e/1FAIpQLSfzjmGsEM1byPjCpXT7mGEjdnKCz-pcmz1WxOX4f66W338VSA/viewform آخر تحقق من المصدر الرسمي: 14 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d8%ac%d9%84%d8%b3%d8%a9-%d8%ad%d9%83%d9%8a-the-cat-in-the-hat-18-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
-- last_modified: 2026-12-14T11:32:51Z
-- status: upcoming
-- status_label: فعالية قادمة
-- cancelled: no
-- postponed: no
-
-## Event 4 of 17
+## Event 2 of 15
 
 - id: 622
 - title: اللغة العربية تنبض إبداعًا — لقاء اليوم العالمي للغة العربية
@@ -157,7 +93,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 5 of 17
+## Event 3 of 15
 
 - id: 603
 - title: ملتقى وورشة بيت الشعر العربي — 19 ديسمبر
@@ -189,7 +125,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 6 of 17
+## Event 4 of 15
 
 - id: 619
 - title: لقاء جماعة الترجمة بإشراف أ.د. محسن فرجاني
@@ -221,7 +157,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 7 of 17
+## Event 5 of 15
 
 - id: 625
 - title: حفل توقيع ومناقشة رواية «آخر الماء أول الملح» للكاتب خالد الخميسي
@@ -253,7 +189,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 8 of 17
+## Event 6 of 15
 
 - id: 604
 - title: ملتقى وورشة بيت الشعر العربي — 20 ديسمبر
@@ -285,7 +221,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 9 of 17
+## Event 7 of 15
 
 - id: 608
 - title: صالون الشاعر أحمد عبد المعطي حجازي: الاحتفال باليوم العالمي للغة العربية
@@ -317,7 +253,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 10 of 17
+## Event 8 of 15
 
 - id: 623
 - title: ورشة «كتابة القصة القصيرة» مع الكاتبة أميمة صبحي — أونلاين
@@ -349,7 +285,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 11 of 17
+## Event 9 of 15
 
 - id: 597
 - title: لقاءات «أجمل ما قرأت» — 22 ديسمبر
@@ -381,7 +317,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 12 of 17
+## Event 10 of 15
 
 - id: 592
 - title: حفل توقيع ونقاش كتاب غواية
@@ -413,7 +349,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 13 of 17
+## Event 11 of 15
 
 - id: 605
 - title: ملتقى وورشة بيت الشعر العربي — 26 ديسمبر
@@ -445,7 +381,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 14 of 17
+## Event 12 of 15
 
 - id: 620
 - title: لقاء «نادي السيرة للكتاب» — متحف نجيب محفوظ ومبادرة «سيرة القاهرة»
@@ -477,7 +413,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 15 of 17
+## Event 13 of 15
 
 - id: 609
 - title: حلقة القاهرة النقدية: «ناقد ومشروع.. معجب الزهراني»
@@ -509,7 +445,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 16 of 17
+## Event 14 of 15
 
 - id: 598
 - title: لقاءات «أجمل ما قرأت» — 29 ديسمبر
@@ -541,7 +477,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 17 of 17
+## Event 15 of 15
 
 - id: 423
 - title: معرض القاهرة الدولي للكتاب — الدورة 58
@@ -576,6 +512,6 @@ Status describes the moment source_generated_at. Times are Cairo time.
 ## END OF INVENTORY
 
 - marker: END OF INVENTORY
-- returned_count: 17
+- returned_count: 15
 - last_event_id: 423
-- snapshot_id: 20261218T071457Z-853b646a
+- snapshot_id: 20261218T142616Z-288b265d
