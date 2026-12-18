@@ -11,25 +11,25 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: events
 - scope: all
-- snapshot_id: 20261218T142616Z-288b265d
+- snapshot_id: 20261218T165755Z-046a6a2f
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-12-18T14:26:16Z
-- mirrored_at: 2026-12-18T14:26:16Z
-- stale_after: 2026-12-18T17:26:16Z
+- source_generated_at: 2026-12-18T16:57:54Z
+- mirrored_at: 2026-12-18T16:57:55Z
+- stale_after: 2026-12-18T19:57:55Z
 - timezone: Africa/Cairo
-- total_published: 72
-- total_upcoming: 15
-- total_archive: 57
-- returned_count: 72
+- total_published: 77
+- total_upcoming: 19
+- total_archive: 58
+- returned_count: 77
 - source_pages: 1
 - source_pages_read: 1
 - pagination_complete: yes
-- records_sha256: 288b265d144c682cb80ab16ce8d221406b7425c54dfc045ef3d709b3f84b91f3
+- records_sha256: 046a6a2facb62b23b12a67368d1d0ca22c7dcc48ff29ee4694ae65bd61fc0f7f
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
-## Event 1 of 72
+## Event 1 of 77
 
 - id: 405
 - title: مناقشة كتاب The Fayum Landscape
@@ -61,7 +61,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 2 of 72
+## Event 2 of 77
 
 - id: 406
 - title: ورشة الكتابة الإبداعية للمبتدئين مع فاطمة الزهراء
@@ -93,7 +93,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 3 of 72
+## Event 3 of 77
 
 - id: 407
 - title: حفل توقيع ومناقشة رواية «هاتف الوداعات الأخيرة»
@@ -125,7 +125,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 4 of 72
+## Event 4 of 77
 
 - id: 404
 - title: مناقشة كتاب الشهر: «قارئ الجثث»
@@ -157,7 +157,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 5 of 72
+## Event 5 of 77
 
 - id: 408
 - title: ما وراء الغلاف — حوار حول أعمال نوارة نجم
@@ -189,7 +189,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 6 of 72
+## Event 6 of 77
 
 - id: 422
 - title: طه حسين — إحياء إرثه الأدبي والفلسفي
@@ -221,7 +221,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 7 of 72
+## Event 7 of 77
 
 - id: 409
 - title: حفل توقيع ومناقشة رواية «ذاكرة لا تكفي للنسيان»
@@ -253,7 +253,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 8 of 72
+## Event 8 of 77
 
 - id: 556
 - title: حفل إطلاق المجموعة القصصية «محكمة الوحي الإلهي»
@@ -285,7 +285,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 9 of 72
+## Event 9 of 77
 
 - id: 410
 - title: حفل توقيع ومناقشة كتاب «تأملات في حكمة الأجداد»
@@ -317,7 +317,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 10 of 72
+## Event 10 of 77
 
 - id: 580
 - title: معرض كتاب الطفل بأشمون
@@ -349,7 +349,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 11 of 72
+## Event 11 of 77
 
 - id: 411
 - title: نادي الكتاب العربي «لقاء» — مناقشة «تخفيف أحمال»
@@ -381,7 +381,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 12 of 72
+## Event 12 of 77
 
 - id: 412
 - title: حفل إطلاق وتوقيع رواية «النبي الصغير»
@@ -413,7 +413,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 13 of 72
+## Event 13 of 77
 
 - id: 574
 - title: كتاب الشهر — مناقشة «كنّا هنا»
@@ -445,7 +445,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 14 of 72
+## Event 14 of 77
 
 - id: 557
 - title: جلسة حكي للأطفال: «Tales of Ancient Egypt» مع سام أيمن
@@ -477,7 +477,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 15 of 72
+## Event 15 of 77
 
 - id: 413
 - title: حكي قصة كتاب «كلمة واحدة سحرية» مع مادونا وديع
@@ -509,7 +509,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 16 of 72
+## Event 16 of 77
 
 - id: 558
 - title: حكي قصص للأطفال مع ساندرا سوريال — Storytime Adventures
@@ -541,7 +541,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 17 of 72
+## Event 17 of 77
 
 - id: 559
 - title: حفل توقيع ومناقشة «Café Riche» — ميسون صقر
@@ -573,7 +573,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 18 of 72
+## Event 18 of 77
 
 - id: 414
 - title: مناقشة كتاب Yesteryear
@@ -605,7 +605,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 19 of 72
+## Event 19 of 77
 
 - id: 560
 - title: أمسية أدبية لرواية «أعرف جبلًا ينتظرني» — شعلة رضا زاده
@@ -637,7 +637,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 20 of 72
+## Event 20 of 77
 
 - id: 415
 - title: مناقشة رواية Klara and the Sun
@@ -669,7 +669,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 21 of 72
+## Event 21 of 77
 
 - id: 561
 - title: نادي كتاب طلال فيصل — مناقشة رواية «أن تكون عباس العبد»
@@ -701,7 +701,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 22 of 72
+## Event 22 of 77
 
 - id: 416
 - title: لقاء نادي الكتاب — Cairo Social Club
@@ -733,7 +733,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 23 of 72
+## Event 23 of 77
 
 - id: 417
 - title: مناقشة كتاب شهر نوفمبر «فن الحرب»
@@ -765,7 +765,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 24 of 72
+## Event 24 of 77
 
 - id: 418
 - title: نادي الكتاب الإنجليزي — Pride and Prejudice
@@ -797,7 +797,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 25 of 72
+## Event 25 of 77
 
 - id: 420
 - title: معرض كتب الكريسماس في مكتبة الجامعة الأمريكية (28 نوفمبر – 3 ديسمبر)
@@ -829,7 +829,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 26 of 72
+## Event 26 of 77
 
 - id: 419
 - title: حكي قصة «يوستفندي مهدي» مع سلمى البنا
@@ -861,7 +861,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 27 of 72
+## Event 27 of 77
 
 - id: 578
 - title: مناقشة رواية The Housemaid
@@ -893,7 +893,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 28 of 72
+## Event 28 of 77
 
 - id: 579
 - title: ورشة مقدمة إلى عالم النشر مع سام أيمن
@@ -925,7 +925,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 29 of 72
+## Event 29 of 77
 
 - id: 581
 - title: إطلاق وتوقيع كتاب The Doll House
@@ -957,7 +957,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 30 of 72
+## Event 30 of 77
 
 - id: 582
 - title: مغامرات حكي — ابن الهيثم: الرجل الذي اكتشف كيف نرى
@@ -989,7 +989,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 31 of 72
+## Event 31 of 77
 
 - id: 583
 - title: جلسة حكي The Cat in the Hat — 4 ديسمبر
@@ -1021,7 +1021,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 32 of 72
+## Event 32 of 77
 
 - id: 584
 - title: حكي قصة كتاب الشبورة مع يوسف ويلسون
@@ -1053,7 +1053,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 33 of 72
+## Event 33 of 77
 
 - id: 600
 - title: ملتقى وورشة بيت الشعر العربي — 5 ديسمبر
@@ -1085,7 +1085,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 34 of 72
+## Event 34 of 77
 
 - id: 585
 - title: مناقشة كتاب أم كلثوم وسنوات المجهود الحربي
@@ -1117,7 +1117,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 35 of 72
+## Event 35 of 77
 
 - id: 601
 - title: ملتقى وورشة بيت الشعر العربي — 6 ديسمبر
@@ -1149,7 +1149,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 36 of 72
+## Event 36 of 77
 
 - id: 586
 - title: حفل توقيع ونقاش كتاب سعيد تحسين: الفنان والإنسان
@@ -1181,7 +1181,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 37 of 72
+## Event 37 of 77
 
 - id: 572
 - title: مناقشة وتوقيع كتاب «حياة أمنحتب ابن حابو وإرثه» — Aidan Dodson
@@ -1213,7 +1213,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 38 of 72
+## Event 38 of 77
 
 - id: 606
 - title: منتدى بيت الشعر العربي: مناقشة ديوان «والخطوة ليها عيون»
@@ -1245,7 +1245,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 39 of 72
+## Event 39 of 77
 
 - id: 595
 - title: لقاءات «أجمل ما قرأت» — 8 ديسمبر
@@ -1277,7 +1277,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 40 of 72
+## Event 40 of 77
 
 - id: 587
 - title: لقاء مع مؤلفة كتاب Focus Like A Dentist
@@ -1309,7 +1309,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 41 of 72
+## Event 41 of 77
 
 - id: 612
 - title: مناقشة كتاب «تحت سطح العالم»
@@ -1341,7 +1341,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 42 of 72
+## Event 42 of 77
 
 - id: 421
 - title: حفل جائزة نجيب محفوظ للأدب 2026
@@ -1373,7 +1373,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 43 of 72
+## Event 43 of 77
 
 - id: 594
 - title: مغامرات حكي كتاب «ونس» مع سماء أيمن
@@ -1405,7 +1405,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 44 of 72
+## Event 44 of 77
 
 - id: 613
 - title: تعليم الكتابة الإبداعية للأطفال مع سماح أبو بكر عزت
@@ -1437,7 +1437,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 45 of 72
+## Event 45 of 77
 
 - id: 614
 - title: عن الشعر والسفر — فصول من كتاب جديد للشاعر زين العابدين فؤاد
@@ -1469,7 +1469,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 46 of 72
+## Event 46 of 77
 
 - id: 588
 - title: ألاعيب كتابة
@@ -1501,7 +1501,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 47 of 72
+## Event 47 of 77
 
 - id: 589
 - title: ورشة الكتابة الإبداعية وصناعة الزينز
@@ -1533,7 +1533,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 48 of 72
+## Event 48 of 77
 
 - id: 599
 - title: ملتقى وورشة بيت الشعر العربي
@@ -1565,7 +1565,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 49 of 72
+## Event 49 of 77
 
 - id: 602
 - title: ملتقى وورشة بيت الشعر العربي — 13 ديسمبر
@@ -1597,7 +1597,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 50 of 72
+## Event 50 of 77
 
 - id: 607
 - title: منتدى بيت الشعر العربي: مناقشة ديوان «يمشون في السماء»
@@ -1629,7 +1629,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 51 of 72
+## Event 51 of 77
 
 - id: 615
 - title: حفل توقيع ومناقشة كتاب «المسكوت عنه.. بالرغم من كل الصعاب»
@@ -1661,7 +1661,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 52 of 72
+## Event 52 of 77
 
 - id: 596
 - title: لقاءات «أجمل ما قرأت» — 15 ديسمبر
@@ -1693,7 +1693,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 53 of 72
+## Event 53 of 77
 
 - id: 618
 - title: ورشة الكتابة الإبداعية للمبتدئين مع فاطمة الزهراء — 15 ديسمبر
@@ -1725,7 +1725,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 54 of 72
+## Event 54 of 77
 
 - id: 624
 - title: مناقشة رواية «السماء لا تمطر حكايات» مع الكاتبة زينب عفيفي
@@ -1757,7 +1757,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 55 of 72
+## Event 55 of 77
 
 - id: 616
 - title: ما وراء الغلاف — لقاء مع الروائي أسامة عبد الرؤوف الشاذلي
@@ -1789,7 +1789,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 56 of 72
+## Event 56 of 77
 
 - id: 590
 - title: مغامرات حكي قصة الأختين هنا وشفا
@@ -1821,7 +1821,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 57 of 72
+## Event 57 of 77
 
 - id: 621
 - title: ورشة الكتابة الإبداعية للمبتدئين مع فاطمة الزهراء في El Ashry Studios
@@ -1848,12 +1848,12 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - listing: external
 - url: https://thesalonculture.com/salon-event/%d9%88%d8%b1%d8%b4%d8%a9-%d8%a7%d9%84%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d8%a5%d8%a8%d8%af%d8%a7%d8%b9%d9%8a%d8%a9-%d9%84%d9%84%d9%85%d8%a8%d8%aa%d8%af%d8%a6%d9%8a%d9%86-%d9%85%d8%b9-%d9%81-3/
 - last_modified: 2026-12-13T22:27:24Z
-- status: ongoing
-- status_label: فعالية جارية الآن
+- status: ended
+- status_label: فعالية منتهية
 - cancelled: no
 - postponed: no
 
-## Event 58 of 72
+## Event 58 of 77
 
 - id: 591
 - title: جلسة حكي Stick Man — 18 ديسمبر
@@ -1885,7 +1885,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 59 of 72
+## Event 59 of 77
 
 - id: 622
 - title: اللغة العربية تنبض إبداعًا — لقاء اليوم العالمي للغة العربية
@@ -1912,12 +1912,12 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - listing: external
 - url: https://thesalonculture.com/salon-event/%d8%a7%d9%84%d9%84%d8%ba%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d8%aa%d9%86%d8%a8%d8%b6-%d8%a5%d8%a8%d8%af%d8%a7%d8%b9%d9%8b%d8%a7-%d9%84%d9%82%d8%a7%d8%a1-%d8%a7%d9%84%d9%8a/
 - last_modified: 2026-12-13T22:27:24Z
-- status: upcoming
-- status_label: فعالية قادمة
+- status: started
+- status_label: بدأت الفعالية — لم يُعلن موعد انتهائها
 - cancelled: no
 - postponed: no
 
-## Event 60 of 72
+## Event 60 of 77
 
 - id: 603
 - title: ملتقى وورشة بيت الشعر العربي — 19 ديسمبر
@@ -1949,7 +1949,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 61 of 72
+## Event 61 of 77
 
 - id: 619
 - title: لقاء جماعة الترجمة بإشراف أ.د. محسن فرجاني
@@ -1981,7 +1981,39 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 62 of 72
+## Event 62 of 77
+
+- id: 626
+- title: صالون ن السحار: مناقشة رواية «كنّا هنا» مع الكاتب حاتم حافظ
+- event_type: ندوة كتاب
+- book_title: «كنّا هنا» — حاتم حافظ
+- start_date: 2026-12-19
+- start_time: 18:00
+- start_datetime: 2026-12-19T18:00:00+02:00
+- end_date: (not published)
+- end_time: (not published)
+- end_datetime: (not published)
+- is_multi_day: no
+- timezone: Africa/Cairo
+- attendance: حضوري
+- city: القاهرة
+- venue: مكتبة نون السحّار 2 – زهراء المعادي
+- organizer: صالون ن السحار الثقافي
+- guest_moderator: (not published)
+- price: الدعوة عامة بحجز مسبق
+- registration_url: (not published)
+- source_url: https://www.facebook.com/nonalsahhar/posts/122244565628552060
+- description: لقاء أدبي لمناقشة رواية «كنّا هنا» للكاتب د. حاتم حافظ، ضمن برنامج ديسمبر في صالون ن السحار الثقافي بفرع زهراء المعادي، وتقام الندوة في ضيافة المعادي بوك كلوب (Maadi Book Club).
+- details: لقاء أدبي لمناقشة رواية «كنّا هنا» للكاتب د. حاتم حافظ، ضمن برنامج ديسمبر في صالون ن السحار الثقافي بفرع زهراء المعادي، وتقام الندوة في ضيافة المعادي بوك كلوب (Maadi Book Club). الموعد: السبت 19 ديسمبر 2026 في السادسة مساءً. لم يُعلن موعد الانتهاء ولا اسم من يدير اللقاء. الحضور: الدعوة عامة بحجز مسبق، وطريقة الحجز مذكورة في إعلان الصالون المرفق رابطه أدناه. يذكر إعلان الصالون أنها ندوة مناقشة، وذكر موقع «القاهرة مباشر» أن اللقاء يشمل توقيع الرواية أيضًا. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: صالون ن السحار الثقافي. إعلان برنامج ديسمبر لدى مكتبات ن السحار: https://www.facebook.com/nonalsahhar/posts/122244565628552060 خبر اللقاء في موقع «القاهرة مباشر»: https://www.cairomubasher.com/271275 آخر تحقق من المصدر الرسمي: 18 ديسمبر 2026.
+- listing: external
+- url: https://thesalonculture.com/salon-event/%d8%b5%d8%a7%d9%84%d9%88%d9%86-%d9%86-%d8%a7%d9%84%d8%b3%d8%ad%d8%a7%d8%b1-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d9%83%d9%86%d9%91%d8%a7-%d9%87%d9%86%d8%a7/
+- last_modified: 2026-12-18T16:54:26Z
+- status: upcoming
+- status_label: فعالية قادمة
+- cancelled: no
+- postponed: no
+
+## Event 63 of 77
 
 - id: 625
 - title: حفل توقيع ومناقشة رواية «آخر الماء أول الملح» للكاتب خالد الخميسي
@@ -2013,7 +2045,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 63 of 72
+## Event 64 of 77
 
 - id: 604
 - title: ملتقى وورشة بيت الشعر العربي — 20 ديسمبر
@@ -2045,7 +2077,39 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 64 of 72
+## Event 65 of 77
+
+- id: 627
+- title: نادي كتاب مكتبة الإسكندرية: «محاكمة سقراط»
+- event_type: ندوة كتاب
+- book_title: «محاكمة سقراط» — أفلاطون
+- start_date: 2026-12-20
+- start_time: 17:00
+- start_datetime: 2026-12-20T17:00:00+02:00
+- end_date: (not published)
+- end_time: 19:00
+- end_datetime: 2026-12-20T19:00:00+02:00
+- is_multi_day: no
+- timezone: Africa/Cairo
+- attendance: حضوري
+- city: الإسكندرية
+- venue: مكتبة الإسكندرية – مركز المؤتمرات، قاعة الاجتماعات (A)
+- organizer: مكتبة الإسكندرية – إدارة خدمات المعلومات
+- guest_moderator: (not published)
+- price: الدخول بأسبقية الحضور
+- registration_url: (not published)
+- source_url: https://www.bibalex.org/ar/events/eventdetails?id=86531
+- description: يناقش نادي كتاب مكتبة الإسكندرية «محاكمة سقراط: محاورات أوطيفرون والدفاع وأقريطون» للفيلسوف اليوناني أفلاطون، في جلسة تنظمها إدارة خدمات المعلومات بقطاع المكتبات.
+- details: يناقش نادي كتاب مكتبة الإسكندرية «محاكمة سقراط: محاورات أوطيفرون والدفاع وأقريطون» للفيلسوف اليوناني أفلاطون، في جلسة تنظمها إدارة خدمات المعلومات بقطاع المكتبات. الموعد: الأحد 20 ديسمبر 2026 من الخامسة حتى السابعة مساءً. لغة الجلسة العربية، والدخول بأسبقية الحضور. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: مكتبة الإسكندرية – إدارة خدمات المعلومات. صفحة الفعالية لدى مكتبة الإسكندرية: https://www.bibalex.org/ar/events/eventdetails?id=86531 الصفحة الإنجليزية للفعالية: https://www.bibalex.org/en/events/eventdetails?id=86531 آخر تحقق من المصدر الرسمي: 17 ديسمبر 2026.
+- listing: external
+- url: https://thesalonculture.com/salon-event/%d9%86%d8%a7%d8%af%d9%8a-%d9%83%d8%aa%d8%a7%d8%a8-%d9%85%d9%83%d8%aa%d8%a8%d8%a9-%d8%a7%d9%84%d8%a5%d8%b3%d9%83%d9%86%d8%af%d8%b1%d9%8a%d8%a9-%d9%85%d8%ad%d8%a7%d9%83%d9%85%d8%a9-%d8%b3%d9%82/
+- last_modified: 2026-12-18T16:54:26Z
+- status: upcoming
+- status_label: فعالية قادمة
+- cancelled: no
+- postponed: no
+
+## Event 66 of 77
 
 - id: 608
 - title: صالون الشاعر أحمد عبد المعطي حجازي: الاحتفال باليوم العالمي للغة العربية
@@ -2077,7 +2141,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 65 of 72
+## Event 67 of 77
 
 - id: 623
 - title: ورشة «كتابة القصة القصيرة» مع الكاتبة أميمة صبحي — أونلاين
@@ -2093,23 +2157,23 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - timezone: Africa/Cairo
 - attendance: أونلاين
 - city: (not published)
-- venue: https://forms.gle/TE9Natxm9trBHmSm7
+- venue: عبر الإنترنت
 - organizer: مركز بُساط الثقافي (Bosat)
 - guest_moderator: (not published)
 - price: 3000 جنيه
 - registration_url: https://forms.gle/TE9Natxm9trBHmSm7
 - source_url: https://www.facebook.com/Bosatculture/posts/pfbid02BNS4HiVZv6rn5H8qKPJ6jyhrrYondFLGuki3ipe5vmqpGaGL7hZF12try3bhY9oTl
 - description: ورشة أونلاين لكتابة القصة القصيرة من ثماني محاضرات أسبوعية، تقدمها الكاتبة والمترجمة والمحررة أميمة صبحي مع مركز بُساط الثقافي، وتتناول بناء القصة من خلال أربعة عناصر: الشخصيات والصراع والمكان والزمان.
-- details: ورشة أونلاين لكتابة القصة القصيرة من ثماني محاضرات أسبوعية، تقدمها الكاتبة والمترجمة والمحررة أميمة صبحي مع مركز بُساط الثقافي، وتتناول بناء القصة من خلال أربعة عناصر: الشخصيات والصراع والمكان والزمان. البداية: الإثنين 21 ديسمبر 2026، ثم محاضرة واحدة كل أسبوع (8 محاضرات أونلاين). لم يُعلن المنظم مواعيد المحاضرات ولا المنصة المستخدمة. شروط الاشتراك كما أعلنها المنظم: السن 21 سنة فأكثر، والعدد محدود من 5 إلى 10 مشتركين، ويُشترط إرفاق نموذج قصة قصيرة من كتابة المتقدم مع استمارة التسجيل. آخر موعد لاستلام النماذج حسب إعلان المنظم: 14 ديسمبر 2026. سعر الاشتراك: 3000 جنيه مصري، كما تذكره استمارة التسجيل الرسمية. يسجّل المتقدم بياناته في الاستمارة، ثم يتواصل فريق بُساط معه لاستكمال تفاصيل الاشتراك. أميمة صبحي كاتبة مصرية ومترجمة ومحررة، حاصلة على جائزة ساويرس الثقافية للقصة القصيرة لعام 2021، بحسب إعلان المنظم. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: مركز بُساط الثقافي (Bosat). إعلان الورشة لدى مركز بُساط: https://www.facebook.com/Bosatculture/posts/pfbid02BNS4HiVZv6rn5H8qKPJ6jyhrrYondFLGuki3ipe5vmqpGaGL7hZF12try3bhY9oTl استمارة التسجيل الرسمية: https://forms.gle/TE9Natxm9trBHmSm7 آخر تحقق من المصدر الرسمي: 14 ديسمبر 2026.
+- details: ورشة أونلاين لكتابة القصة القصيرة من ثماني محاضرات أسبوعية، تقدمها الكاتبة والمترجمة والمحررة أميمة صبحي مع مركز بُساط الثقافي، وتتناول بناء القصة من خلال أربعة عناصر: الشخصيات والصراع والمكان والزمان. البداية: الإثنين 21 ديسمبر 2026، ثم محاضرة واحدة كل أسبوع (8 محاضرات أونلاين). لم يُعلن المنظم مواعيد المحاضرات ولا المنصة المستخدمة. شروط الاشتراك كما أعلنها المنظم: السن 21 سنة فأكثر، والعدد محدود من 5 إلى 10 مشتركين، ويُشترط إرفاق نموذج قصة قصيرة من كتابة المتقدم مع استمارة التسجيل. كان آخر موعد معلن لاستلام النماذج 14 ديسمبر 2026. حالة التسجيل: عند آخر تحقق في 18 ديسمبر 2026 كانت استمارة التسجيل الرسمية ما زالت تستقبل الردود بعد انقضاء ذلك الموعد، ولم يُعلن المنظم تمديده ولا إغلاق التسجيل. يُنصح بالتأكد من مركز بُساط من إمكانية الاشتراك قبل التقديم. سعر الاشتراك: 3000 جنيه مصري، كما تذكره استمارة التسجيل الرسمية. يسجّل المتقدم بياناته في الاستمارة، ثم يتواصل فريق بُساط معه لاستكمال تفاصيل الاشتراك. أميمة صبحي كاتبة مصرية ومترجمة ومحررة، حاصلة على جائزة ساويرس الثقافية للقصة القصيرة لعام 2021، بحسب إعلان المنظم. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: مركز بُساط الثقافي (Bosat). إعلان الورشة لدى مركز بُساط: https://www.facebook.com/Bosatculture/posts/pfbid02BNS4HiVZv6rn5H8qKPJ6jyhrrYondFLGuki3ipe5vmqpGaGL7hZF12try3bhY9oTl استمارة التسجيل الرسمية: https://forms.gle/TE9Natxm9trBHmSm7 آخر تحقق من المصدر الرسمي: 18 ديسمبر 2026.
 - listing: external
 - url: https://thesalonculture.com/salon-event/%d9%88%d8%b1%d8%b4%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d9%82%d8%b5%d8%a9-%d8%a7%d9%84%d9%82%d8%b5%d9%8a%d8%b1%d8%a9-%d9%85%d8%b9-%d8%a7%d9%84%d9%83%d8%a7%d8%aa%d8%a8%d8%a9/
-- last_modified: 2026-12-13T22:27:24Z
+- last_modified: 2026-12-18T16:54:33Z
 - status: upcoming
 - status_label: فعالية قادمة
 - cancelled: no
 - postponed: no
 
-## Event 66 of 72
+## Event 68 of 77
 
 - id: 597
 - title: لقاءات «أجمل ما قرأت» — 22 ديسمبر
@@ -2141,7 +2205,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 67 of 72
+## Event 69 of 77
 
 - id: 592
 - title: حفل توقيع ونقاش كتاب غواية
@@ -2163,17 +2227,17 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - price: (not published)
 - registration_url: (not published)
 - source_url: https://diwanegypt.com/event/حفل-توقيع-ونقاش-كتاب-غواية/
-- description: حفل توقيع ونقاش كتاب «غواية» بحضور الكاتبة نسمة يوسف إدريس، وضيف المناقشة المهندس سميح ساويرس، في ديوان الجونة.
-- details: حفل توقيع ونقاش كتاب «غواية» بحضور الكاتبة نسمة يوسف إدريس، وضيف المناقشة المهندس سميح ساويرس، في ديوان الجونة. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: ديوان. صفحة الفعالية لدى ديوان: https://diwanegypt.com/event/حفل-توقيع-ونقاش-كتاب-غواية/ آخر تحقق من المصدر الرسمي: 1 ديسمبر 2026.
+- description: حفل توقيع ونقاش كتاب «غواية»: لقاء مفتوح مع الكاتبة نسمة يوسف إدريس لمناقشة أحدث أعمالها، في ديوان الجونة.
+- details: حفل توقيع ونقاش كتاب «غواية»: لقاء مفتوح مع الكاتبة نسمة يوسف إدريس لمناقشة أحدث أعمالها، في ديوان الجونة. الموعد: السبت 26 ديسمبر 2026 من الخامسة حتى السابعة مساءً. تعديل من الجهة المنظمة: كان الإعلان السابق يذكر ضيفًا للمناقشة، ولم يعد اسمه واردًا في صفحة الفعالية لدى ديوان عند آخر تحقق. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: ديوان. صفحة الفعالية لدى ديوان: https://diwanegypt.com/event/حفل-توقيع-ونقاش-كتاب-غواية/ آخر تحقق من المصدر الرسمي: 18 ديسمبر 2026.
 - listing: external
 - url: https://thesalonculture.com/salon-event/%d8%ad%d9%81%d9%84-%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d9%88%d9%86%d9%82%d8%a7%d8%b4-%d9%83%d8%aa%d8%a7%d8%a8-%d8%ba%d9%88%d8%a7%d9%8a%d8%a9/
-- last_modified: 2026-12-01T11:07:29Z
+- last_modified: 2026-12-18T16:54:33Z
 - status: upcoming
 - status_label: فعالية قادمة
 - cancelled: no
 - postponed: no
 
-## Event 68 of 72
+## Event 70 of 77
 
 - id: 605
 - title: ملتقى وورشة بيت الشعر العربي — 26 ديسمبر
@@ -2205,7 +2269,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 69 of 72
+## Event 71 of 77
 
 - id: 620
 - title: لقاء «نادي السيرة للكتاب» — متحف نجيب محفوظ ومبادرة «سيرة القاهرة»
@@ -2237,7 +2301,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 70 of 72
+## Event 72 of 77
 
 - id: 609
 - title: حلقة القاهرة النقدية: «ناقد ومشروع.. معجب الزهراني»
@@ -2269,7 +2333,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 71 of 72
+## Event 73 of 77
 
 - id: 598
 - title: لقاءات «أجمل ما قرأت» — 29 ديسمبر
@@ -2301,7 +2365,103 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 72 of 72
+## Event 74 of 77
+
+- id: 628
+- title: نادي كتاب ديوان الزمالك: مناقشة «East of Eden»
+- event_type: ندوة كتاب
+- book_title: East of Eden
+- start_date: 2026-12-29
+- start_time: 19:00
+- start_datetime: 2026-12-29T19:00:00+02:00
+- end_date: (not published)
+- end_time: 21:00
+- end_datetime: 2026-12-29T21:00:00+02:00
+- is_multi_day: no
+- timezone: Africa/Cairo
+- attendance: حضوري
+- city: القاهرة
+- venue: ديوان الزمالك – 159 شارع 26 يوليو، الزمالك
+- organizer: ديوان
+- guest_moderator: (not published)
+- price: (not published)
+- registration_url: (not published)
+- source_url: https://diwanegypt.com/event/diwan-book-club-zamalek-east-of-eden/
+- description: لقاء نادي القراءة الشهري في ديوان الزمالك لمناقشة كتاب ديسمبر «East of Eden». إدارة النقاش: Alia El-Serwi.
+- details: لقاء نادي القراءة الشهري في ديوان الزمالك لمناقشة كتاب ديسمبر «East of Eden». إدارة النقاش: Alia El-Serwi. الموعد: الثلاثاء 29 ديسمبر 2026 من السابعة حتى التاسعة مساءً. لم يُعلن ديوان رسوم حضور ولا رابط تسجيل. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: ديوان. صفحة الفعالية لدى ديوان: https://diwanegypt.com/event/diwan-book-club-zamalek-east-of-eden/ آخر تحقق من المصدر الرسمي: 18 ديسمبر 2026.
+- listing: external
+- url: https://thesalonculture.com/salon-event/%d9%86%d8%a7%d8%af%d9%8a-%d9%83%d8%aa%d8%a7%d8%a8-%d8%af%d9%8a%d9%88%d8%a7%d9%86-%d8%a7%d9%84%d8%b2%d9%85%d8%a7%d9%84%d9%83-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-east-of-eden/
+- last_modified: 2026-12-18T16:54:26Z
+- status: upcoming
+- status_label: فعالية قادمة
+- cancelled: no
+- postponed: no
+
+## Event 75 of 77
+
+- id: 629
+- title: نادي كتاب ديوان Majarrah: مناقشة «84, Charing Cross Road»
+- event_type: ندوة كتاب
+- book_title: 84, Charing Cross Road
+- start_date: 2026-12-30
+- start_time: 19:00
+- start_datetime: 2026-12-30T19:00:00+02:00
+- end_date: (not published)
+- end_time: 21:00
+- end_datetime: 2026-12-30T21:00:00+02:00
+- is_multi_day: no
+- timezone: Africa/Cairo
+- attendance: حضوري
+- city: الشيخ زايد
+- venue: ديوان Majarrah – Block 12، محور 26 يوليو، الشيخ زايد
+- organizer: ديوان
+- guest_moderator: (not published)
+- price: (not published)
+- registration_url: (not published)
+- source_url: https://diwanegypt.com/event/diwan-book-club-majarrah-84-charing-cross-road/
+- description: لقاء نادي القراءة الشهري في فرع ديوان Majarrah بالشيخ زايد لمناقشة كتاب ديسمبر «84, Charing Cross Road». إدارة النقاش: Noha Bassiouny.
+- details: لقاء نادي القراءة الشهري في فرع ديوان Majarrah بالشيخ زايد لمناقشة كتاب ديسمبر «84, Charing Cross Road». إدارة النقاش: Noha Bassiouny. الموعد: الأربعاء 30 ديسمبر 2026 من السابعة حتى التاسعة مساءً. لم يُعلن ديوان رسوم حضور ولا رابط تسجيل. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: ديوان. صفحة الفعالية لدى ديوان: https://diwanegypt.com/event/diwan-book-club-majarrah-84-charing-cross-road/ آخر تحقق من المصدر الرسمي: 18 ديسمبر 2026.
+- listing: external
+- url: https://thesalonculture.com/salon-event/%d9%86%d8%a7%d8%af%d9%8a-%d9%83%d8%aa%d8%a7%d8%a8-%d8%af%d9%8a%d9%88%d8%a7%d9%86-majarrah-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-84-charing-cross-road/
+- last_modified: 2026-12-18T16:54:27Z
+- status: upcoming
+- status_label: فعالية قادمة
+- cancelled: no
+- postponed: no
+
+## Event 76 of 77
+
+- id: 630
+- title: نادي ديوان للكتاب في مصر الجديدة: مناقشة «اعتراف»
+- event_type: ندوة كتاب
+- book_title: اعتراف
+- start_date: 2026-12-31
+- start_time: 19:00
+- start_datetime: 2026-12-31T19:00:00+02:00
+- end_date: (not published)
+- end_time: 21:00
+- end_datetime: 2026-12-31T21:00:00+02:00
+- is_multi_day: no
+- timezone: Africa/Cairo
+- attendance: حضوري
+- city: القاهرة
+- venue: ديوان مصر الجديدة – 105 شارع أبو بكر الصديق، مصر الجديدة
+- organizer: ديوان
+- guest_moderator: (not published)
+- price: (not published)
+- registration_url: (not published)
+- source_url: https://diwanegypt.com/event/%d9%86%d8%a7%d8%af%d9%8a-%d8%af%d9%8a%d9%88%d8%a7%d9%86-%d9%84%d9%84%d9%83%d8%aa%d8%a7%d8%a8-%d9%87%d9%84%d9%8a%d9%88%d8%a8%d9%88%d9%84%d9%8a%d8%b3-%d8%a7%d8%b9%d8%aa%d8%b1%d8%a7%d9%81/
+- description: لقاء نادي ديوان للكتاب الشهري في ديوان مصر الجديدة (هليوبوليس) لمناقشة كتاب ديسمبر «اعتراف». إدارة النقاش: أحمد عاطف.
+- details: لقاء نادي ديوان للكتاب الشهري في ديوان مصر الجديدة (هليوبوليس) لمناقشة كتاب ديسمبر «اعتراف». إدارة النقاش: أحمد عاطف. الموعد: الخميس 31 ديسمبر 2026 من السابعة حتى التاسعة مساءً. لم يُعلن ديوان رسوم حضور ولا رابط تسجيل. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: ديوان. صفحة الفعالية لدى ديوان: https://diwanegypt.com/event/نادي-ديوان-للكتاب-هليوبوليس-اعتراف/ آخر تحقق من المصدر الرسمي: 18 ديسمبر 2026.
+- listing: external
+- url: https://thesalonculture.com/salon-event/%d9%86%d8%a7%d8%af%d9%8a-%d8%af%d9%8a%d9%88%d8%a7%d9%86-%d9%84%d9%84%d9%83%d8%aa%d8%a7%d8%a8-%d9%81%d9%8a-%d9%85%d8%b5%d8%b1-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%85%d9%86%d8%a7%d9%82%d8%b4/
+- last_modified: 2026-12-18T16:54:27Z
+- status: upcoming
+- status_label: فعالية قادمة
+- cancelled: no
+- postponed: no
+
+## Event 77 of 77
 
 - id: 423
 - title: معرض القاهرة الدولي للكتاب — الدورة 58
@@ -2336,6 +2496,6 @@ Status describes the moment source_generated_at. Times are Cairo time.
 ## END OF INVENTORY
 
 - marker: END OF INVENTORY
-- returned_count: 72
+- returned_count: 77
 - last_event_id: 423
-- snapshot_id: 20261218T142616Z-288b265d
+- snapshot_id: 20261218T165755Z-046a6a2f

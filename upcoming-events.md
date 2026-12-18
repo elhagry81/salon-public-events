@@ -11,57 +11,25 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: upcoming-events
 - scope: upcoming
-- snapshot_id: 20261218T142616Z-288b265d
+- snapshot_id: 20261218T165755Z-046a6a2f
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-12-18T14:26:16Z
-- mirrored_at: 2026-12-18T14:26:16Z
-- stale_after: 2026-12-18T17:26:16Z
+- source_generated_at: 2026-12-18T16:57:54Z
+- mirrored_at: 2026-12-18T16:57:55Z
+- stale_after: 2026-12-18T19:57:55Z
 - timezone: Africa/Cairo
-- total_published: 72
-- total_upcoming: 15
-- total_archive: 57
-- returned_count: 15
+- total_published: 77
+- total_upcoming: 19
+- total_archive: 58
+- returned_count: 19
 - source_pages: 1
 - source_pages_read: 1
 - pagination_complete: yes
-- records_sha256: 48e7552bec43ddd8a69b7ba6a27b5a73381f6b02e61d25449ddcf5355a212b7a
+- records_sha256: 9137c11a0beb64e285f7a8a889dd4c08d7b383c980859bc1f40c50824045d14b
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
-## Event 1 of 15
-
-- id: 621
-- title: ورشة الكتابة الإبداعية للمبتدئين مع فاطمة الزهراء في El Ashry Studios
-- event_type: ورشة كتابة
-- book_title: (not published)
-- start_date: 2026-12-18
-- start_time: 14:00
-- start_datetime: 2026-12-18T14:00:00+02:00
-- end_date: (not published)
-- end_time: 18:00
-- end_datetime: 2026-12-18T18:00:00+02:00
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: القاهرة
-- venue: El Ashry Studios – الزمالك، القاهرة
-- organizer: El Ashry Studios
-- guest_moderator: (not published)
-- price: 800 جنيه
-- registration_url: https://elashrystudios.com/products/creative-writing-for-beginners-with-fatma-el-zahraa
-- source_url: https://elashrystudios.com/products/creative-writing-for-beginners-with-fatma-el-zahraa
-- description: ورشة كتابة إبداعية للمبتدئين مدتها أربع ساعات تقدمها فاطمة الزهراء في El Ashry Studios بالزمالك، تجمع بين النقاش وتمارين الكتابة ولا تشترط خبرة سابقة، مع فرصة لنشر إنتاج الورشة على منصة «ملنيل ع الآخر».
-- details: ورشة كتابة إبداعية للمبتدئين مدتها أربع ساعات تقدمها فاطمة الزهراء في El Ashry Studios بالزمالك، تجمع بين النقاش وتمارين الكتابة ولا تشترط خبرة سابقة، مع فرصة لنشر إنتاج الورشة على منصة «ملنيل ع الآخر». الموعد: الجمعة 18 ديسمبر 2026 من الثانية ظهرًا حتى السادسة مساءً. الرسوم: 800 جنيه، والحجز لدى El Ashry Studios. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: El Ashry Studios. صفحة الورشة والحجز لدى El Ashry Studios: https://elashrystudios.com/products/creative-writing-for-beginners-with-fatma-el-zahraa آخر تحقق من المصدر الرسمي: 14 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d9%88%d8%b1%d8%b4%d8%a9-%d8%a7%d9%84%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d8%a5%d8%a8%d8%af%d8%a7%d8%b9%d9%8a%d8%a9-%d9%84%d9%84%d9%85%d8%a8%d8%aa%d8%af%d8%a6%d9%8a%d9%86-%d9%85%d8%b9-%d9%81-3/
-- last_modified: 2026-12-13T22:27:24Z
-- status: ongoing
-- status_label: فعالية جارية الآن
-- cancelled: no
-- postponed: no
-
-## Event 2 of 15
+## Event 1 of 19
 
 - id: 622
 - title: اللغة العربية تنبض إبداعًا — لقاء اليوم العالمي للغة العربية
@@ -88,12 +56,12 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - listing: external
 - url: https://thesalonculture.com/salon-event/%d8%a7%d9%84%d9%84%d8%ba%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d8%aa%d9%86%d8%a8%d8%b6-%d8%a5%d8%a8%d8%af%d8%a7%d8%b9%d9%8b%d8%a7-%d9%84%d9%82%d8%a7%d8%a1-%d8%a7%d9%84%d9%8a/
 - last_modified: 2026-12-13T22:27:24Z
-- status: upcoming
-- status_label: فعالية قادمة
+- status: started
+- status_label: بدأت الفعالية — لم يُعلن موعد انتهائها
 - cancelled: no
 - postponed: no
 
-## Event 3 of 15
+## Event 2 of 19
 
 - id: 603
 - title: ملتقى وورشة بيت الشعر العربي — 19 ديسمبر
@@ -125,7 +93,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 4 of 15
+## Event 3 of 19
 
 - id: 619
 - title: لقاء جماعة الترجمة بإشراف أ.د. محسن فرجاني
@@ -157,7 +125,39 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 5 of 15
+## Event 4 of 19
+
+- id: 626
+- title: صالون ن السحار: مناقشة رواية «كنّا هنا» مع الكاتب حاتم حافظ
+- event_type: ندوة كتاب
+- book_title: «كنّا هنا» — حاتم حافظ
+- start_date: 2026-12-19
+- start_time: 18:00
+- start_datetime: 2026-12-19T18:00:00+02:00
+- end_date: (not published)
+- end_time: (not published)
+- end_datetime: (not published)
+- is_multi_day: no
+- timezone: Africa/Cairo
+- attendance: حضوري
+- city: القاهرة
+- venue: مكتبة نون السحّار 2 – زهراء المعادي
+- organizer: صالون ن السحار الثقافي
+- guest_moderator: (not published)
+- price: الدعوة عامة بحجز مسبق
+- registration_url: (not published)
+- source_url: https://www.facebook.com/nonalsahhar/posts/122244565628552060
+- description: لقاء أدبي لمناقشة رواية «كنّا هنا» للكاتب د. حاتم حافظ، ضمن برنامج ديسمبر في صالون ن السحار الثقافي بفرع زهراء المعادي، وتقام الندوة في ضيافة المعادي بوك كلوب (Maadi Book Club).
+- details: لقاء أدبي لمناقشة رواية «كنّا هنا» للكاتب د. حاتم حافظ، ضمن برنامج ديسمبر في صالون ن السحار الثقافي بفرع زهراء المعادي، وتقام الندوة في ضيافة المعادي بوك كلوب (Maadi Book Club). الموعد: السبت 19 ديسمبر 2026 في السادسة مساءً. لم يُعلن موعد الانتهاء ولا اسم من يدير اللقاء. الحضور: الدعوة عامة بحجز مسبق، وطريقة الحجز مذكورة في إعلان الصالون المرفق رابطه أدناه. يذكر إعلان الصالون أنها ندوة مناقشة، وذكر موقع «القاهرة مباشر» أن اللقاء يشمل توقيع الرواية أيضًا. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: صالون ن السحار الثقافي. إعلان برنامج ديسمبر لدى مكتبات ن السحار: https://www.facebook.com/nonalsahhar/posts/122244565628552060 خبر اللقاء في موقع «القاهرة مباشر»: https://www.cairomubasher.com/271275 آخر تحقق من المصدر الرسمي: 18 ديسمبر 2026.
+- listing: external
+- url: https://thesalonculture.com/salon-event/%d8%b5%d8%a7%d9%84%d9%88%d9%86-%d9%86-%d8%a7%d9%84%d8%b3%d8%ad%d8%a7%d8%b1-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d9%83%d9%86%d9%91%d8%a7-%d9%87%d9%86%d8%a7/
+- last_modified: 2026-12-18T16:54:26Z
+- status: upcoming
+- status_label: فعالية قادمة
+- cancelled: no
+- postponed: no
+
+## Event 5 of 19
 
 - id: 625
 - title: حفل توقيع ومناقشة رواية «آخر الماء أول الملح» للكاتب خالد الخميسي
@@ -189,7 +189,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 6 of 15
+## Event 6 of 19
 
 - id: 604
 - title: ملتقى وورشة بيت الشعر العربي — 20 ديسمبر
@@ -221,7 +221,39 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 7 of 15
+## Event 7 of 19
+
+- id: 627
+- title: نادي كتاب مكتبة الإسكندرية: «محاكمة سقراط»
+- event_type: ندوة كتاب
+- book_title: «محاكمة سقراط» — أفلاطون
+- start_date: 2026-12-20
+- start_time: 17:00
+- start_datetime: 2026-12-20T17:00:00+02:00
+- end_date: (not published)
+- end_time: 19:00
+- end_datetime: 2026-12-20T19:00:00+02:00
+- is_multi_day: no
+- timezone: Africa/Cairo
+- attendance: حضوري
+- city: الإسكندرية
+- venue: مكتبة الإسكندرية – مركز المؤتمرات، قاعة الاجتماعات (A)
+- organizer: مكتبة الإسكندرية – إدارة خدمات المعلومات
+- guest_moderator: (not published)
+- price: الدخول بأسبقية الحضور
+- registration_url: (not published)
+- source_url: https://www.bibalex.org/ar/events/eventdetails?id=86531
+- description: يناقش نادي كتاب مكتبة الإسكندرية «محاكمة سقراط: محاورات أوطيفرون والدفاع وأقريطون» للفيلسوف اليوناني أفلاطون، في جلسة تنظمها إدارة خدمات المعلومات بقطاع المكتبات.
+- details: يناقش نادي كتاب مكتبة الإسكندرية «محاكمة سقراط: محاورات أوطيفرون والدفاع وأقريطون» للفيلسوف اليوناني أفلاطون، في جلسة تنظمها إدارة خدمات المعلومات بقطاع المكتبات. الموعد: الأحد 20 ديسمبر 2026 من الخامسة حتى السابعة مساءً. لغة الجلسة العربية، والدخول بأسبقية الحضور. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: مكتبة الإسكندرية – إدارة خدمات المعلومات. صفحة الفعالية لدى مكتبة الإسكندرية: https://www.bibalex.org/ar/events/eventdetails?id=86531 الصفحة الإنجليزية للفعالية: https://www.bibalex.org/en/events/eventdetails?id=86531 آخر تحقق من المصدر الرسمي: 17 ديسمبر 2026.
+- listing: external
+- url: https://thesalonculture.com/salon-event/%d9%86%d8%a7%d8%af%d9%8a-%d9%83%d8%aa%d8%a7%d8%a8-%d9%85%d9%83%d8%aa%d8%a8%d8%a9-%d8%a7%d9%84%d8%a5%d8%b3%d9%83%d9%86%d8%af%d8%b1%d9%8a%d8%a9-%d9%85%d8%ad%d8%a7%d9%83%d9%85%d8%a9-%d8%b3%d9%82/
+- last_modified: 2026-12-18T16:54:26Z
+- status: upcoming
+- status_label: فعالية قادمة
+- cancelled: no
+- postponed: no
+
+## Event 8 of 19
 
 - id: 608
 - title: صالون الشاعر أحمد عبد المعطي حجازي: الاحتفال باليوم العالمي للغة العربية
@@ -253,7 +285,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 8 of 15
+## Event 9 of 19
 
 - id: 623
 - title: ورشة «كتابة القصة القصيرة» مع الكاتبة أميمة صبحي — أونلاين
@@ -269,23 +301,23 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - timezone: Africa/Cairo
 - attendance: أونلاين
 - city: (not published)
-- venue: https://forms.gle/TE9Natxm9trBHmSm7
+- venue: عبر الإنترنت
 - organizer: مركز بُساط الثقافي (Bosat)
 - guest_moderator: (not published)
 - price: 3000 جنيه
 - registration_url: https://forms.gle/TE9Natxm9trBHmSm7
 - source_url: https://www.facebook.com/Bosatculture/posts/pfbid02BNS4HiVZv6rn5H8qKPJ6jyhrrYondFLGuki3ipe5vmqpGaGL7hZF12try3bhY9oTl
 - description: ورشة أونلاين لكتابة القصة القصيرة من ثماني محاضرات أسبوعية، تقدمها الكاتبة والمترجمة والمحررة أميمة صبحي مع مركز بُساط الثقافي، وتتناول بناء القصة من خلال أربعة عناصر: الشخصيات والصراع والمكان والزمان.
-- details: ورشة أونلاين لكتابة القصة القصيرة من ثماني محاضرات أسبوعية، تقدمها الكاتبة والمترجمة والمحررة أميمة صبحي مع مركز بُساط الثقافي، وتتناول بناء القصة من خلال أربعة عناصر: الشخصيات والصراع والمكان والزمان. البداية: الإثنين 21 ديسمبر 2026، ثم محاضرة واحدة كل أسبوع (8 محاضرات أونلاين). لم يُعلن المنظم مواعيد المحاضرات ولا المنصة المستخدمة. شروط الاشتراك كما أعلنها المنظم: السن 21 سنة فأكثر، والعدد محدود من 5 إلى 10 مشتركين، ويُشترط إرفاق نموذج قصة قصيرة من كتابة المتقدم مع استمارة التسجيل. آخر موعد لاستلام النماذج حسب إعلان المنظم: 14 ديسمبر 2026. سعر الاشتراك: 3000 جنيه مصري، كما تذكره استمارة التسجيل الرسمية. يسجّل المتقدم بياناته في الاستمارة، ثم يتواصل فريق بُساط معه لاستكمال تفاصيل الاشتراك. أميمة صبحي كاتبة مصرية ومترجمة ومحررة، حاصلة على جائزة ساويرس الثقافية للقصة القصيرة لعام 2021، بحسب إعلان المنظم. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: مركز بُساط الثقافي (Bosat). إعلان الورشة لدى مركز بُساط: https://www.facebook.com/Bosatculture/posts/pfbid02BNS4HiVZv6rn5H8qKPJ6jyhrrYondFLGuki3ipe5vmqpGaGL7hZF12try3bhY9oTl استمارة التسجيل الرسمية: https://forms.gle/TE9Natxm9trBHmSm7 آخر تحقق من المصدر الرسمي: 14 ديسمبر 2026.
+- details: ورشة أونلاين لكتابة القصة القصيرة من ثماني محاضرات أسبوعية، تقدمها الكاتبة والمترجمة والمحررة أميمة صبحي مع مركز بُساط الثقافي، وتتناول بناء القصة من خلال أربعة عناصر: الشخصيات والصراع والمكان والزمان. البداية: الإثنين 21 ديسمبر 2026، ثم محاضرة واحدة كل أسبوع (8 محاضرات أونلاين). لم يُعلن المنظم مواعيد المحاضرات ولا المنصة المستخدمة. شروط الاشتراك كما أعلنها المنظم: السن 21 سنة فأكثر، والعدد محدود من 5 إلى 10 مشتركين، ويُشترط إرفاق نموذج قصة قصيرة من كتابة المتقدم مع استمارة التسجيل. كان آخر موعد معلن لاستلام النماذج 14 ديسمبر 2026. حالة التسجيل: عند آخر تحقق في 18 ديسمبر 2026 كانت استمارة التسجيل الرسمية ما زالت تستقبل الردود بعد انقضاء ذلك الموعد، ولم يُعلن المنظم تمديده ولا إغلاق التسجيل. يُنصح بالتأكد من مركز بُساط من إمكانية الاشتراك قبل التقديم. سعر الاشتراك: 3000 جنيه مصري، كما تذكره استمارة التسجيل الرسمية. يسجّل المتقدم بياناته في الاستمارة، ثم يتواصل فريق بُساط معه لاستكمال تفاصيل الاشتراك. أميمة صبحي كاتبة مصرية ومترجمة ومحررة، حاصلة على جائزة ساويرس الثقافية للقصة القصيرة لعام 2021، بحسب إعلان المنظم. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: مركز بُساط الثقافي (Bosat). إعلان الورشة لدى مركز بُساط: https://www.facebook.com/Bosatculture/posts/pfbid02BNS4HiVZv6rn5H8qKPJ6jyhrrYondFLGuki3ipe5vmqpGaGL7hZF12try3bhY9oTl استمارة التسجيل الرسمية: https://forms.gle/TE9Natxm9trBHmSm7 آخر تحقق من المصدر الرسمي: 18 ديسمبر 2026.
 - listing: external
 - url: https://thesalonculture.com/salon-event/%d9%88%d8%b1%d8%b4%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d9%82%d8%b5%d8%a9-%d8%a7%d9%84%d9%82%d8%b5%d9%8a%d8%b1%d8%a9-%d9%85%d8%b9-%d8%a7%d9%84%d9%83%d8%a7%d8%aa%d8%a8%d8%a9/
-- last_modified: 2026-12-13T22:27:24Z
+- last_modified: 2026-12-18T16:54:33Z
 - status: upcoming
 - status_label: فعالية قادمة
 - cancelled: no
 - postponed: no
 
-## Event 9 of 15
+## Event 10 of 19
 
 - id: 597
 - title: لقاءات «أجمل ما قرأت» — 22 ديسمبر
@@ -317,7 +349,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 10 of 15
+## Event 11 of 19
 
 - id: 592
 - title: حفل توقيع ونقاش كتاب غواية
@@ -339,17 +371,17 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - price: (not published)
 - registration_url: (not published)
 - source_url: https://diwanegypt.com/event/حفل-توقيع-ونقاش-كتاب-غواية/
-- description: حفل توقيع ونقاش كتاب «غواية» بحضور الكاتبة نسمة يوسف إدريس، وضيف المناقشة المهندس سميح ساويرس، في ديوان الجونة.
-- details: حفل توقيع ونقاش كتاب «غواية» بحضور الكاتبة نسمة يوسف إدريس، وضيف المناقشة المهندس سميح ساويرس، في ديوان الجونة. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: ديوان. صفحة الفعالية لدى ديوان: https://diwanegypt.com/event/حفل-توقيع-ونقاش-كتاب-غواية/ آخر تحقق من المصدر الرسمي: 1 ديسمبر 2026.
+- description: حفل توقيع ونقاش كتاب «غواية»: لقاء مفتوح مع الكاتبة نسمة يوسف إدريس لمناقشة أحدث أعمالها، في ديوان الجونة.
+- details: حفل توقيع ونقاش كتاب «غواية»: لقاء مفتوح مع الكاتبة نسمة يوسف إدريس لمناقشة أحدث أعمالها، في ديوان الجونة. الموعد: السبت 26 ديسمبر 2026 من الخامسة حتى السابعة مساءً. تعديل من الجهة المنظمة: كان الإعلان السابق يذكر ضيفًا للمناقشة، ولم يعد اسمه واردًا في صفحة الفعالية لدى ديوان عند آخر تحقق. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: ديوان. صفحة الفعالية لدى ديوان: https://diwanegypt.com/event/حفل-توقيع-ونقاش-كتاب-غواية/ آخر تحقق من المصدر الرسمي: 18 ديسمبر 2026.
 - listing: external
 - url: https://thesalonculture.com/salon-event/%d8%ad%d9%81%d9%84-%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d9%88%d9%86%d9%82%d8%a7%d8%b4-%d9%83%d8%aa%d8%a7%d8%a8-%d8%ba%d9%88%d8%a7%d9%8a%d8%a9/
-- last_modified: 2026-12-01T11:07:29Z
+- last_modified: 2026-12-18T16:54:33Z
 - status: upcoming
 - status_label: فعالية قادمة
 - cancelled: no
 - postponed: no
 
-## Event 11 of 15
+## Event 12 of 19
 
 - id: 605
 - title: ملتقى وورشة بيت الشعر العربي — 26 ديسمبر
@@ -381,7 +413,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 12 of 15
+## Event 13 of 19
 
 - id: 620
 - title: لقاء «نادي السيرة للكتاب» — متحف نجيب محفوظ ومبادرة «سيرة القاهرة»
@@ -413,7 +445,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 13 of 15
+## Event 14 of 19
 
 - id: 609
 - title: حلقة القاهرة النقدية: «ناقد ومشروع.. معجب الزهراني»
@@ -445,7 +477,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 14 of 15
+## Event 15 of 19
 
 - id: 598
 - title: لقاءات «أجمل ما قرأت» — 29 ديسمبر
@@ -477,7 +509,103 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 15 of 15
+## Event 16 of 19
+
+- id: 628
+- title: نادي كتاب ديوان الزمالك: مناقشة «East of Eden»
+- event_type: ندوة كتاب
+- book_title: East of Eden
+- start_date: 2026-12-29
+- start_time: 19:00
+- start_datetime: 2026-12-29T19:00:00+02:00
+- end_date: (not published)
+- end_time: 21:00
+- end_datetime: 2026-12-29T21:00:00+02:00
+- is_multi_day: no
+- timezone: Africa/Cairo
+- attendance: حضوري
+- city: القاهرة
+- venue: ديوان الزمالك – 159 شارع 26 يوليو، الزمالك
+- organizer: ديوان
+- guest_moderator: (not published)
+- price: (not published)
+- registration_url: (not published)
+- source_url: https://diwanegypt.com/event/diwan-book-club-zamalek-east-of-eden/
+- description: لقاء نادي القراءة الشهري في ديوان الزمالك لمناقشة كتاب ديسمبر «East of Eden». إدارة النقاش: Alia El-Serwi.
+- details: لقاء نادي القراءة الشهري في ديوان الزمالك لمناقشة كتاب ديسمبر «East of Eden». إدارة النقاش: Alia El-Serwi. الموعد: الثلاثاء 29 ديسمبر 2026 من السابعة حتى التاسعة مساءً. لم يُعلن ديوان رسوم حضور ولا رابط تسجيل. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: ديوان. صفحة الفعالية لدى ديوان: https://diwanegypt.com/event/diwan-book-club-zamalek-east-of-eden/ آخر تحقق من المصدر الرسمي: 18 ديسمبر 2026.
+- listing: external
+- url: https://thesalonculture.com/salon-event/%d9%86%d8%a7%d8%af%d9%8a-%d9%83%d8%aa%d8%a7%d8%a8-%d8%af%d9%8a%d9%88%d8%a7%d9%86-%d8%a7%d9%84%d8%b2%d9%85%d8%a7%d9%84%d9%83-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-east-of-eden/
+- last_modified: 2026-12-18T16:54:26Z
+- status: upcoming
+- status_label: فعالية قادمة
+- cancelled: no
+- postponed: no
+
+## Event 17 of 19
+
+- id: 629
+- title: نادي كتاب ديوان Majarrah: مناقشة «84, Charing Cross Road»
+- event_type: ندوة كتاب
+- book_title: 84, Charing Cross Road
+- start_date: 2026-12-30
+- start_time: 19:00
+- start_datetime: 2026-12-30T19:00:00+02:00
+- end_date: (not published)
+- end_time: 21:00
+- end_datetime: 2026-12-30T21:00:00+02:00
+- is_multi_day: no
+- timezone: Africa/Cairo
+- attendance: حضوري
+- city: الشيخ زايد
+- venue: ديوان Majarrah – Block 12، محور 26 يوليو، الشيخ زايد
+- organizer: ديوان
+- guest_moderator: (not published)
+- price: (not published)
+- registration_url: (not published)
+- source_url: https://diwanegypt.com/event/diwan-book-club-majarrah-84-charing-cross-road/
+- description: لقاء نادي القراءة الشهري في فرع ديوان Majarrah بالشيخ زايد لمناقشة كتاب ديسمبر «84, Charing Cross Road». إدارة النقاش: Noha Bassiouny.
+- details: لقاء نادي القراءة الشهري في فرع ديوان Majarrah بالشيخ زايد لمناقشة كتاب ديسمبر «84, Charing Cross Road». إدارة النقاش: Noha Bassiouny. الموعد: الأربعاء 30 ديسمبر 2026 من السابعة حتى التاسعة مساءً. لم يُعلن ديوان رسوم حضور ولا رابط تسجيل. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: ديوان. صفحة الفعالية لدى ديوان: https://diwanegypt.com/event/diwan-book-club-majarrah-84-charing-cross-road/ آخر تحقق من المصدر الرسمي: 18 ديسمبر 2026.
+- listing: external
+- url: https://thesalonculture.com/salon-event/%d9%86%d8%a7%d8%af%d9%8a-%d9%83%d8%aa%d8%a7%d8%a8-%d8%af%d9%8a%d9%88%d8%a7%d9%86-majarrah-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-84-charing-cross-road/
+- last_modified: 2026-12-18T16:54:27Z
+- status: upcoming
+- status_label: فعالية قادمة
+- cancelled: no
+- postponed: no
+
+## Event 18 of 19
+
+- id: 630
+- title: نادي ديوان للكتاب في مصر الجديدة: مناقشة «اعتراف»
+- event_type: ندوة كتاب
+- book_title: اعتراف
+- start_date: 2026-12-31
+- start_time: 19:00
+- start_datetime: 2026-12-31T19:00:00+02:00
+- end_date: (not published)
+- end_time: 21:00
+- end_datetime: 2026-12-31T21:00:00+02:00
+- is_multi_day: no
+- timezone: Africa/Cairo
+- attendance: حضوري
+- city: القاهرة
+- venue: ديوان مصر الجديدة – 105 شارع أبو بكر الصديق، مصر الجديدة
+- organizer: ديوان
+- guest_moderator: (not published)
+- price: (not published)
+- registration_url: (not published)
+- source_url: https://diwanegypt.com/event/%d9%86%d8%a7%d8%af%d9%8a-%d8%af%d9%8a%d9%88%d8%a7%d9%86-%d9%84%d9%84%d9%83%d8%aa%d8%a7%d8%a8-%d9%87%d9%84%d9%8a%d9%88%d8%a8%d9%88%d9%84%d9%8a%d8%b3-%d8%a7%d8%b9%d8%aa%d8%b1%d8%a7%d9%81/
+- description: لقاء نادي ديوان للكتاب الشهري في ديوان مصر الجديدة (هليوبوليس) لمناقشة كتاب ديسمبر «اعتراف». إدارة النقاش: أحمد عاطف.
+- details: لقاء نادي ديوان للكتاب الشهري في ديوان مصر الجديدة (هليوبوليس) لمناقشة كتاب ديسمبر «اعتراف». إدارة النقاش: أحمد عاطف. الموعد: الخميس 31 ديسمبر 2026 من السابعة حتى التاسعة مساءً. لم يُعلن ديوان رسوم حضور ولا رابط تسجيل. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: ديوان. صفحة الفعالية لدى ديوان: https://diwanegypt.com/event/نادي-ديوان-للكتاب-هليوبوليس-اعتراف/ آخر تحقق من المصدر الرسمي: 18 ديسمبر 2026.
+- listing: external
+- url: https://thesalonculture.com/salon-event/%d9%86%d8%a7%d8%af%d9%8a-%d8%af%d9%8a%d9%88%d8%a7%d9%86-%d9%84%d9%84%d9%83%d8%aa%d8%a7%d8%a8-%d9%81%d9%8a-%d9%85%d8%b5%d8%b1-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%85%d9%86%d8%a7%d9%82%d8%b4/
+- last_modified: 2026-12-18T16:54:27Z
+- status: upcoming
+- status_label: فعالية قادمة
+- cancelled: no
+- postponed: no
+
+## Event 19 of 19
 
 - id: 423
 - title: معرض القاهرة الدولي للكتاب — الدورة 58
@@ -512,6 +640,6 @@ Status describes the moment source_generated_at. Times are Cairo time.
 ## END OF INVENTORY
 
 - marker: END OF INVENTORY
-- returned_count: 15
+- returned_count: 19
 - last_event_id: 423
-- snapshot_id: 20261218T142616Z-288b265d
+- snapshot_id: 20261218T165755Z-046a6a2f
