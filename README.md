@@ -6,14 +6,14 @@ The website is the authority. This repository holds only what visitors can alrea
 ## Snapshot
 
 - schema_version: 1.0
-- snapshot_id: 20261218T191737Z-9a6fe101
+- snapshot_id: 20261218T230650Z-bbfd4a1f
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
-- source_generated_at: 2026-12-18T19:17:36Z
-- mirrored_at: 2026-12-18T19:17:37Z
-- stale_after: 2026-12-18T22:17:37Z
+- source_generated_at: 2026-12-18T23:06:49Z
+- mirrored_at: 2026-12-18T23:06:50Z
+- stale_after: 2026-12-19T02:06:50Z
 - total_published: 77
-- total_upcoming: 19
-- total_archive: 58
+- total_upcoming: 18
+- total_archive: 59
 - returned_count: 77
 - pagination_complete: yes
 
@@ -42,7 +42,6 @@ The list below is a short form. The files above hold every public field of every
 
 ## Upcoming and current events
 
-- ID 622 | 2026-12-18 17:00 | started | اللغة العربية تنبض إبداعًا — لقاء اليوم العالمي للغة العربية | مكتبة مصر الجديدة العامة – 42 شارع العروبة، تقاطع شارع بيروت، مصر الجديدة، القاهرة | مكتبة مصر الجديدة العامة (جمعية مصر الجديدة) | https://thesalonculture.com/salon-event/%d8%a7%d9%84%d9%84%d8%ba%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d8%aa%d9%86%d8%a8%d8%b6-%d8%a5%d8%a8%d8%af%d8%a7%d8%b9%d9%8b%d8%a7-%d9%84%d9%82%d8%a7%d8%a1-%d8%a7%d9%84%d9%8a/
 - ID 603 | 2026-12-19 17:00 | upcoming | ملتقى وورشة بيت الشعر العربي — 19 ديسمبر | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-19-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
 - ID 619 | 2026-12-19 18:00 | upcoming | لقاء جماعة الترجمة بإشراف أ.د. محسن فرجاني | متحف نجيب محفوظ – تكية محمد بك أبو الدهب، شارع التبليطة بجوار الجامع الأزهر، أمام وكالة الغوري، القاهرة | متحف ومركز إبداع نجيب محفوظ (صندوق التنمية الثقافية) | https://thesalonculture.com/salon-event/%d9%84%d9%82%d8%a7%d8%a1-%d8%ac%d9%85%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a8%d8%a5%d8%b4%d8%b1%d8%a7%d9%81-%d8%a3-%d8%af-%d9%85%d8%ad%d8%b3%d9%86-%d9%81%d8%b1%d8%ac%d8%a7/
 - ID 626 | 2026-12-19 18:00 | upcoming | صالون ن السحار: مناقشة رواية «كنّا هنا» مع الكاتب حاتم حافظ | مكتبة نون السحّار 2 – زهراء المعادي | صالون ن السحار الثقافي | https://thesalonculture.com/salon-event/%d8%b5%d8%a7%d9%84%d9%88%d9%86-%d9%86-%d8%a7%d9%84%d8%b3%d8%ad%d8%a7%d8%b1-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d9%83%d9%86%d9%91%d8%a7-%d9%87%d9%86%d8%a7/
@@ -122,8 +121,9 @@ The list below is a short form. The files above hold every public field of every
 - ID 590 | 2026-12-18 10:00 to 12:00 | ended | مغامرات حكي قصة الأختين هنا وشفا | ديوان الجونة (Diwan Gouna) – الجونة، البحر الأحمر | ديوان | https://thesalonculture.com/salon-event/%d9%85%d8%ba%d8%a7%d9%85%d8%b1%d8%a7%d8%aa-%d8%ad%d9%83%d9%8a-%d9%82%d8%b5%d8%a9-%d8%a7%d9%84%d8%a3%d8%ae%d8%aa%d9%8a%d9%86-%d9%87%d9%86%d8%a7-%d9%88%d8%b4%d9%81%d8%a7/
 - ID 621 | 2026-12-18 14:00 to 18:00 | ended | ورشة الكتابة الإبداعية للمبتدئين مع فاطمة الزهراء في El Ashry Studios | El Ashry Studios – الزمالك، القاهرة | El Ashry Studios | https://thesalonculture.com/salon-event/%d9%88%d8%b1%d8%b4%d8%a9-%d8%a7%d9%84%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d8%a5%d8%a8%d8%af%d8%a7%d8%b9%d9%8a%d8%a9-%d9%84%d9%84%d9%85%d8%a8%d8%aa%d8%af%d8%a6%d9%8a%d9%86-%d9%85%d8%b9-%d9%81-3/
 - ID 591 | 2026-12-18 14:30 to 16:00 | ended | جلسة حكي Stick Man — 18 ديسمبر | ديوان Majarrah – Block 12، محور 26 يوليو، الشيخ زايد | ديوان بالتعاون مع Bookly Ever After | https://thesalonculture.com/salon-event/%d8%ac%d9%84%d8%b3%d8%a9-%d8%ad%d9%83%d9%8a-the-cat-in-the-hat-18-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
+- ID 622 | 2026-12-18 17:00 | ended | اللغة العربية تنبض إبداعًا — لقاء اليوم العالمي للغة العربية | مكتبة مصر الجديدة العامة – 42 شارع العروبة، تقاطع شارع بيروت، مصر الجديدة، القاهرة | مكتبة مصر الجديدة العامة (جمعية مصر الجديدة) | https://thesalonculture.com/salon-event/%d8%a7%d9%84%d9%84%d8%ba%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d8%aa%d9%86%d8%a8%d8%b6-%d8%a5%d8%a8%d8%af%d8%a7%d8%b9%d9%8b%d8%a7-%d9%84%d9%82%d8%a7%d8%a1-%d8%a7%d9%84%d9%8a/
 
 ## END OF INVENTORY
 
 - returned_count: 77
-- snapshot_id: 20261218T191737Z-9a6fe101
+- snapshot_id: 20261218T230650Z-bbfd4a1f

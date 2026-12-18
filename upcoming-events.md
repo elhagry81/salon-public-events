@@ -11,57 +11,25 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: upcoming-events
 - scope: upcoming
-- snapshot_id: 20261218T191737Z-9a6fe101
+- snapshot_id: 20261218T230650Z-bbfd4a1f
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-12-18T19:17:36Z
-- mirrored_at: 2026-12-18T19:17:37Z
-- stale_after: 2026-12-18T22:17:37Z
+- source_generated_at: 2026-12-18T23:06:49Z
+- mirrored_at: 2026-12-18T23:06:50Z
+- stale_after: 2026-12-19T02:06:50Z
 - timezone: Africa/Cairo
 - total_published: 77
-- total_upcoming: 19
-- total_archive: 58
-- returned_count: 19
+- total_upcoming: 18
+- total_archive: 59
+- returned_count: 18
 - source_pages: 1
 - source_pages_read: 1
 - pagination_complete: yes
-- records_sha256: 4c4cef6d451e02de02a553ddefd04281c2e532efc080ce9d5e59386d235b20d5
+- records_sha256: 203c6eb55ee069352795ae52bec9bd3035128d1e1eb2d91ee34713695ce9eedb
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
-## Event 1 of 19
-
-- id: 622
-- title: اللغة العربية تنبض إبداعًا — لقاء اليوم العالمي للغة العربية
-- event_type: فعالية ثقافية
-- book_title: (not published)
-- start_date: 2026-12-18
-- start_time: 17:00
-- start_datetime: 2026-12-18T17:00:00+02:00
-- end_date: (not published)
-- end_time: (not published)
-- end_datetime: (not published)
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: القاهرة
-- venue: مكتبة مصر الجديدة العامة – 42 شارع العروبة، تقاطع شارع بيروت، مصر الجديدة، القاهرة
-- organizer: مكتبة مصر الجديدة العامة (جمعية مصر الجديدة)
-- guest_moderator: (not published)
-- price: دعوة عامة
-- registration_url: (not published)
-- source_url: https://misralgadeda.org/event/%d8%a7%d9%84%d9%84%d8%ba%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d8%aa%d9%86%d8%a8%d8%b6-%d8%a7%d8%a8%d8%af%d8%a7%d8%b9%d8%a7-%d8%a8%d9%85%d9%83%d8%aa%d8%a8%d8%a9-%d9%85%d8%b5%d8%b1-%d8%a7/
-- description: لقاء «اللغة العربية تنبض إبداعًا» بمناسبة اليوم العالمي للغة العربية في مكتبة مصر الجديدة العامة، بمشاركة أساتذة اللغة العربية وآدابها والشعراء د. شيرين العدوي وأ. محمود حسن وأ. أشرف البنا.
-- details: لقاء «اللغة العربية تنبض إبداعًا» بمناسبة اليوم العالمي للغة العربية في مكتبة مصر الجديدة العامة، بمشاركة أساتذة اللغة العربية وآدابها والشعراء د. شيرين العدوي وأ. محمود حسن وأ. أشرف البنا. ضيوف اللقاء: أ.د. حافظ شمس الدين (عضو مجمع اللغة العربية وأمين المجلس)، أ.د. حسين حمودة (أستاذ اللغة العربية وآدابها بجامعة القاهرة)، أ.د. أحمد عفيفي (أستاذ اللغة العربية وآدابها بكلية دار العلوم، جامعة القاهرة)، أ.د. حسام جايل (أستاذ اللغة العربية وآدابها بكلية الألسن بالأقصر)، والشعراء د. شيرين العدوي وأ. محمود حسن وأ. أشرف البنا. تنسيق: د. هدى عطية وأ.د. طارق منصور. الموعد: الجمعة 18 ديسمبر 2026 في الخامسة مساءً بقاعة الندوات. دعوة عامة. لم يُعلن موعد الانتهاء. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: مكتبة مصر الجديدة العامة (جمعية مصر الجديدة). صفحة الفعالية لدى جمعية مصر الجديدة: https://misralgadeda.org/event/اللغة-العربية-تنبض-ابداعا-بمكتبة-مصر-ا/ آخر تحقق من المصدر الرسمي: 14 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d8%a7%d9%84%d9%84%d8%ba%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d8%aa%d9%86%d8%a8%d8%b6-%d8%a5%d8%a8%d8%af%d8%a7%d8%b9%d9%8b%d8%a7-%d9%84%d9%82%d8%a7%d8%a1-%d8%a7%d9%84%d9%8a/
-- last_modified: 2026-12-13T22:27:24Z
-- status: started
-- status_label: بدأت الفعالية — لم يُعلن موعد انتهائها
-- cancelled: no
-- postponed: no
-
-## Event 2 of 19
+## Event 1 of 18
 
 - id: 603
 - title: ملتقى وورشة بيت الشعر العربي — 19 ديسمبر
@@ -93,7 +61,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 3 of 19
+## Event 2 of 18
 
 - id: 619
 - title: لقاء جماعة الترجمة بإشراف أ.د. محسن فرجاني
@@ -125,7 +93,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 4 of 19
+## Event 3 of 18
 
 - id: 626
 - title: صالون ن السحار: مناقشة رواية «كنّا هنا» مع الكاتب حاتم حافظ
@@ -157,7 +125,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 5 of 19
+## Event 4 of 18
 
 - id: 625
 - title: حفل توقيع ومناقشة رواية «آخر الماء أول الملح» للكاتب خالد الخميسي
@@ -189,7 +157,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 6 of 19
+## Event 5 of 18
 
 - id: 604
 - title: ملتقى وورشة بيت الشعر العربي — 20 ديسمبر
@@ -221,7 +189,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 7 of 19
+## Event 6 of 18
 
 - id: 627
 - title: نادي كتاب مكتبة الإسكندرية: «محاكمة سقراط»
@@ -253,7 +221,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 8 of 19
+## Event 7 of 18
 
 - id: 608
 - title: صالون الشاعر أحمد عبد المعطي حجازي: الاحتفال باليوم العالمي للغة العربية
@@ -285,7 +253,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 9 of 19
+## Event 8 of 18
 
 - id: 623
 - title: ورشة «كتابة القصة القصيرة» مع الكاتبة أميمة صبحي — أونلاين
@@ -317,7 +285,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 10 of 19
+## Event 9 of 18
 
 - id: 597
 - title: لقاءات «أجمل ما قرأت» — 22 ديسمبر
@@ -349,7 +317,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 11 of 19
+## Event 10 of 18
 
 - id: 592
 - title: حفل توقيع ونقاش كتاب غواية
@@ -381,7 +349,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 12 of 19
+## Event 11 of 18
 
 - id: 605
 - title: ملتقى وورشة بيت الشعر العربي — 26 ديسمبر
@@ -413,7 +381,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 13 of 19
+## Event 12 of 18
 
 - id: 620
 - title: لقاء «نادي السيرة للكتاب» — متحف نجيب محفوظ ومبادرة «سيرة القاهرة»
@@ -445,7 +413,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 14 of 19
+## Event 13 of 18
 
 - id: 609
 - title: حلقة القاهرة النقدية: «ناقد ومشروع.. معجب الزهراني»
@@ -477,7 +445,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 15 of 19
+## Event 14 of 18
 
 - id: 598
 - title: لقاءات «أجمل ما قرأت» — 29 ديسمبر
@@ -509,7 +477,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 16 of 19
+## Event 15 of 18
 
 - id: 628
 - title: نادي كتاب ديوان الزمالك: مناقشة «East of Eden»
@@ -541,7 +509,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 17 of 19
+## Event 16 of 18
 
 - id: 629
 - title: نادي كتاب ديوان Majarrah: مناقشة «84, Charing Cross Road»
@@ -573,7 +541,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 18 of 19
+## Event 17 of 18
 
 - id: 630
 - title: نادي ديوان للكتاب في مصر الجديدة: مناقشة «اعتراف»
@@ -605,7 +573,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 19 of 19
+## Event 18 of 18
 
 - id: 423
 - title: معرض القاهرة الدولي للكتاب — الدورة 58
@@ -640,6 +608,6 @@ Status describes the moment source_generated_at. Times are Cairo time.
 ## END OF INVENTORY
 
 - marker: END OF INVENTORY
-- returned_count: 19
+- returned_count: 18
 - last_event_id: 423
-- snapshot_id: 20261218T191737Z-9a6fe101
+- snapshot_id: 20261218T230650Z-bbfd4a1f
