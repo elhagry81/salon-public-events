@@ -6,11 +6,11 @@ The website is the authority. This repository holds only what visitors can alrea
 ## Snapshot
 
 - schema_version: 1.0
-- snapshot_id: 20261219T144335Z-bbfd4a1f
+- snapshot_id: 20261219T191955Z-a8a6f875
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
-- source_generated_at: 2026-12-19T14:43:35Z
-- mirrored_at: 2026-12-19T14:43:35Z
-- stale_after: 2026-12-19T17:43:35Z
+- source_generated_at: 2026-12-19T19:19:54Z
+- mirrored_at: 2026-12-19T19:19:55Z
+- stale_after: 2026-12-19T22:19:55Z
 - total_published: 77
 - total_upcoming: 18
 - total_archive: 59
@@ -42,10 +42,10 @@ The list below is a short form. The files above hold every public field of every
 
 ## Upcoming and current events
 
-- ID 603 | 2026-12-19 17:00 | upcoming | ملتقى وورشة بيت الشعر العربي — 19 ديسمبر | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-19-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
-- ID 619 | 2026-12-19 18:00 | upcoming | لقاء جماعة الترجمة بإشراف أ.د. محسن فرجاني | متحف نجيب محفوظ – تكية محمد بك أبو الدهب، شارع التبليطة بجوار الجامع الأزهر، أمام وكالة الغوري، القاهرة | متحف ومركز إبداع نجيب محفوظ (صندوق التنمية الثقافية) | https://thesalonculture.com/salon-event/%d9%84%d9%82%d8%a7%d8%a1-%d8%ac%d9%85%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a8%d8%a5%d8%b4%d8%b1%d8%a7%d9%81-%d8%a3-%d8%af-%d9%85%d8%ad%d8%b3%d9%86-%d9%81%d8%b1%d8%ac%d8%a7/
-- ID 626 | 2026-12-19 18:00 | upcoming | صالون ن السحار: مناقشة رواية «كنّا هنا» مع الكاتب حاتم حافظ | مكتبة نون السحّار 2 – زهراء المعادي | صالون ن السحار الثقافي | https://thesalonculture.com/salon-event/%d8%b5%d8%a7%d9%84%d9%88%d9%86-%d9%86-%d8%a7%d9%84%d8%b3%d8%ad%d8%a7%d8%b1-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d9%83%d9%86%d9%91%d8%a7-%d9%87%d9%86%d8%a7/
-- ID 625 | 2026-12-19 19:00 | upcoming | حفل توقيع ومناقشة رواية «آخر الماء أول الملح» للكاتب خالد الخميسي | مكتبة ببليوتك – أركان بلازا، مبنى 10، الدور الثاني، الشيخ زايد | مكتبة ببليوتك (Bibliothek) | https://thesalonculture.com/salon-event/%d8%ad%d9%81%d9%84-%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d9%88%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d8%a2%d8%ae%d8%b1-%d8%a7%d9%84%d9%85%d8%a7%d8%a1-%d8%a3%d9%88%d9%84/
+- ID 603 | 2026-12-19 17:00 | started | ملتقى وورشة بيت الشعر العربي — 19 ديسمبر | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-19-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
+- ID 619 | 2026-12-19 18:00 | started | لقاء جماعة الترجمة بإشراف أ.د. محسن فرجاني | متحف نجيب محفوظ – تكية محمد بك أبو الدهب، شارع التبليطة بجوار الجامع الأزهر، أمام وكالة الغوري، القاهرة | متحف ومركز إبداع نجيب محفوظ (صندوق التنمية الثقافية) | https://thesalonculture.com/salon-event/%d9%84%d9%82%d8%a7%d8%a1-%d8%ac%d9%85%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a8%d8%a5%d8%b4%d8%b1%d8%a7%d9%81-%d8%a3-%d8%af-%d9%85%d8%ad%d8%b3%d9%86-%d9%81%d8%b1%d8%ac%d8%a7/
+- ID 626 | 2026-12-19 18:00 | started | صالون ن السحار: مناقشة رواية «كنّا هنا» مع الكاتب حاتم حافظ | مكتبة نون السحّار 2 – زهراء المعادي | صالون ن السحار الثقافي | https://thesalonculture.com/salon-event/%d8%b5%d8%a7%d9%84%d9%88%d9%86-%d9%86-%d8%a7%d9%84%d8%b3%d8%ad%d8%a7%d8%b1-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d9%83%d9%86%d9%91%d8%a7-%d9%87%d9%86%d8%a7/
+- ID 625 | 2026-12-19 19:00 | started | حفل توقيع ومناقشة رواية «آخر الماء أول الملح» للكاتب خالد الخميسي | مكتبة ببليوتك – أركان بلازا، مبنى 10، الدور الثاني، الشيخ زايد | مكتبة ببليوتك (Bibliothek) | https://thesalonculture.com/salon-event/%d8%ad%d9%81%d9%84-%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d9%88%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d8%a2%d8%ae%d8%b1-%d8%a7%d9%84%d9%85%d8%a7%d8%a1-%d8%a3%d9%88%d9%84/
 - ID 604 | 2026-12-20 17:00 | upcoming | ملتقى وورشة بيت الشعر العربي — 20 ديسمبر | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-20-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
 - ID 627 | 2026-12-20 17:00 to 19:00 | upcoming | نادي كتاب مكتبة الإسكندرية: «محاكمة سقراط» | مكتبة الإسكندرية – مركز المؤتمرات، قاعة الاجتماعات (A) | مكتبة الإسكندرية – إدارة خدمات المعلومات | https://thesalonculture.com/salon-event/%d9%86%d8%a7%d8%af%d9%8a-%d9%83%d8%aa%d8%a7%d8%a8-%d9%85%d9%83%d8%aa%d8%a8%d8%a9-%d8%a7%d9%84%d8%a5%d8%b3%d9%83%d9%86%d8%af%d8%b1%d9%8a%d8%a9-%d9%85%d8%ad%d8%a7%d9%83%d9%85%d8%a9-%d8%b3%d9%82/
 - ID 608 | 2026-12-20 18:00 | upcoming | صالون الشاعر أحمد عبد المعطي حجازي: الاحتفال باليوم العالمي للغة العربية | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d8%b5%d8%a7%d9%84%d9%88%d9%86-%d8%a7%d9%84%d8%b4%d8%a7%d8%b9%d8%b1-%d8%a3%d8%ad%d9%85%d8%af-%d8%b9%d8%a8%d8%af-%d8%a7%d9%84%d9%85%d8%b9%d8%b7%d9%8a-%d8%ad%d8%ac%d8%a7%d8%b2%d9%8a-%d8%a7%d9%84%d8%a7/
@@ -126,4 +126,4 @@ The list below is a short form. The files above hold every public field of every
 ## END OF INVENTORY
 
 - returned_count: 77
-- snapshot_id: 20261219T144335Z-bbfd4a1f
+- snapshot_id: 20261219T191955Z-a8a6f875

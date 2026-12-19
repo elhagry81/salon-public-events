@@ -3,12 +3,12 @@
  "schema_version": "1.0",
  "file": "events",
  "scope": "all",
- "snapshot_id": "20261219T144335Z-bbfd4a1f",
+ "snapshot_id": "20261219T191955Z-a8a6f875",
  "source_url": "https://thesalonculture.com/wp-json/salon/v1/events",
  "source_feed_version": 1,
- "source_generated_at": "2026-12-19T14:43:35Z",
- "mirrored_at": "2026-12-19T14:43:35Z",
- "stale_after": "2026-12-19T17:43:35Z",
+ "source_generated_at": "2026-12-19T19:19:54Z",
+ "mirrored_at": "2026-12-19T19:19:55Z",
+ "stale_after": "2026-12-19T22:19:55Z",
  "timezone": "Africa/Cairo",
  "total_published": 77,
  "total_upcoming": 18,
@@ -17,7 +17,7 @@
  "source_pages": 1,
  "source_pages_read": 1,
  "pagination_complete": true,
- "records_sha256": "bbfd4a1f900bb4d0ab7d6a3b7177dd1be5f3f77669278ec2b334f8607c089386",
+ "records_sha256": "a8a6f8759fc6d4e1accb0215e3b4e7aa3b8b5eb5a9250c0127cf2a01cad9be76",
  "events_page": "https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/",
  "calendar_page": "https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/",
  "event_ids": [
@@ -1955,8 +1955,8 @@
    "listing": "external",
    "url": "https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-19-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/",
    "last_modified": "2026-12-01T18:19:54Z",
-   "status": "upcoming",
-   "status_label": "فعالية قادمة",
+   "status": "started",
+   "status_label": "بدأت الفعالية — لم يُعلن موعد انتهائها",
    "cancelled": false,
    "postponed": false
   },
@@ -1986,8 +1986,8 @@
    "listing": "external",
    "url": "https://thesalonculture.com/salon-event/%d9%84%d9%82%d8%a7%d8%a1-%d8%ac%d9%85%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a8%d8%a5%d8%b4%d8%b1%d8%a7%d9%81-%d8%a3-%d8%af-%d9%85%d8%ad%d8%b3%d9%86-%d9%81%d8%b1%d8%ac%d8%a7/",
    "last_modified": "2026-12-13T22:27:24Z",
-   "status": "upcoming",
-   "status_label": "فعالية قادمة",
+   "status": "started",
+   "status_label": "بدأت الفعالية — لم يُعلن موعد انتهائها",
    "cancelled": false,
    "postponed": false
   },
@@ -2017,8 +2017,8 @@
    "listing": "external",
    "url": "https://thesalonculture.com/salon-event/%d8%b5%d8%a7%d9%84%d9%88%d9%86-%d9%86-%d8%a7%d9%84%d8%b3%d8%ad%d8%a7%d8%b1-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d9%83%d9%86%d9%91%d8%a7-%d9%87%d9%86%d8%a7/",
    "last_modified": "2026-12-18T16:54:26Z",
-   "status": "upcoming",
-   "status_label": "فعالية قادمة",
+   "status": "started",
+   "status_label": "بدأت الفعالية — لم يُعلن موعد انتهائها",
    "cancelled": false,
    "postponed": false
   },
@@ -2048,8 +2048,8 @@
    "listing": "external",
    "url": "https://thesalonculture.com/salon-event/%d8%ad%d9%81%d9%84-%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d9%88%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d8%a2%d8%ae%d8%b1-%d8%a7%d9%84%d9%85%d8%a7%d8%a1-%d8%a3%d9%88%d9%84/",
    "last_modified": "2026-12-14T11:32:43Z",
-   "status": "upcoming",
-   "status_label": "فعالية قادمة",
+   "status": "started",
+   "status_label": "بدأت الفعالية — لم يُعلن موعد انتهائها",
    "cancelled": false,
    "postponed": false
   },
@@ -2492,6 +2492,6 @@
   "marker": "END OF INVENTORY",
   "returned_count": 77,
   "last_event_id": 423,
-  "snapshot_id": "20261219T144335Z-bbfd4a1f"
+  "snapshot_id": "20261219T191955Z-a8a6f875"
  }
 }
