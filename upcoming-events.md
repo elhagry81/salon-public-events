@@ -11,153 +11,25 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: upcoming-events
 - scope: upcoming
-- snapshot_id: 20261219T191955Z-a8a6f875
+- snapshot_id: 20261219T223351Z-49eddf8f
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-12-19T19:19:54Z
-- mirrored_at: 2026-12-19T19:19:55Z
-- stale_after: 2026-12-19T22:19:55Z
+- source_generated_at: 2026-12-19T22:33:51Z
+- mirrored_at: 2026-12-19T22:33:51Z
+- stale_after: 2026-12-20T01:33:51Z
 - timezone: Africa/Cairo
 - total_published: 77
-- total_upcoming: 18
-- total_archive: 59
-- returned_count: 18
+- total_upcoming: 14
+- total_archive: 63
+- returned_count: 14
 - source_pages: 1
 - source_pages_read: 1
 - pagination_complete: yes
-- records_sha256: 706cff0fc065b098df29fda83a970f863d6a43e0f96d00242c03a7aa9c542f46
+- records_sha256: 7cd45c2164c5bcebec0664c88def02eaab4801265a74ba9cec0ff0cac8b9e53e
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
-## Event 1 of 18
-
-- id: 603
-- title: ملتقى وورشة بيت الشعر العربي — 19 ديسمبر
-- event_type: ورشة كتابة
-- book_title: (not published)
-- start_date: 2026-12-19
-- start_time: 17:00
-- start_datetime: 2026-12-19T17:00:00+02:00
-- end_date: (not published)
-- end_time: (not published)
-- end_datetime: (not published)
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: القاهرة
-- venue: بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة
-- organizer: بيت الشعر العربي
-- guest_moderator: (not published)
-- price: (not published)
-- registration_url: (not published)
-- source_url: https://www.cdf.gov.eg/?q=node/26614
-- description: ملتقى وورشة بيت الشعر العربي لمناقشة الأعمال الشعرية الجديدة ولاستقبال تجارب الشعراء الشباب، في بيت الشعر العربي بمنزل الست وسيلة خلف الجامع الأزهر.
-- details: ملتقى وورشة بيت الشعر العربي لمناقشة الأعمال الشعرية الجديدة ولاستقبال تجارب الشعراء الشباب، في بيت الشعر العربي بمنزل الست وسيلة خلف الجامع الأزهر. الموعد: السبت 19 ديسمبر 2026 في الخامسة مساءً. لم يُعلن موعد الانتهاء، ولم تُعلن رسوم أو طريقة تسجيل. كل لقاء أسبوعي مُدرج كفعالية مستقلة. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: بيت الشعر العربي. صفحة الفعالية لدى صندوق التنمية الثقافية: https://www.cdf.gov.eg/?q=node/26614 آخر تحقق من المصدر الرسمي: 1 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-19-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
-- last_modified: 2026-12-01T18:19:54Z
-- status: started
-- status_label: بدأت الفعالية — لم يُعلن موعد انتهائها
-- cancelled: no
-- postponed: no
-
-## Event 2 of 18
-
-- id: 619
-- title: لقاء جماعة الترجمة بإشراف أ.د. محسن فرجاني
-- event_type: فعالية ثقافية
-- book_title: (not published)
-- start_date: 2026-12-19
-- start_time: 18:00
-- start_datetime: 2026-12-19T18:00:00+02:00
-- end_date: (not published)
-- end_time: (not published)
-- end_datetime: (not published)
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: القاهرة
-- venue: متحف نجيب محفوظ – تكية محمد بك أبو الدهب، شارع التبليطة بجوار الجامع الأزهر، أمام وكالة الغوري، القاهرة
-- organizer: متحف ومركز إبداع نجيب محفوظ (صندوق التنمية الثقافية)
-- guest_moderator: (not published)
-- price: (not published)
-- registration_url: (not published)
-- source_url: https://www.cdf.gov.eg/?q=node/26673
-- description: لقاء «جماعة الترجمة» في متحف نجيب محفوظ بإشراف أ.د. محسن فرجاني، وهي جماعة لترجمة الأدب والفكر الصيني إلى العربية أطلقها المتحف في يناير 2026.
-- details: لقاء «جماعة الترجمة» في متحف نجيب محفوظ بإشراف أ.د. محسن فرجاني، وهي جماعة لترجمة الأدب والفكر الصيني إلى العربية أطلقها المتحف في يناير 2026. الموعد: السبت 19 ديسمبر 2026 في السادسة مساءً. لم يُعلن موعد الانتهاء، ولم تُعلن رسوم أو طريقة تسجيل. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: متحف ومركز إبداع نجيب محفوظ (صندوق التنمية الثقافية). صفحة الفعالية لدى صندوق التنمية الثقافية: https://www.cdf.gov.eg/?q=node/26673 آخر تحقق من المصدر الرسمي: 14 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d9%84%d9%82%d8%a7%d8%a1-%d8%ac%d9%85%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a8%d8%a5%d8%b4%d8%b1%d8%a7%d9%81-%d8%a3-%d8%af-%d9%85%d8%ad%d8%b3%d9%86-%d9%81%d8%b1%d8%ac%d8%a7/
-- last_modified: 2026-12-13T22:27:24Z
-- status: started
-- status_label: بدأت الفعالية — لم يُعلن موعد انتهائها
-- cancelled: no
-- postponed: no
-
-## Event 3 of 18
-
-- id: 626
-- title: صالون ن السحار: مناقشة رواية «كنّا هنا» مع الكاتب حاتم حافظ
-- event_type: ندوة كتاب
-- book_title: «كنّا هنا» — حاتم حافظ
-- start_date: 2026-12-19
-- start_time: 18:00
-- start_datetime: 2026-12-19T18:00:00+02:00
-- end_date: (not published)
-- end_time: (not published)
-- end_datetime: (not published)
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: القاهرة
-- venue: مكتبة نون السحّار 2 – زهراء المعادي
-- organizer: صالون ن السحار الثقافي
-- guest_moderator: (not published)
-- price: الدعوة عامة بحجز مسبق
-- registration_url: (not published)
-- source_url: https://www.facebook.com/nonalsahhar/posts/122244565628552060
-- description: لقاء أدبي لمناقشة رواية «كنّا هنا» للكاتب د. حاتم حافظ، ضمن برنامج ديسمبر في صالون ن السحار الثقافي بفرع زهراء المعادي، وتقام الندوة في ضيافة المعادي بوك كلوب (Maadi Book Club).
-- details: لقاء أدبي لمناقشة رواية «كنّا هنا» للكاتب د. حاتم حافظ، ضمن برنامج ديسمبر في صالون ن السحار الثقافي بفرع زهراء المعادي، وتقام الندوة في ضيافة المعادي بوك كلوب (Maadi Book Club). الموعد: السبت 19 ديسمبر 2026 في السادسة مساءً. لم يُعلن موعد الانتهاء ولا اسم من يدير اللقاء. الحضور: الدعوة عامة بحجز مسبق، وطريقة الحجز مذكورة في إعلان الصالون المرفق رابطه أدناه. يذكر إعلان الصالون أنها ندوة مناقشة، وذكر موقع «القاهرة مباشر» أن اللقاء يشمل توقيع الرواية أيضًا. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: صالون ن السحار الثقافي. إعلان برنامج ديسمبر لدى مكتبات ن السحار: https://www.facebook.com/nonalsahhar/posts/122244565628552060 خبر اللقاء في موقع «القاهرة مباشر»: https://www.cairomubasher.com/271275 آخر تحقق من المصدر الرسمي: 18 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d8%b5%d8%a7%d9%84%d9%88%d9%86-%d9%86-%d8%a7%d9%84%d8%b3%d8%ad%d8%a7%d8%b1-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d9%83%d9%86%d9%91%d8%a7-%d9%87%d9%86%d8%a7/
-- last_modified: 2026-12-18T16:54:26Z
-- status: started
-- status_label: بدأت الفعالية — لم يُعلن موعد انتهائها
-- cancelled: no
-- postponed: no
-
-## Event 4 of 18
-
-- id: 625
-- title: حفل توقيع ومناقشة رواية «آخر الماء أول الملح» للكاتب خالد الخميسي
-- event_type: حفل توقيع
-- book_title: «آخر الماء أول الملح» — خالد الخميسي
-- start_date: 2026-12-19
-- start_time: 19:00
-- start_datetime: 2026-12-19T19:00:00+02:00
-- end_date: (not published)
-- end_time: (not published)
-- end_datetime: (not published)
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: الشيخ زايد
-- venue: مكتبة ببليوتك – أركان بلازا، مبنى 10، الدور الثاني، الشيخ زايد
-- organizer: مكتبة ببليوتك (Bibliothek)
-- guest_moderator: (not published)
-- price: الدعوة عامة
-- registration_url: (not published)
-- source_url: https://bibliothek-eg.com/ar/blogs/art-exhibitions-cairo-literary-events/%D8%AD%D9%81%D9%84-%D8%AA%D9%88%D9%82%D9%8A%D8%B9-%D9%88%D9%85%D9%86%D8%A7%D9%82%D8%B4%D8%A9-2
-- description: حفل توقيع ومناقشة رواية «آخر الماء أول الملح»، أحدث أعمال الكاتب خالد الخميسي الروائية الصادرة حديثًا عن دار الشروق، في مكتبة ببليوتك بالشيخ زايد.
-- details: حفل توقيع ومناقشة رواية «آخر الماء أول الملح»، أحدث أعمال الكاتب خالد الخميسي الروائية الصادرة حديثًا عن دار الشروق، في مكتبة ببليوتك بالشيخ زايد. الموعد: السبت 19 ديسمبر 2026 في السابعة مساءً. الدعوة عامة للحضور. لم يُعلن موعد الانتهاء. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: مكتبة ببليوتك (Bibliothek). صفحة الفعالية لدى مكتبة ببليوتك: https://bibliothek-eg.com/ar/blogs/art-exhibitions-cairo-literary-events/حفل-توقيع-ومناقشة-2 آخر تحقق من المصدر الرسمي: 14 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d8%ad%d9%81%d9%84-%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d9%88%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d8%a2%d8%ae%d8%b1-%d8%a7%d9%84%d9%85%d8%a7%d8%a1-%d8%a3%d9%88%d9%84/
-- last_modified: 2026-12-14T11:32:43Z
-- status: started
-- status_label: بدأت الفعالية — لم يُعلن موعد انتهائها
-- cancelled: no
-- postponed: no
-
-## Event 5 of 18
+## Event 1 of 14
 
 - id: 604
 - title: ملتقى وورشة بيت الشعر العربي — 20 ديسمبر
@@ -189,7 +61,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 6 of 18
+## Event 2 of 14
 
 - id: 627
 - title: نادي كتاب مكتبة الإسكندرية: «محاكمة سقراط»
@@ -221,7 +93,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 7 of 18
+## Event 3 of 14
 
 - id: 608
 - title: صالون الشاعر أحمد عبد المعطي حجازي: الاحتفال باليوم العالمي للغة العربية
@@ -253,7 +125,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 8 of 18
+## Event 4 of 14
 
 - id: 623
 - title: ورشة «كتابة القصة القصيرة» مع الكاتبة أميمة صبحي — أونلاين
@@ -285,7 +157,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 9 of 18
+## Event 5 of 14
 
 - id: 597
 - title: لقاءات «أجمل ما قرأت» — 22 ديسمبر
@@ -317,7 +189,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 10 of 18
+## Event 6 of 14
 
 - id: 592
 - title: حفل توقيع ونقاش كتاب غواية
@@ -349,7 +221,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 11 of 18
+## Event 7 of 14
 
 - id: 605
 - title: ملتقى وورشة بيت الشعر العربي — 26 ديسمبر
@@ -381,7 +253,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 12 of 18
+## Event 8 of 14
 
 - id: 620
 - title: لقاء «نادي السيرة للكتاب» — متحف نجيب محفوظ ومبادرة «سيرة القاهرة»
@@ -413,7 +285,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 13 of 18
+## Event 9 of 14
 
 - id: 609
 - title: حلقة القاهرة النقدية: «ناقد ومشروع.. معجب الزهراني»
@@ -445,7 +317,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 14 of 18
+## Event 10 of 14
 
 - id: 598
 - title: لقاءات «أجمل ما قرأت» — 29 ديسمبر
@@ -477,7 +349,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 15 of 18
+## Event 11 of 14
 
 - id: 628
 - title: نادي كتاب ديوان الزمالك: مناقشة «East of Eden»
@@ -509,7 +381,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 16 of 18
+## Event 12 of 14
 
 - id: 629
 - title: نادي كتاب ديوان Majarrah: مناقشة «84, Charing Cross Road»
@@ -541,7 +413,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 17 of 18
+## Event 13 of 14
 
 - id: 630
 - title: نادي ديوان للكتاب في مصر الجديدة: مناقشة «اعتراف»
@@ -573,7 +445,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 18 of 18
+## Event 14 of 14
 
 - id: 423
 - title: معرض القاهرة الدولي للكتاب — الدورة 58
@@ -608,6 +480,6 @@ Status describes the moment source_generated_at. Times are Cairo time.
 ## END OF INVENTORY
 
 - marker: END OF INVENTORY
-- returned_count: 18
+- returned_count: 14
 - last_event_id: 423
-- snapshot_id: 20261219T191955Z-a8a6f875
+- snapshot_id: 20261219T223351Z-49eddf8f
