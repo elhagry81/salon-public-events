@@ -11,25 +11,25 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: upcoming-events
 - scope: upcoming
-- snapshot_id: 20261220T134822Z-49eddf8f
+- snapshot_id: 20261220T185253Z-e072a2e7
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-12-20T13:48:22Z
-- mirrored_at: 2026-12-20T13:48:22Z
-- stale_after: 2026-12-20T16:48:22Z
+- source_generated_at: 2026-12-20T18:52:53Z
+- mirrored_at: 2026-12-20T18:52:53Z
+- stale_after: 2026-12-20T21:52:53Z
 - timezone: Africa/Cairo
 - total_published: 77
-- total_upcoming: 14
-- total_archive: 63
-- returned_count: 14
+- total_upcoming: 13
+- total_archive: 64
+- returned_count: 13
 - source_pages: 1
 - source_pages_read: 1
 - pagination_complete: yes
-- records_sha256: 7cd45c2164c5bcebec0664c88def02eaab4801265a74ba9cec0ff0cac8b9e53e
+- records_sha256: dc7b1a50baae45fa22589b5a38f33125400552ac8b61e4d92c29e4da9517bbf0
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
-## Event 1 of 14
+## Event 1 of 13
 
 - id: 604
 - title: ملتقى وورشة بيت الشعر العربي — 20 ديسمبر
@@ -56,44 +56,12 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - listing: external
 - url: https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-20-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
 - last_modified: 2026-12-01T18:19:55Z
-- status: upcoming
-- status_label: فعالية قادمة
+- status: started
+- status_label: بدأت الفعالية — لم يُعلن موعد انتهائها
 - cancelled: no
 - postponed: no
 
-## Event 2 of 14
-
-- id: 627
-- title: نادي كتاب مكتبة الإسكندرية: «محاكمة سقراط»
-- event_type: ندوة كتاب
-- book_title: «محاكمة سقراط» — أفلاطون
-- start_date: 2026-12-20
-- start_time: 17:00
-- start_datetime: 2026-12-20T17:00:00+02:00
-- end_date: (not published)
-- end_time: 19:00
-- end_datetime: 2026-12-20T19:00:00+02:00
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: الإسكندرية
-- venue: مكتبة الإسكندرية – مركز المؤتمرات، قاعة الاجتماعات (A)
-- organizer: مكتبة الإسكندرية – إدارة خدمات المعلومات
-- guest_moderator: (not published)
-- price: الدخول بأسبقية الحضور
-- registration_url: (not published)
-- source_url: https://www.bibalex.org/ar/events/eventdetails?id=86531
-- description: يناقش نادي كتاب مكتبة الإسكندرية «محاكمة سقراط: محاورات أوطيفرون والدفاع وأقريطون» للفيلسوف اليوناني أفلاطون، في جلسة تنظمها إدارة خدمات المعلومات بقطاع المكتبات.
-- details: يناقش نادي كتاب مكتبة الإسكندرية «محاكمة سقراط: محاورات أوطيفرون والدفاع وأقريطون» للفيلسوف اليوناني أفلاطون، في جلسة تنظمها إدارة خدمات المعلومات بقطاع المكتبات. الموعد: الأحد 20 ديسمبر 2026 من الخامسة حتى السابعة مساءً. لغة الجلسة العربية، والدخول بأسبقية الحضور. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: مكتبة الإسكندرية – إدارة خدمات المعلومات. صفحة الفعالية لدى مكتبة الإسكندرية: https://www.bibalex.org/ar/events/eventdetails?id=86531 الصفحة الإنجليزية للفعالية: https://www.bibalex.org/en/events/eventdetails?id=86531 آخر تحقق من المصدر الرسمي: 17 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d9%86%d8%a7%d8%af%d9%8a-%d9%83%d8%aa%d8%a7%d8%a8-%d9%85%d9%83%d8%aa%d8%a8%d8%a9-%d8%a7%d9%84%d8%a5%d8%b3%d9%83%d9%86%d8%af%d8%b1%d9%8a%d8%a9-%d9%85%d8%ad%d8%a7%d9%83%d9%85%d8%a9-%d8%b3%d9%82/
-- last_modified: 2026-12-18T16:54:26Z
-- status: upcoming
-- status_label: فعالية قادمة
-- cancelled: no
-- postponed: no
-
-## Event 3 of 14
+## Event 2 of 13
 
 - id: 608
 - title: صالون الشاعر أحمد عبد المعطي حجازي: الاحتفال باليوم العالمي للغة العربية
@@ -120,12 +88,12 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - listing: external
 - url: https://thesalonculture.com/salon-event/%d8%b5%d8%a7%d9%84%d9%88%d9%86-%d8%a7%d9%84%d8%b4%d8%a7%d8%b9%d8%b1-%d8%a3%d8%ad%d9%85%d8%af-%d8%b9%d8%a8%d8%af-%d8%a7%d9%84%d9%85%d8%b9%d8%b7%d9%8a-%d8%ad%d8%ac%d8%a7%d8%b2%d9%8a-%d8%a7%d9%84%d8%a7/
 - last_modified: 2026-12-01T18:19:55Z
-- status: upcoming
-- status_label: فعالية قادمة
+- status: started
+- status_label: بدأت الفعالية — لم يُعلن موعد انتهائها
 - cancelled: no
 - postponed: no
 
-## Event 4 of 14
+## Event 3 of 13
 
 - id: 623
 - title: ورشة «كتابة القصة القصيرة» مع الكاتبة أميمة صبحي — أونلاين
@@ -157,7 +125,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 5 of 14
+## Event 4 of 13
 
 - id: 597
 - title: لقاءات «أجمل ما قرأت» — 22 ديسمبر
@@ -189,7 +157,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 6 of 14
+## Event 5 of 13
 
 - id: 592
 - title: حفل توقيع ونقاش كتاب غواية
@@ -221,7 +189,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 7 of 14
+## Event 6 of 13
 
 - id: 605
 - title: ملتقى وورشة بيت الشعر العربي — 26 ديسمبر
@@ -253,7 +221,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 8 of 14
+## Event 7 of 13
 
 - id: 620
 - title: لقاء «نادي السيرة للكتاب» — متحف نجيب محفوظ ومبادرة «سيرة القاهرة»
@@ -285,7 +253,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 9 of 14
+## Event 8 of 13
 
 - id: 609
 - title: حلقة القاهرة النقدية: «ناقد ومشروع.. معجب الزهراني»
@@ -317,7 +285,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 10 of 14
+## Event 9 of 13
 
 - id: 598
 - title: لقاءات «أجمل ما قرأت» — 29 ديسمبر
@@ -349,7 +317,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 11 of 14
+## Event 10 of 13
 
 - id: 628
 - title: نادي كتاب ديوان الزمالك: مناقشة «East of Eden»
@@ -381,7 +349,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 12 of 14
+## Event 11 of 13
 
 - id: 629
 - title: نادي كتاب ديوان Majarrah: مناقشة «84, Charing Cross Road»
@@ -413,7 +381,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 13 of 14
+## Event 12 of 13
 
 - id: 630
 - title: نادي ديوان للكتاب في مصر الجديدة: مناقشة «اعتراف»
@@ -445,7 +413,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 14 of 14
+## Event 13 of 13
 
 - id: 423
 - title: معرض القاهرة الدولي للكتاب — الدورة 58
@@ -480,6 +448,6 @@ Status describes the moment source_generated_at. Times are Cairo time.
 ## END OF INVENTORY
 
 - marker: END OF INVENTORY
-- returned_count: 14
+- returned_count: 13
 - last_event_id: 423
-- snapshot_id: 20261220T134822Z-49eddf8f
+- snapshot_id: 20261220T185253Z-e072a2e7
