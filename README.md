@@ -6,14 +6,14 @@ The website is the authority. This repository holds only what visitors can alrea
 ## Snapshot
 
 - schema_version: 1.0
-- snapshot_id: 20261220T185253Z-e072a2e7
+- snapshot_id: 20261220T225220Z-2e5d7dcf
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
-- source_generated_at: 2026-12-20T18:52:53Z
-- mirrored_at: 2026-12-20T18:52:53Z
-- stale_after: 2026-12-20T21:52:53Z
+- source_generated_at: 2026-12-20T22:52:19Z
+- mirrored_at: 2026-12-20T22:52:20Z
+- stale_after: 2026-12-21T01:52:20Z
 - total_published: 77
-- total_upcoming: 13
-- total_archive: 64
+- total_upcoming: 11
+- total_archive: 66
 - returned_count: 77
 - pagination_complete: yes
 
@@ -42,9 +42,7 @@ The list below is a short form. The files above hold every public field of every
 
 ## Upcoming and current events
 
-- ID 604 | 2026-12-20 17:00 | started | ملتقى وورشة بيت الشعر العربي — 20 ديسمبر | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-20-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
-- ID 608 | 2026-12-20 18:00 | started | صالون الشاعر أحمد عبد المعطي حجازي: الاحتفال باليوم العالمي للغة العربية | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d8%b5%d8%a7%d9%84%d9%88%d9%86-%d8%a7%d9%84%d8%b4%d8%a7%d8%b9%d8%b1-%d8%a3%d8%ad%d9%85%d8%af-%d8%b9%d8%a8%d8%af-%d8%a7%d9%84%d9%85%d8%b9%d8%b7%d9%8a-%d8%ad%d8%ac%d8%a7%d8%b2%d9%8a-%d8%a7%d9%84%d8%a7/
-- ID 623 | 2026-12-21 | upcoming | ورشة «كتابة القصة القصيرة» مع الكاتبة أميمة صبحي — أونلاين | عبر الإنترنت | مركز بُساط الثقافي (Bosat) | https://thesalonculture.com/salon-event/%d9%88%d8%b1%d8%b4%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d9%82%d8%b5%d8%a9-%d8%a7%d9%84%d9%82%d8%b5%d9%8a%d8%b1%d8%a9-%d9%85%d8%b9-%d8%a7%d9%84%d9%83%d8%a7%d8%aa%d8%a8%d8%a9/
+- ID 623 | 2026-12-21 | started | ورشة «كتابة القصة القصيرة» مع الكاتبة أميمة صبحي — أونلاين | عبر الإنترنت | مركز بُساط الثقافي (Bosat) | https://thesalonculture.com/salon-event/%d9%88%d8%b1%d8%b4%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d9%82%d8%b5%d8%a9-%d8%a7%d9%84%d9%82%d8%b5%d9%8a%d8%b1%d8%a9-%d9%85%d8%b9-%d8%a7%d9%84%d9%83%d8%a7%d8%aa%d8%a8%d8%a9/
 - ID 597 | 2026-12-22 12:30 | upcoming | لقاءات «أجمل ما قرأت» — 22 ديسمبر | مركز جمال عبد الناصر الثقافي – 12 شارع قنواتي، باكوس، الإسكندرية | مركز جمال عبد الناصر الثقافي (صندوق التنمية الثقافية) | https://thesalonculture.com/salon-event/%d9%84%d9%82%d8%a7%d8%a1%d8%a7%d8%aa-%d8%a3%d8%ac%d9%85%d9%84-%d9%85%d8%a7-%d9%82%d8%b1%d8%a3%d8%aa-22-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
 - ID 592 | 2026-12-26 17:00 to 19:00 | upcoming | حفل توقيع ونقاش كتاب غواية | ديوان الجونة (Diwan Gouna) – الجونة، البحر الأحمر | ديوان | https://thesalonculture.com/salon-event/%d8%ad%d9%81%d9%84-%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d9%88%d9%86%d9%82%d8%a7%d8%b4-%d9%83%d8%aa%d8%a7%d8%a8-%d8%ba%d9%88%d8%a7%d9%8a%d8%a9/
 - ID 605 | 2026-12-26 17:00 | upcoming | ملتقى وورشة بيت الشعر العربي — 26 ديسمبر | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-26-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
@@ -121,9 +119,11 @@ The list below is a short form. The files above hold every public field of every
 - ID 619 | 2026-12-19 18:00 | ended | لقاء جماعة الترجمة بإشراف أ.د. محسن فرجاني | متحف نجيب محفوظ – تكية محمد بك أبو الدهب، شارع التبليطة بجوار الجامع الأزهر، أمام وكالة الغوري، القاهرة | متحف ومركز إبداع نجيب محفوظ (صندوق التنمية الثقافية) | https://thesalonculture.com/salon-event/%d9%84%d9%82%d8%a7%d8%a1-%d8%ac%d9%85%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a8%d8%a5%d8%b4%d8%b1%d8%a7%d9%81-%d8%a3-%d8%af-%d9%85%d8%ad%d8%b3%d9%86-%d9%81%d8%b1%d8%ac%d8%a7/
 - ID 626 | 2026-12-19 18:00 | ended | صالون ن السحار: مناقشة رواية «كنّا هنا» مع الكاتب حاتم حافظ | مكتبة نون السحّار 2 – زهراء المعادي | صالون ن السحار الثقافي | https://thesalonculture.com/salon-event/%d8%b5%d8%a7%d9%84%d9%88%d9%86-%d9%86-%d8%a7%d9%84%d8%b3%d8%ad%d8%a7%d8%b1-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d9%83%d9%86%d9%91%d8%a7-%d9%87%d9%86%d8%a7/
 - ID 625 | 2026-12-19 19:00 | ended | حفل توقيع ومناقشة رواية «آخر الماء أول الملح» للكاتب خالد الخميسي | مكتبة ببليوتك – أركان بلازا، مبنى 10، الدور الثاني، الشيخ زايد | مكتبة ببليوتك (Bibliothek) | https://thesalonculture.com/salon-event/%d8%ad%d9%81%d9%84-%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d9%88%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d8%a2%d8%ae%d8%b1-%d8%a7%d9%84%d9%85%d8%a7%d8%a1-%d8%a3%d9%88%d9%84/
+- ID 604 | 2026-12-20 17:00 | ended | ملتقى وورشة بيت الشعر العربي — 20 ديسمبر | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-20-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
 - ID 627 | 2026-12-20 17:00 to 19:00 | ended | نادي كتاب مكتبة الإسكندرية: «محاكمة سقراط» | مكتبة الإسكندرية – مركز المؤتمرات، قاعة الاجتماعات (A) | مكتبة الإسكندرية – إدارة خدمات المعلومات | https://thesalonculture.com/salon-event/%d9%86%d8%a7%d8%af%d9%8a-%d9%83%d8%aa%d8%a7%d8%a8-%d9%85%d9%83%d8%aa%d8%a8%d8%a9-%d8%a7%d9%84%d8%a5%d8%b3%d9%83%d9%86%d8%af%d8%b1%d9%8a%d8%a9-%d9%85%d8%ad%d8%a7%d9%83%d9%85%d8%a9-%d8%b3%d9%82/
+- ID 608 | 2026-12-20 18:00 | ended | صالون الشاعر أحمد عبد المعطي حجازي: الاحتفال باليوم العالمي للغة العربية | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d8%b5%d8%a7%d9%84%d9%88%d9%86-%d8%a7%d9%84%d8%b4%d8%a7%d8%b9%d8%b1-%d8%a3%d8%ad%d9%85%d8%af-%d8%b9%d8%a8%d8%af-%d8%a7%d9%84%d9%85%d8%b9%d8%b7%d9%8a-%d8%ad%d8%ac%d8%a7%d8%b2%d9%8a-%d8%a7%d9%84%d8%a7/
 
 ## END OF INVENTORY
 
 - returned_count: 77
-- snapshot_id: 20261220T185253Z-e072a2e7
+- snapshot_id: 20261220T225220Z-2e5d7dcf

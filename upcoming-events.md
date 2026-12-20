@@ -11,89 +11,25 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: upcoming-events
 - scope: upcoming
-- snapshot_id: 20261220T185253Z-e072a2e7
+- snapshot_id: 20261220T225220Z-2e5d7dcf
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-12-20T18:52:53Z
-- mirrored_at: 2026-12-20T18:52:53Z
-- stale_after: 2026-12-20T21:52:53Z
+- source_generated_at: 2026-12-20T22:52:19Z
+- mirrored_at: 2026-12-20T22:52:20Z
+- stale_after: 2026-12-21T01:52:20Z
 - timezone: Africa/Cairo
 - total_published: 77
-- total_upcoming: 13
-- total_archive: 64
-- returned_count: 13
+- total_upcoming: 11
+- total_archive: 66
+- returned_count: 11
 - source_pages: 1
 - source_pages_read: 1
 - pagination_complete: yes
-- records_sha256: dc7b1a50baae45fa22589b5a38f33125400552ac8b61e4d92c29e4da9517bbf0
+- records_sha256: 41573f2df6377ef6949803afd38dfc047c56bfb4df1304d19b2049235c59f5f6
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
-## Event 1 of 13
-
-- id: 604
-- title: ملتقى وورشة بيت الشعر العربي — 20 ديسمبر
-- event_type: ورشة كتابة
-- book_title: (not published)
-- start_date: 2026-12-20
-- start_time: 17:00
-- start_datetime: 2026-12-20T17:00:00+02:00
-- end_date: (not published)
-- end_time: (not published)
-- end_datetime: (not published)
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: القاهرة
-- venue: بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة
-- organizer: بيت الشعر العربي
-- guest_moderator: (not published)
-- price: (not published)
-- registration_url: (not published)
-- source_url: https://www.cdf.gov.eg/?q=node/26614
-- description: ملتقى وورشة بيت الشعر العربي لمناقشة الأعمال الشعرية الجديدة ولاستقبال تجارب الشعراء الشباب، في بيت الشعر العربي بمنزل الست وسيلة خلف الجامع الأزهر.
-- details: ملتقى وورشة بيت الشعر العربي لمناقشة الأعمال الشعرية الجديدة ولاستقبال تجارب الشعراء الشباب، في بيت الشعر العربي بمنزل الست وسيلة خلف الجامع الأزهر. الموعد: الأحد 20 ديسمبر 2026 في الخامسة مساءً. لم يُعلن موعد الانتهاء، ولم تُعلن رسوم أو طريقة تسجيل. كل لقاء أسبوعي مُدرج كفعالية مستقلة. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: بيت الشعر العربي. صفحة الفعالية لدى صندوق التنمية الثقافية: https://www.cdf.gov.eg/?q=node/26614 آخر تحقق من المصدر الرسمي: 1 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-20-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
-- last_modified: 2026-12-01T18:19:55Z
-- status: started
-- status_label: بدأت الفعالية — لم يُعلن موعد انتهائها
-- cancelled: no
-- postponed: no
-
-## Event 2 of 13
-
-- id: 608
-- title: صالون الشاعر أحمد عبد المعطي حجازي: الاحتفال باليوم العالمي للغة العربية
-- event_type: فعالية ثقافية
-- book_title: (not published)
-- start_date: 2026-12-20
-- start_time: 18:00
-- start_datetime: 2026-12-20T18:00:00+02:00
-- end_date: (not published)
-- end_time: (not published)
-- end_datetime: (not published)
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: القاهرة
-- venue: بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة
-- organizer: بيت الشعر العربي
-- guest_moderator: (not published)
-- price: (not published)
-- registration_url: (not published)
-- source_url: https://www.cdf.gov.eg/?q=node/26610
-- description: صالون الشاعر أحمد عبد المعطي حجازي في بيت الشعر العربي بمنزل الست وسيلة، بعنوان «الاحتفال باليوم العالمي للغة العربية».
-- details: صالون الشاعر أحمد عبد المعطي حجازي في بيت الشعر العربي بمنزل الست وسيلة، بعنوان «الاحتفال باليوم العالمي للغة العربية». الموعد: الأحد 20 ديسمبر 2026 في السادسة مساءً. لم يُعلن موعد الانتهاء، ولم تُعلن رسوم أو طريقة تسجيل. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: بيت الشعر العربي. صفحة الفعالية لدى صندوق التنمية الثقافية: https://www.cdf.gov.eg/?q=node/26610 آخر تحقق من المصدر الرسمي: 1 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d8%b5%d8%a7%d9%84%d9%88%d9%86-%d8%a7%d9%84%d8%b4%d8%a7%d8%b9%d8%b1-%d8%a3%d8%ad%d9%85%d8%af-%d8%b9%d8%a8%d8%af-%d8%a7%d9%84%d9%85%d8%b9%d8%b7%d9%8a-%d8%ad%d8%ac%d8%a7%d8%b2%d9%8a-%d8%a7%d9%84%d8%a7/
-- last_modified: 2026-12-01T18:19:55Z
-- status: started
-- status_label: بدأت الفعالية — لم يُعلن موعد انتهائها
-- cancelled: no
-- postponed: no
-
-## Event 3 of 13
+## Event 1 of 11
 
 - id: 623
 - title: ورشة «كتابة القصة القصيرة» مع الكاتبة أميمة صبحي — أونلاين
@@ -120,12 +56,12 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - listing: external
 - url: https://thesalonculture.com/salon-event/%d9%88%d8%b1%d8%b4%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d9%82%d8%b5%d8%a9-%d8%a7%d9%84%d9%82%d8%b5%d9%8a%d8%b1%d8%a9-%d9%85%d8%b9-%d8%a7%d9%84%d9%83%d8%a7%d8%aa%d8%a8%d8%a9/
 - last_modified: 2026-12-18T18:20:34Z
-- status: upcoming
-- status_label: فعالية قادمة
+- status: started
+- status_label: الفعالية اليوم — لم يُعلن موعد انتهائها
 - cancelled: no
 - postponed: no
 
-## Event 4 of 13
+## Event 2 of 11
 
 - id: 597
 - title: لقاءات «أجمل ما قرأت» — 22 ديسمبر
@@ -157,7 +93,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 5 of 13
+## Event 3 of 11
 
 - id: 592
 - title: حفل توقيع ونقاش كتاب غواية
@@ -189,7 +125,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 6 of 13
+## Event 4 of 11
 
 - id: 605
 - title: ملتقى وورشة بيت الشعر العربي — 26 ديسمبر
@@ -221,7 +157,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 7 of 13
+## Event 5 of 11
 
 - id: 620
 - title: لقاء «نادي السيرة للكتاب» — متحف نجيب محفوظ ومبادرة «سيرة القاهرة»
@@ -253,7 +189,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 8 of 13
+## Event 6 of 11
 
 - id: 609
 - title: حلقة القاهرة النقدية: «ناقد ومشروع.. معجب الزهراني»
@@ -285,7 +221,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 9 of 13
+## Event 7 of 11
 
 - id: 598
 - title: لقاءات «أجمل ما قرأت» — 29 ديسمبر
@@ -317,7 +253,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 10 of 13
+## Event 8 of 11
 
 - id: 628
 - title: نادي كتاب ديوان الزمالك: مناقشة «East of Eden»
@@ -349,7 +285,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 11 of 13
+## Event 9 of 11
 
 - id: 629
 - title: نادي كتاب ديوان Majarrah: مناقشة «84, Charing Cross Road»
@@ -381,7 +317,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 12 of 13
+## Event 10 of 11
 
 - id: 630
 - title: نادي ديوان للكتاب في مصر الجديدة: مناقشة «اعتراف»
@@ -413,7 +349,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 13 of 13
+## Event 11 of 11
 
 - id: 423
 - title: معرض القاهرة الدولي للكتاب — الدورة 58
@@ -448,6 +384,6 @@ Status describes the moment source_generated_at. Times are Cairo time.
 ## END OF INVENTORY
 
 - marker: END OF INVENTORY
-- returned_count: 13
+- returned_count: 11
 - last_event_id: 423
-- snapshot_id: 20261220T185253Z-e072a2e7
+- snapshot_id: 20261220T225220Z-2e5d7dcf
