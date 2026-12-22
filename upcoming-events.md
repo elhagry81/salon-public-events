@@ -11,57 +11,25 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: upcoming-events
 - scope: upcoming
-- snapshot_id: 20261221T195744Z-2e5d7dcf
+- snapshot_id: 20261222T022543Z-fd6ab29b
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-12-21T19:57:43Z
-- mirrored_at: 2026-12-21T19:57:44Z
-- stale_after: 2026-12-21T22:57:44Z
+- source_generated_at: 2026-12-22T02:25:42Z
+- mirrored_at: 2026-12-22T02:25:43Z
+- stale_after: 2026-12-22T05:25:43Z
 - timezone: Africa/Cairo
 - total_published: 77
-- total_upcoming: 11
-- total_archive: 66
-- returned_count: 11
+- total_upcoming: 10
+- total_archive: 67
+- returned_count: 10
 - source_pages: 1
 - source_pages_read: 1
 - pagination_complete: yes
-- records_sha256: 41573f2df6377ef6949803afd38dfc047c56bfb4df1304d19b2049235c59f5f6
+- records_sha256: df48ecb644c70f210d45f9a78505716261fa2c4ee4ef4fada2b05e6ac8abaa21
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
-## Event 1 of 11
-
-- id: 623
-- title: ورشة «كتابة القصة القصيرة» مع الكاتبة أميمة صبحي — أونلاين
-- event_type: ورشة كتابة
-- book_title: (not published)
-- start_date: 2026-12-21
-- start_time: (not published)
-- start_datetime: (not published)
-- end_date: (not published)
-- end_time: (not published)
-- end_datetime: (not published)
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: أونلاين
-- city: (not published)
-- venue: عبر الإنترنت
-- organizer: مركز بُساط الثقافي (Bosat)
-- guest_moderator: (not published)
-- price: 3000 جنيه
-- registration_url: https://forms.gle/TE9Natxm9trBHmSm7
-- source_url: https://www.facebook.com/Bosatculture/posts/pfbid02BNS4HiVZv6rn5H8qKPJ6jyhrrYondFLGuki3ipe5vmqpGaGL7hZF12try3bhY9oTl
-- description: ورشة أونلاين لكتابة القصة القصيرة من ثماني محاضرات أسبوعية، تقدمها الكاتبة والمترجمة والمحررة أميمة صبحي مع مركز بُساط الثقافي، وتتناول بناء القصة من خلال أربعة عناصر: الشخصيات والصراع والمكان والزمان.
-- details: ورشة أونلاين لكتابة القصة القصيرة من ثماني محاضرات أسبوعية، تقدمها الكاتبة والمترجمة والمحررة أميمة صبحي مع مركز بُساط الثقافي، وتتناول بناء القصة من خلال أربعة عناصر: الشخصيات والصراع والمكان والزمان. البداية: الإثنين 21 ديسمبر 2026، ثم محاضرة واحدة كل أسبوع (8 محاضرات أونلاين). لم يُعلن المنظم مواعيد المحاضرات ولا المنصة المستخدمة. شروط الاشتراك كما أعلنها المنظم: السن 21 سنة فأكثر، والعدد محدود من 5 إلى 10 مشتركين، ويُشترط إرفاق نموذج قصة قصيرة من كتابة المتقدم مع استمارة التسجيل. كان آخر موعد معلن لاستلام النماذج 14 ديسمبر 2026. حالة التسجيل: عند آخر تحقق في 18 ديسمبر 2026 كانت استمارة التسجيل الرسمية ما زالت تستقبل الردود بعد انقضاء ذلك الموعد، ولم يُعلن المنظم تمديده ولا إغلاق التسجيل. يُنصح بالتأكد من مركز بُساط من إمكانية الاشتراك قبل التقديم. سعر الاشتراك: 3000 جنيه مصري، كما تذكره استمارة التسجيل الرسمية. يسجّل المتقدم بياناته في الاستمارة، ثم يتواصل فريق بُساط معه لاستكمال تفاصيل الاشتراك. أميمة صبحي كاتبة مصرية ومترجمة ومحررة، حاصلة على جائزة ساويرس الثقافية للقصة القصيرة لعام 2021، بحسب إعلان المنظم. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: مركز بُساط الثقافي (Bosat). إعلان الورشة لدى مركز بُساط: https://www.facebook.com/Bosatculture/posts/pfbid02BNS4HiVZv6rn5H8qKPJ6jyhrrYondFLGuki3ipe5vmqpGaGL7hZF12try3bhY9oTl استمارة التسجيل الرسمية: https://forms.gle/TE9Natxm9trBHmSm7 آخر تحقق من المصدر الرسمي: 18 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d9%88%d8%b1%d8%b4%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d9%82%d8%b5%d8%a9-%d8%a7%d9%84%d9%82%d8%b5%d9%8a%d8%b1%d8%a9-%d9%85%d8%b9-%d8%a7%d9%84%d9%83%d8%a7%d8%aa%d8%a8%d8%a9/
-- last_modified: 2026-12-18T18:20:34Z
-- status: started
-- status_label: الفعالية اليوم — لم يُعلن موعد انتهائها
-- cancelled: no
-- postponed: no
-
-## Event 2 of 11
+## Event 1 of 10
 
 - id: 597
 - title: لقاءات «أجمل ما قرأت» — 22 ديسمبر
@@ -93,7 +61,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 3 of 11
+## Event 2 of 10
 
 - id: 592
 - title: حفل توقيع ونقاش كتاب غواية
@@ -125,7 +93,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 4 of 11
+## Event 3 of 10
 
 - id: 605
 - title: ملتقى وورشة بيت الشعر العربي — 26 ديسمبر
@@ -157,7 +125,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 5 of 11
+## Event 4 of 10
 
 - id: 620
 - title: لقاء «نادي السيرة للكتاب» — متحف نجيب محفوظ ومبادرة «سيرة القاهرة»
@@ -189,7 +157,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 6 of 11
+## Event 5 of 10
 
 - id: 609
 - title: حلقة القاهرة النقدية: «ناقد ومشروع.. معجب الزهراني»
@@ -221,7 +189,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 7 of 11
+## Event 6 of 10
 
 - id: 598
 - title: لقاءات «أجمل ما قرأت» — 29 ديسمبر
@@ -253,7 +221,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 8 of 11
+## Event 7 of 10
 
 - id: 628
 - title: نادي كتاب ديوان الزمالك: مناقشة «East of Eden»
@@ -285,7 +253,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 9 of 11
+## Event 8 of 10
 
 - id: 629
 - title: نادي كتاب ديوان Majarrah: مناقشة «84, Charing Cross Road»
@@ -317,7 +285,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 10 of 11
+## Event 9 of 10
 
 - id: 630
 - title: نادي ديوان للكتاب في مصر الجديدة: مناقشة «اعتراف»
@@ -349,7 +317,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 11 of 11
+## Event 10 of 10
 
 - id: 423
 - title: معرض القاهرة الدولي للكتاب — الدورة 58
@@ -384,6 +352,6 @@ Status describes the moment source_generated_at. Times are Cairo time.
 ## END OF INVENTORY
 
 - marker: END OF INVENTORY
-- returned_count: 11
+- returned_count: 10
 - last_event_id: 423
-- snapshot_id: 20261221T195744Z-2e5d7dcf
+- snapshot_id: 20261222T022543Z-fd6ab29b
