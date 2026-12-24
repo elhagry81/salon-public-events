@@ -6,15 +6,15 @@ The website is the authority. This repository holds only what visitors can alrea
 ## Snapshot
 
 - schema_version: 1.0
-- snapshot_id: 20261224T115828Z-cb94f8b7
+- snapshot_id: 20261224T191609Z-bc5e77ed
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
-- source_generated_at: 2026-12-24T11:58:27Z
-- mirrored_at: 2026-12-24T11:58:28Z
-- stale_after: 2026-12-24T14:58:28Z
-- total_published: 79
-- total_upcoming: 11
+- source_generated_at: 2026-12-24T19:16:09Z
+- mirrored_at: 2026-12-24T19:16:09Z
+- stale_after: 2026-12-24T22:16:09Z
+- total_published: 80
+- total_upcoming: 12
 - total_archive: 68
-- returned_count: 79
+- returned_count: 80
 - pagination_complete: yes
 
 ## Is it fresh and complete?
@@ -52,6 +52,7 @@ The list below is a short form. The files above hold every public field of every
 - ID 629 | 2026-12-30 19:00 to 21:00 | upcoming | نادي كتاب ديوان Majarrah: مناقشة «84, Charing Cross Road» | ديوان Majarrah – Block 12، محور 26 يوليو، الشيخ زايد | ديوان | https://thesalonculture.com/salon-event/%d9%86%d8%a7%d8%af%d9%8a-%d9%83%d8%aa%d8%a7%d8%a8-%d8%af%d9%8a%d9%88%d8%a7%d9%86-majarrah-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-84-charing-cross-road/
 - ID 630 | 2026-12-31 19:00 to 21:00 | upcoming | نادي ديوان للكتاب في مصر الجديدة: مناقشة «اعتراف» | ديوان مصر الجديدة – 105 شارع أبو بكر الصديق، مصر الجديدة | ديوان | https://thesalonculture.com/salon-event/%d9%86%d8%a7%d8%af%d9%8a-%d8%af%d9%8a%d9%88%d8%a7%d9%86-%d9%84%d9%84%d9%83%d8%aa%d8%a7%d8%a8-%d9%81%d9%8a-%d9%85%d8%b5%d8%b1-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%85%d9%86%d8%a7%d9%82%d8%b4/
 - ID 633 | 2027-01-04 19:00 | upcoming | حفل توقيع ومناقشة مفتوحة لكتاب «الجمال الخالد» للكاتبة شيرلي شلبي | مكتبة ببليوتك – أركان بلازا، مبنى 10، الدور الثاني، الشيخ زايد | مكتبة ببليوتك (Bibliothek) | https://thesalonculture.com/salon-event/%d8%ad%d9%81%d9%84-%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d9%88%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d9%85%d9%81%d8%aa%d9%88%d8%ad%d8%a9-%d9%84%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d8%ac%d9%85%d8%a7/
+- ID 635 | 2027-01-16 18:00 | upcoming | مناقشة كتاب الشهر: «نكلة فاروق» بحضور الكاتب هشام الخشن | مكتبة نون السحّار 2 – زهراء المعادي | صالون | https://thesalonculture.com/salon-event/%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d8%b4%d9%87%d8%b1-%d9%86%d9%83%d9%84%d8%a9-%d9%81%d8%a7%d8%b1%d9%88%d9%82-%d8%a8%d8%ad%d8%b6%d9%88%d8%b1-%d8%a7/
 - ID 423 | 2027-01-20 to 2027-02-02 | upcoming | معرض القاهرة الدولي للكتاب — الدورة 58 | مركز مصر للمعارض الدولية – التجمع الخامس، القاهرة الجديدة | الهيئة المصرية العامة للكتاب | https://thesalonculture.com/salon-event/%d9%85%d8%b9%d8%b1%d8%b6-%d8%a7%d9%84%d9%82%d8%a7%d9%87%d8%b1%d8%a9-%d8%a7%d9%84%d8%af%d9%88%d9%84%d9%8a-%d9%84%d9%84%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d8%af%d9%88%d8%b1%d8%a9-58/
 
 ## Past and cancelled events
@@ -127,5 +128,5 @@ The list below is a short form. The files above hold every public field of every
 
 ## END OF INVENTORY
 
-- returned_count: 79
-- snapshot_id: 20261224T115828Z-cb94f8b7
+- returned_count: 80
+- snapshot_id: 20261224T191609Z-bc5e77ed

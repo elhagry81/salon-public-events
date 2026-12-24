@@ -11,25 +11,25 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: upcoming-events
 - scope: upcoming
-- snapshot_id: 20261224T115828Z-cb94f8b7
+- snapshot_id: 20261224T191609Z-bc5e77ed
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-12-24T11:58:27Z
-- mirrored_at: 2026-12-24T11:58:28Z
-- stale_after: 2026-12-24T14:58:28Z
+- source_generated_at: 2026-12-24T19:16:09Z
+- mirrored_at: 2026-12-24T19:16:09Z
+- stale_after: 2026-12-24T22:16:09Z
 - timezone: Africa/Cairo
-- total_published: 79
-- total_upcoming: 11
+- total_published: 80
+- total_upcoming: 12
 - total_archive: 68
-- returned_count: 11
+- returned_count: 12
 - source_pages: 1
 - source_pages_read: 1
 - pagination_complete: yes
-- records_sha256: ef73af3f37b842e32204ab94561532738dfb35934fb7a090237201941c784459
+- records_sha256: c81e42b2013f29cd701bab531e0f0a4784891de00eb903795729d6658b8fd8b0
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
-## Event 1 of 11
+## Event 1 of 12
 
 - id: 631
 - title: نادي كتاب بُساط: تجربة صلاح عيسى في الكتابة والتاريخ
@@ -61,7 +61,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 2 of 11
+## Event 2 of 12
 
 - id: 592
 - title: حفل توقيع ونقاش كتاب غواية
@@ -93,7 +93,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 3 of 11
+## Event 3 of 12
 
 - id: 605
 - title: ملتقى وورشة بيت الشعر العربي — 26 ديسمبر
@@ -125,7 +125,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 4 of 11
+## Event 4 of 12
 
 - id: 620
 - title: لقاء «نادي السيرة للكتاب» — متحف نجيب محفوظ ومبادرة «سيرة القاهرة»
@@ -157,7 +157,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 5 of 11
+## Event 5 of 12
 
 - id: 609
 - title: حلقة القاهرة النقدية: «ناقد ومشروع.. معجب الزهراني»
@@ -189,7 +189,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 6 of 11
+## Event 6 of 12
 
 - id: 598
 - title: لقاءات «أجمل ما قرأت» — 29 ديسمبر
@@ -221,7 +221,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 7 of 11
+## Event 7 of 12
 
 - id: 628
 - title: نادي كتاب ديوان الزمالك: مناقشة «East of Eden»
@@ -253,7 +253,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 8 of 11
+## Event 8 of 12
 
 - id: 629
 - title: نادي كتاب ديوان Majarrah: مناقشة «84, Charing Cross Road»
@@ -285,7 +285,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 9 of 11
+## Event 9 of 12
 
 - id: 630
 - title: نادي ديوان للكتاب في مصر الجديدة: مناقشة «اعتراف»
@@ -317,7 +317,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 10 of 11
+## Event 10 of 12
 
 - id: 633
 - title: حفل توقيع ومناقشة مفتوحة لكتاب «الجمال الخالد» للكاتبة شيرلي شلبي
@@ -349,7 +349,39 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 11 of 11
+## Event 11 of 12
+
+- id: 635
+- title: مناقشة كتاب الشهر: «نكلة فاروق» بحضور الكاتب هشام الخشن
+- event_type: مناقشة رواية
+- book_title: «نكلة فاروق» — هشام الخشن
+- start_date: 2027-01-16
+- start_time: 18:00
+- start_datetime: 2027-01-16T18:00:00+02:00
+- end_date: (not published)
+- end_time: (not published)
+- end_datetime: (not published)
+- is_multi_day: no
+- timezone: Africa/Cairo
+- attendance: حضوري
+- city: القاهرة
+- venue: مكتبة نون السحّار 2 – زهراء المعادي
+- organizer: صالون
+- guest_moderator: (not published)
+- price: الدعوة عامة
+- registration_url: (not published)
+- source_url: (not published)
+- description: لقاء صالون لمناقشة كتاب الشهر، رواية «نكلة فاروق» للكاتب هشام الخشن، الصادرة عن الدار المصرية اللبنانية، بحضور الكاتب. يدير اللقاء حسام صابر. الدعوة عامة.
+- details: لقاء صالون لمناقشة كتاب الشهر، رواية «نكلة فاروق» للكاتب هشام الخشن، الصادرة عن الدار المصرية اللبنانية، بحضور الكاتب. يدير اللقاء حسام صابر. الدعوة عامة. الموعد: السبت 16 يناير 2027 في السادسة مساءً. لم يُعلن موعد الانتهاء. تبدأ الرواية بقطعة نقدية صغيرة خرجت سرًّا من دار سك العملة في فيلادلفيا عام 1913، ثم تعاود الظهور بخيط يربط بين قصر القبة أيام الملك فاروق والقاهرة المعاصرة. لقاء من تنظيم صالون. تفاصيل الكتاب وخطة القراءة في صفحة كتاب الشهر. آخر تحديث لبيانات اللقاء: 24 ديسمبر 2026.
+- listing: salon
+- url: https://thesalonculture.com/salon-event/%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d8%b4%d9%87%d8%b1-%d9%86%d9%83%d9%84%d8%a9-%d9%81%d8%a7%d8%b1%d9%88%d9%82-%d8%a8%d8%ad%d8%b6%d9%88%d8%b1-%d8%a7/
+- last_modified: 2026-12-24T18:29:02Z
+- status: upcoming
+- status_label: فعالية قادمة
+- cancelled: no
+- postponed: no
+
+## Event 12 of 12
 
 - id: 423
 - title: معرض القاهرة الدولي للكتاب — الدورة 58
@@ -384,6 +416,6 @@ Status describes the moment source_generated_at. Times are Cairo time.
 ## END OF INVENTORY
 
 - marker: END OF INVENTORY
-- returned_count: 11
+- returned_count: 12
 - last_event_id: 423
-- snapshot_id: 20261224T115828Z-cb94f8b7
+- snapshot_id: 20261224T191609Z-bc5e77ed
