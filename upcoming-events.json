@@ -3,12 +3,12 @@
  "schema_version": "1.0",
  "file": "upcoming-events",
  "scope": "upcoming",
- "snapshot_id": "20261223T233146Z-cb94f8b7",
+ "snapshot_id": "20261224T034313Z-cb94f8b7",
  "source_url": "https://thesalonculture.com/wp-json/salon/v1/events",
  "source_feed_version": 1,
- "source_generated_at": "2026-12-23T23:31:46Z",
- "mirrored_at": "2026-12-23T23:31:46Z",
- "stale_after": "2026-12-24T02:31:46Z",
+ "source_generated_at": "2026-12-24T03:43:12Z",
+ "mirrored_at": "2026-12-24T03:43:13Z",
+ "stale_after": "2026-12-24T06:43:13Z",
  "timezone": "Africa/Cairo",
  "total_published": 79,
  "total_upcoming": 11,
@@ -380,6 +380,6 @@
   "marker": "END OF INVENTORY",
   "returned_count": 11,
   "last_event_id": 423,
-  "snapshot_id": "20261223T233146Z-cb94f8b7"
+  "snapshot_id": "20261224T034313Z-cb94f8b7"
  }
 }
