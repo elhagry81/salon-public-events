@@ -11,25 +11,25 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: upcoming-events
 - scope: upcoming
-- snapshot_id: 20261225T070119Z-bc5e77ed
+- snapshot_id: 20261225T073619Z-f2f18839
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-12-25T07:01:18Z
-- mirrored_at: 2026-12-25T07:01:19Z
-- stale_after: 2026-12-25T10:01:19Z
+- source_generated_at: 2026-12-25T07:36:19Z
+- mirrored_at: 2026-12-25T07:36:19Z
+- stale_after: 2026-12-25T10:36:19Z
 - timezone: Africa/Cairo
-- total_published: 80
-- total_upcoming: 12
+- total_published: 81
+- total_upcoming: 13
 - total_archive: 68
-- returned_count: 12
+- returned_count: 13
 - source_pages: 1
 - source_pages_read: 1
 - pagination_complete: yes
-- records_sha256: c81e42b2013f29cd701bab531e0f0a4784891de00eb903795729d6658b8fd8b0
+- records_sha256: abeb8bb3e6a14894c1ff8e68f31a93de8cf7831ee3ebdd6e0cd49bb9b4601814
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
-## Event 1 of 12
+## Event 1 of 13
 
 - id: 631
 - title: نادي كتاب بُساط: تجربة صلاح عيسى في الكتابة والتاريخ
@@ -61,7 +61,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 2 of 12
+## Event 2 of 13
 
 - id: 592
 - title: حفل توقيع ونقاش كتاب غواية
@@ -93,7 +93,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 3 of 12
+## Event 3 of 13
 
 - id: 605
 - title: ملتقى وورشة بيت الشعر العربي — 26 ديسمبر
@@ -125,7 +125,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 4 of 12
+## Event 4 of 13
 
 - id: 620
 - title: لقاء «نادي السيرة للكتاب» — متحف نجيب محفوظ ومبادرة «سيرة القاهرة»
@@ -157,7 +157,39 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 5 of 12
+## Event 5 of 13
+
+- id: 640
+- title: أمسية «الثقافة والوعي المجتمعي» للروائية إيمان عنان — قصر الأمير طاز
+- event_type: ندوة
+- book_title: (not published)
+- start_date: 2026-12-27
+- start_time: 18:00
+- start_datetime: 2026-12-27T18:00:00+02:00
+- end_date: (not published)
+- end_time: (not published)
+- end_datetime: (not published)
+- is_multi_day: no
+- timezone: Africa/Cairo
+- attendance: حضوري
+- city: القاهرة
+- venue: مركز الإبداع الفني بقصر الأمير طاز
+- organizer: مركز الإبداع الفني بقصر الأمير طاز (صندوق التنمية الثقافية)
+- guest_moderator: (not published)
+- price: (not published)
+- registration_url: (not published)
+- source_url: https://www.cdf.gov.eg/?q=node/26616
+- description: أمسية ثقافية من سلسلة «الثقافة والوعي المجتمعي» للروائية إيمان عنان، في مركز الإبداع الفني بقصر الأمير طاز التابع لصندوق التنمية الثقافية.
+- details: أمسية ثقافية من سلسلة «الثقافة والوعي المجتمعي» للروائية إيمان عنان، في مركز الإبداع الفني بقصر الأمير طاز التابع لصندوق التنمية الثقافية. الموعد: الأحد 27 ديسمبر 2026 في السادسة مساءً. بحسب خبر صحيفة «اليوم السابع» (25 ديسمبر 2026)، عنوان هذه الأمسية «ما وراء النص.. سيكولوجية الرواية وأسرار المبدع»، وتديرها إيمان عنان بمشاركة نسرين محمود ورشا عدلي وشيرين سامي وأحمد المرسي. صفحة الصندوق لا تذكر عنوان الأمسية ولا المشاركين. لم يُعلن موعد الانتهاء، ولم تُعلن رسوم أو طريقة تسجيل. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: مركز الإبداع الفني بقصر الأمير طاز (صندوق التنمية الثقافية). صفحة الفعالية لدى صندوق التنمية الثقافية: https://www.cdf.gov.eg/?q=node/26616 خبر الأمسية في «اليوم السابع»: https://www.youm7.com/story/2026/12/25/أمسية-بقصر-الأمير-طاز-تناقش-سيكولوجية-الرواية-وأسرار-المبدع/7666969 آخر تحقق من المصدر الرسمي: 25 ديسمبر 2026.
+- listing: external
+- url: https://thesalonculture.com/salon-event/%d8%a3%d9%85%d8%b3%d9%8a%d8%a9-%d8%a7%d9%84%d8%ab%d9%82%d8%a7%d9%81%d8%a9-%d9%88%d8%a7%d9%84%d9%88%d8%b9%d9%8a-%d8%a7%d9%84%d9%85%d8%ac%d8%aa%d9%85%d8%b9%d9%8a-%d9%84%d9%84%d8%b1%d9%88/
+- last_modified: 2026-12-25T07:34:35Z
+- status: upcoming
+- status_label: فعالية قادمة
+- cancelled: no
+- postponed: no
+
+## Event 6 of 13
 
 - id: 609
 - title: حلقة القاهرة النقدية: «ناقد ومشروع.. معجب الزهراني»
@@ -189,7 +221,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 6 of 12
+## Event 7 of 13
 
 - id: 598
 - title: لقاءات «أجمل ما قرأت» — 29 ديسمبر
@@ -221,7 +253,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 7 of 12
+## Event 8 of 13
 
 - id: 628
 - title: نادي كتاب ديوان الزمالك: مناقشة «East of Eden»
@@ -253,7 +285,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 8 of 12
+## Event 9 of 13
 
 - id: 629
 - title: نادي كتاب ديوان Majarrah: مناقشة «84, Charing Cross Road»
@@ -285,7 +317,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 9 of 12
+## Event 10 of 13
 
 - id: 630
 - title: نادي ديوان للكتاب في مصر الجديدة: مناقشة «اعتراف»
@@ -317,7 +349,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 10 of 12
+## Event 11 of 13
 
 - id: 633
 - title: حفل توقيع ومناقشة مفتوحة لكتاب «الجمال الخالد» للكاتبة شيرلي شلبي
@@ -349,7 +381,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 11 of 12
+## Event 12 of 13
 
 - id: 635
 - title: مناقشة كتاب الشهر: «نكلة فاروق» بحضور الكاتب هشام الخشن
@@ -381,7 +413,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 12 of 12
+## Event 13 of 13
 
 - id: 423
 - title: معرض القاهرة الدولي للكتاب — الدورة 58
@@ -416,6 +448,6 @@ Status describes the moment source_generated_at. Times are Cairo time.
 ## END OF INVENTORY
 
 - marker: END OF INVENTORY
-- returned_count: 12
+- returned_count: 13
 - last_event_id: 423
-- snapshot_id: 20261225T070119Z-bc5e77ed
+- snapshot_id: 20261225T073619Z-f2f18839
