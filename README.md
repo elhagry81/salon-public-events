@@ -6,14 +6,14 @@ The website is the authority. This repository holds only what visitors can alrea
 ## Snapshot
 
 - schema_version: 1.0
-- snapshot_id: 20261225T205405Z-cbcb6c67
+- snapshot_id: 20261226T014800Z-9b29e244
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
-- source_generated_at: 2026-12-25T20:54:04Z
-- mirrored_at: 2026-12-25T20:54:05Z
-- stale_after: 2026-12-25T23:54:05Z
+- source_generated_at: 2026-12-26T01:47:59Z
+- mirrored_at: 2026-12-26T01:48:00Z
+- stale_after: 2026-12-26T04:48:00Z
 - total_published: 81
-- total_upcoming: 13
-- total_archive: 68
+- total_upcoming: 12
+- total_archive: 69
 - returned_count: 81
 - pagination_complete: yes
 
@@ -42,7 +42,6 @@ The list below is a short form. The files above hold every public field of every
 
 ## Upcoming and current events
 
-- ID 631 | 2026-12-25 18:00 | started | نادي كتاب بُساط: تجربة صلاح عيسى في الكتابة والتاريخ | مركز بُساط الثقافي – 9 فتحي زغلول، متفرع من مصر والسودان، حدائق القبة | مركز بُساط الثقافي (Bosat) | https://thesalonculture.com/salon-event/%d9%86%d8%a7%d8%af%d9%8a-%d9%83%d8%aa%d8%a7%d8%a8-%d8%a8%d9%8f%d8%b3%d8%a7%d8%b7-%d8%aa%d8%ac%d8%b1%d8%a8%d8%a9-%d8%b5%d9%84%d8%a7%d8%ad-%d8%b9%d9%8a%d8%b3%d9%89-%d9%81%d9%8a-%d8%a7%d9%84%d9%83%d8%aa/
 - ID 592 | 2026-12-26 17:00 to 19:00 | upcoming | حفل توقيع ونقاش كتاب غواية | ديوان الجونة (Diwan Gouna) – الجونة، البحر الأحمر | ديوان | https://thesalonculture.com/salon-event/%d8%ad%d9%81%d9%84-%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d9%88%d9%86%d9%82%d8%a7%d8%b4-%d9%83%d8%aa%d8%a7%d8%a8-%d8%ba%d9%88%d8%a7%d9%8a%d8%a9/
 - ID 605 | 2026-12-26 17:00 | upcoming | ملتقى وورشة بيت الشعر العربي — 26 ديسمبر | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-26-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
 - ID 620 | 2026-12-27 18:00 | upcoming | لقاء «نادي السيرة للكتاب» — متحف نجيب محفوظ ومبادرة «سيرة القاهرة» | متحف نجيب محفوظ – تكية محمد بك أبو الدهب، شارع التبليطة بجوار الجامع الأزهر، أمام وكالة الغوري، القاهرة | مبادرة «سيرة القاهرة» ومتحف نجيب محفوظ (صندوق التنمية الثقافية) | https://thesalonculture.com/salon-event/%d9%84%d9%82%d8%a7%d8%a1-%d9%86%d8%a7%d8%af%d9%8a-%d8%a7%d9%84%d8%b3%d9%8a%d8%b1%d8%a9-%d9%84%d9%84%d9%83%d8%aa%d8%a7%d8%a8-%d9%85%d8%aa%d8%ad%d9%81-%d9%86%d8%ac%d9%8a%d8%a8/
@@ -126,8 +125,9 @@ The list below is a short form. The files above hold every public field of every
 - ID 608 | 2026-12-20 18:00 | ended | صالون الشاعر أحمد عبد المعطي حجازي: الاحتفال باليوم العالمي للغة العربية | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d8%b5%d8%a7%d9%84%d9%88%d9%86-%d8%a7%d9%84%d8%b4%d8%a7%d8%b9%d8%b1-%d8%a3%d8%ad%d9%85%d8%af-%d8%b9%d8%a8%d8%af-%d8%a7%d9%84%d9%85%d8%b9%d8%b7%d9%8a-%d8%ad%d8%ac%d8%a7%d8%b2%d9%8a-%d8%a7%d9%84%d8%a7/
 - ID 623 | 2026-12-21 | ended | ورشة «كتابة القصة القصيرة» مع الكاتبة أميمة صبحي — أونلاين | عبر الإنترنت | مركز بُساط الثقافي (Bosat) | https://thesalonculture.com/salon-event/%d9%88%d8%b1%d8%b4%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d9%82%d8%b5%d8%a9-%d8%a7%d9%84%d9%82%d8%b5%d9%8a%d8%b1%d8%a9-%d9%85%d8%b9-%d8%a7%d9%84%d9%83%d8%a7%d8%aa%d8%a8%d8%a9/
 - ID 597 | 2026-12-22 12:30 | ended | لقاءات «أجمل ما قرأت» — 22 ديسمبر | مركز جمال عبد الناصر الثقافي – 12 شارع قنواتي، باكوس، الإسكندرية | مركز جمال عبد الناصر الثقافي (صندوق التنمية الثقافية) | https://thesalonculture.com/salon-event/%d9%84%d9%82%d8%a7%d8%a1%d8%a7%d8%aa-%d8%a3%d8%ac%d9%85%d9%84-%d9%85%d8%a7-%d9%82%d8%b1%d8%a3%d8%aa-22-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
+- ID 631 | 2026-12-25 18:00 | ended | نادي كتاب بُساط: تجربة صلاح عيسى في الكتابة والتاريخ | مركز بُساط الثقافي – 9 فتحي زغلول، متفرع من مصر والسودان، حدائق القبة | مركز بُساط الثقافي (Bosat) | https://thesalonculture.com/salon-event/%d9%86%d8%a7%d8%af%d9%8a-%d9%83%d8%aa%d8%a7%d8%a8-%d8%a8%d9%8f%d8%b3%d8%a7%d8%b7-%d8%aa%d8%ac%d8%b1%d8%a8%d8%a9-%d8%b5%d9%84%d8%a7%d8%ad-%d8%b9%d9%8a%d8%b3%d9%89-%d9%81%d9%8a-%d8%a7%d9%84%d9%83%d8%aa/
 
 ## END OF INVENTORY
 
 - returned_count: 81
-- snapshot_id: 20261225T205405Z-cbcb6c67
+- snapshot_id: 20261226T014800Z-9b29e244

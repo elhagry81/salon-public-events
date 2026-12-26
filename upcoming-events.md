@@ -11,57 +11,25 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: upcoming-events
 - scope: upcoming
-- snapshot_id: 20261225T205405Z-cbcb6c67
+- snapshot_id: 20261226T014800Z-9b29e244
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-12-25T20:54:04Z
-- mirrored_at: 2026-12-25T20:54:05Z
-- stale_after: 2026-12-25T23:54:05Z
+- source_generated_at: 2026-12-26T01:47:59Z
+- mirrored_at: 2026-12-26T01:48:00Z
+- stale_after: 2026-12-26T04:48:00Z
 - timezone: Africa/Cairo
 - total_published: 81
-- total_upcoming: 13
-- total_archive: 68
-- returned_count: 13
+- total_upcoming: 12
+- total_archive: 69
+- returned_count: 12
 - source_pages: 1
 - source_pages_read: 1
 - pagination_complete: yes
-- records_sha256: e2f4e53a93430a533bacee472239b9868c50872dfdc6e94f49f626f51b3183f6
+- records_sha256: 664bce7cb79e2b71aa7770c83f8a05368e9c74e39efa914ee7cee0d30cf25650
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
-## Event 1 of 13
-
-- id: 631
-- title: نادي كتاب بُساط: تجربة صلاح عيسى في الكتابة والتاريخ
-- event_type: ندوة كتاب
-- book_title: (not published)
-- start_date: 2026-12-25
-- start_time: 18:00
-- start_datetime: 2026-12-25T18:00:00+02:00
-- end_date: (not published)
-- end_time: (not published)
-- end_datetime: (not published)
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: القاهرة
-- venue: مركز بُساط الثقافي – 9 فتحي زغلول، متفرع من مصر والسودان، حدائق القبة
-- organizer: مركز بُساط الثقافي (Bosat)
-- guest_moderator: (not published)
-- price: (not published)
-- registration_url: https://forms.gle/772Dy9M9Y9GZqqTg7
-- source_url: https://www.instagram.com/bosatcenter/p/DhF1kiClzFc/
-- description: لقاء نادي كتاب بُساط في ذكرى رحيل الكاتب الصحفي والمؤرخ صلاح عيسى، لقراءة تجربته في الكتابة والتاريخ والصحافة والسياسة، يديره يوسف العيسوي.
-- details: لقاء نادي كتاب بُساط في ذكرى رحيل الكاتب الصحفي والمؤرخ صلاح عيسى، لقراءة تجربته في الكتابة والتاريخ والصحافة والسياسة، يديره يوسف العيسوي. الموعد: الجمعة 25 ديسمبر 2026 في السادسة مساءً. لم يُعلن المنظم موعد الانتهاء. محاور اللقاء كما أعلنها المنظم: كيف نكتب التاريخ «من أسفل» بعيدًا عن الروايات الرسمية، والعلاقة بين الصحافة والتاريخ عند صلاح عيسى، وتجربته في جريدة «القاهرة»، ومواقفه السياسية وعلاقته بالسلطة. يدير اللقاء يوسف العيسوي، كما يصفه المنظم: طالب علوم حاسب وناشط سياسي وصانع محتوى ثقافي. لم يحدّد المنظم كتابًا بعينه للقراءة، ولم يعلن سعر الحضور ولا عدد المقاعد. يطلب المنظم تسجيل الحضور عبر استمارة التسجيل الرسمية. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: مركز بُساط الثقافي (Bosat). إعلان اللقاء لدى مركز بُساط على إنستغرام: https://www.instagram.com/bosatcenter/p/DhF1kiClzFc/ استمارة تسجيل الحضور الرسمية: https://forms.gle/772Dy9M9Y9GZqqTg7 آخر تحقق من المصدر الرسمي: 22 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d9%86%d8%a7%d8%af%d9%8a-%d9%83%d8%aa%d8%a7%d8%a8-%d8%a8%d9%8f%d8%b3%d8%a7%d8%b7-%d8%aa%d8%ac%d8%b1%d8%a8%d8%a9-%d8%b5%d9%84%d8%a7%d8%ad-%d8%b9%d9%8a%d8%b3%d9%89-%d9%81%d9%8a-%d8%a7%d9%84%d9%83%d8%aa/
-- last_modified: 2026-12-22T13:54:31Z
-- status: started
-- status_label: بدأت الفعالية — لم يُعلن موعد انتهائها
-- cancelled: no
-- postponed: no
-
-## Event 2 of 13
+## Event 1 of 12
 
 - id: 592
 - title: حفل توقيع ونقاش كتاب غواية
@@ -93,7 +61,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 3 of 13
+## Event 2 of 12
 
 - id: 605
 - title: ملتقى وورشة بيت الشعر العربي — 26 ديسمبر
@@ -125,7 +93,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 4 of 13
+## Event 3 of 12
 
 - id: 620
 - title: لقاء «نادي السيرة للكتاب» — متحف نجيب محفوظ ومبادرة «سيرة القاهرة»
@@ -157,7 +125,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 5 of 13
+## Event 4 of 12
 
 - id: 640
 - title: أمسية «الثقافة والوعي المجتمعي» للروائية إيمان عنان — قصر الأمير طاز
@@ -189,7 +157,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 6 of 13
+## Event 5 of 12
 
 - id: 609
 - title: حلقة القاهرة النقدية: «ناقد ومشروع.. معجب الزهراني»
@@ -221,7 +189,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 7 of 13
+## Event 6 of 12
 
 - id: 598
 - title: لقاءات «أجمل ما قرأت» — 29 ديسمبر
@@ -253,7 +221,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 8 of 13
+## Event 7 of 12
 
 - id: 628
 - title: نادي كتاب ديوان الزمالك: مناقشة «East of Eden»
@@ -285,7 +253,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 9 of 13
+## Event 8 of 12
 
 - id: 629
 - title: نادي كتاب ديوان Majarrah: مناقشة «84, Charing Cross Road»
@@ -317,7 +285,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 10 of 13
+## Event 9 of 12
 
 - id: 630
 - title: نادي ديوان للكتاب في مصر الجديدة: مناقشة «اعتراف»
@@ -349,7 +317,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 11 of 13
+## Event 10 of 12
 
 - id: 633
 - title: حفل توقيع ومناقشة مفتوحة لكتاب «الجمال الخالد» للكاتبة شيرلي شلبي
@@ -381,7 +349,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 12 of 13
+## Event 11 of 12
 
 - id: 635
 - title: مناقشة كتاب الشهر: «نكلة فاروق» بحضور الكاتب هشام الخشن
@@ -413,7 +381,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 13 of 13
+## Event 12 of 12
 
 - id: 423
 - title: معرض القاهرة الدولي للكتاب — الدورة 58
@@ -448,6 +416,6 @@ Status describes the moment source_generated_at. Times are Cairo time.
 ## END OF INVENTORY
 
 - marker: END OF INVENTORY
-- returned_count: 13
+- returned_count: 12
 - last_event_id: 423
-- snapshot_id: 20261225T205405Z-cbcb6c67
+- snapshot_id: 20261226T014800Z-9b29e244
