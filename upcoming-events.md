@@ -11,153 +11,25 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: upcoming-events
 - scope: upcoming
-- snapshot_id: 20261227T191106Z-921547f1
+- snapshot_id: 20261227T231749Z-e3ad13dc
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-12-27T19:11:05Z
-- mirrored_at: 2026-12-27T19:11:06Z
-- stale_after: 2026-12-27T22:11:06Z
+- source_generated_at: 2026-12-27T23:17:48Z
+- mirrored_at: 2026-12-27T23:17:49Z
+- stale_after: 2026-12-28T02:17:49Z
 - timezone: Africa/Cairo
 - total_published: 82
-- total_upcoming: 11
-- total_archive: 71
-- returned_count: 11
+- total_upcoming: 7
+- total_archive: 75
+- returned_count: 7
 - source_pages: 1
 - source_pages_read: 1
 - pagination_complete: yes
-- records_sha256: c5679e50a59034bdb9d4c43edad5b8ce714575b88dd7c50ef7039b8de426441c
+- records_sha256: c2401ecc45a0281dafadf8efac88468ff9a2dfddac6932dd934b9f6334bf656e
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
-## Event 1 of 11
-
-- id: 620
-- title: لقاء «نادي السيرة للكتاب» — متحف نجيب محفوظ ومبادرة «سيرة القاهرة»
-- event_type: ندوة كتاب
-- book_title: (not published)
-- start_date: 2026-12-27
-- start_time: 18:00
-- start_datetime: 2026-12-27T18:00:00+02:00
-- end_date: (not published)
-- end_time: (not published)
-- end_datetime: (not published)
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: القاهرة
-- venue: متحف نجيب محفوظ – تكية محمد بك أبو الدهب، شارع التبليطة بجوار الجامع الأزهر، أمام وكالة الغوري، القاهرة
-- organizer: مبادرة «سيرة القاهرة» ومتحف نجيب محفوظ (صندوق التنمية الثقافية)
-- guest_moderator: (not published)
-- price: (not published)
-- registration_url: (not published)
-- source_url: https://www.cdf.gov.eg/?q=node/26671
-- description: لقاء ديسمبر من «نادي السيرة للكتاب»، النادي الشهري لمبادرة «سيرة القاهرة» بالتعاون مع متحف نجيب محفوظ لمناقشة كتب عن القاهرة وتاريخها الاجتماعي والثقافي، بإشراف الباحث عبد العظيم فهمي.
-- details: لقاء ديسمبر من «نادي السيرة للكتاب»، النادي الشهري لمبادرة «سيرة القاهرة» بالتعاون مع متحف نجيب محفوظ لمناقشة كتب عن القاهرة وتاريخها الاجتماعي والثقافي، بإشراف الباحث عبد العظيم فهمي. الموعد: الأحد 27 ديسمبر 2026 في السادسة مساءً. لم يُعلن عنوان كتاب هذا اللقاء ولا موعد الانتهاء، ولم تُعلن رسوم أو طريقة تسجيل. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: مبادرة «سيرة القاهرة» ومتحف نجيب محفوظ (صندوق التنمية الثقافية). صفحة الفعالية لدى صندوق التنمية الثقافية: https://www.cdf.gov.eg/?q=node/26671 آخر تحقق من المصدر الرسمي: 14 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d9%84%d9%82%d8%a7%d8%a1-%d9%86%d8%a7%d8%af%d9%8a-%d8%a7%d9%84%d8%b3%d9%8a%d8%b1%d8%a9-%d9%84%d9%84%d9%83%d8%aa%d8%a7%d8%a8-%d9%85%d8%aa%d8%ad%d9%81-%d9%86%d8%ac%d9%8a%d8%a8/
-- last_modified: 2026-12-13T22:27:24Z
-- status: started
-- status_label: بدأت الفعالية — لم يُعلن موعد انتهائها
-- cancelled: no
-- postponed: no
-
-## Event 2 of 11
-
-- id: 640
-- title: أمسية «الثقافة والوعي المجتمعي» للروائية إيمان عنان — قصر الأمير طاز
-- event_type: ندوة
-- book_title: (not published)
-- start_date: 2026-12-27
-- start_time: 18:00
-- start_datetime: 2026-12-27T18:00:00+02:00
-- end_date: (not published)
-- end_time: (not published)
-- end_datetime: (not published)
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: القاهرة
-- venue: مركز الإبداع الفني بقصر الأمير طاز
-- organizer: مركز الإبداع الفني بقصر الأمير طاز (صندوق التنمية الثقافية)
-- guest_moderator: (not published)
-- price: (not published)
-- registration_url: (not published)
-- source_url: https://www.cdf.gov.eg/?q=node/26616
-- description: أمسية ثقافية من سلسلة «الثقافة والوعي المجتمعي» للروائية إيمان عنان، في مركز الإبداع الفني بقصر الأمير طاز التابع لصندوق التنمية الثقافية.
-- details: أمسية ثقافية من سلسلة «الثقافة والوعي المجتمعي» للروائية إيمان عنان، في مركز الإبداع الفني بقصر الأمير طاز التابع لصندوق التنمية الثقافية. الموعد: الأحد 27 ديسمبر 2026 في السادسة مساءً. بحسب خبر صحيفة «اليوم السابع» (25 ديسمبر 2026)، عنوان هذه الأمسية «ما وراء النص.. سيكولوجية الرواية وأسرار المبدع»، وتديرها إيمان عنان بمشاركة نسرين محمود ورشا عدلي وشيرين سامي وأحمد المرسي. صفحة الصندوق لا تذكر عنوان الأمسية ولا المشاركين. لم يُعلن موعد الانتهاء، ولم تُعلن رسوم أو طريقة تسجيل. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: مركز الإبداع الفني بقصر الأمير طاز (صندوق التنمية الثقافية). صفحة الفعالية لدى صندوق التنمية الثقافية: https://www.cdf.gov.eg/?q=node/26616 خبر الأمسية في «اليوم السابع»: https://www.youm7.com/story/2026/12/25/أمسية-بقصر-الأمير-طاز-تناقش-سيكولوجية-الرواية-وأسرار-المبدع/7666969 آخر تحقق من المصدر الرسمي: 25 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d8%a3%d9%85%d8%b3%d9%8a%d8%a9-%d8%a7%d9%84%d8%ab%d9%82%d8%a7%d9%81%d8%a9-%d9%88%d8%a7%d9%84%d9%88%d8%b9%d9%8a-%d8%a7%d9%84%d9%85%d8%ac%d8%aa%d9%85%d8%b9%d9%8a-%d9%84%d9%84%d8%b1%d9%88/
-- last_modified: 2026-12-25T07:34:35Z
-- status: started
-- status_label: بدأت الفعالية — لم يُعلن موعد انتهائها
-- cancelled: no
-- postponed: no
-
-## Event 3 of 11
-
-- id: 646
-- title: نادي قرّاء ن: مناقشة رواية «أولاد حارتنا» باستضافة الأديب حسين بكري
-- event_type: ندوة كتاب
-- book_title: «أولاد حارتنا» — نجيب محفوظ
-- start_date: 2026-12-27
-- start_time: 18:00
-- start_datetime: 2026-12-27T18:00:00+02:00
-- end_date: (not published)
-- end_time: (not published)
-- end_datetime: (not published)
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: القاهرة
-- venue: مكتبة نون السحّار 2 – زهراء المعادي
-- organizer: صالون ن السحار الثقافي
-- guest_moderator: (not published)
-- price: (not published)
-- registration_url: (not published)
-- source_url: https://www.facebook.com/photo/?fbid=122247215402552060
-- description: اللقاء الثاني من «نادي قرّاء ن» بمكتبات ن السحار: مناقشة رواية «أولاد حارتنا» لنجيب محفوظ، باستضافة الأديب حسين بكري.
-- details: اللقاء الثاني من «نادي قرّاء ن» بمكتبات ن السحار: مناقشة رواية «أولاد حارتنا» لنجيب محفوظ، باستضافة الأديب حسين بكري. الموعد: الأحد 27 ديسمبر 2026 في السادسة مساءً. بحسب إعلان المكتبة، لا يشترط الحضور قراءة الرواية مسبقًا. لم يُعلن موعد الانتهاء، ولم تُعلن رسوم أو طريقة تسجيل. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: صالون ن السحار الثقافي. إعلان اللقاء لدى مكتبات ن السحار: https://www.facebook.com/photo/?fbid=122247215402552060 آخر تحقق من المصدر الرسمي: 27 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d9%86%d8%a7%d8%af%d9%8a-%d9%82%d8%b1%d9%91%d8%a7%d8%a1-%d9%86-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d8%a3%d9%88%d9%84%d8%a7%d8%af-%d8%ad%d8%a7%d8%b1%d8%aa%d9%86/
-- last_modified: 2026-12-27T12:18:33Z
-- status: started
-- status_label: بدأت الفعالية — لم يُعلن موعد انتهائها
-- cancelled: no
-- postponed: no
-
-## Event 4 of 11
-
-- id: 609
-- title: حلقة القاهرة النقدية: «ناقد ومشروع.. معجب الزهراني»
-- event_type: فعالية ثقافية
-- book_title: (not published)
-- start_date: 2026-12-27
-- start_time: 19:00
-- start_datetime: 2026-12-27T19:00:00+02:00
-- end_date: (not published)
-- end_time: (not published)
-- end_datetime: (not published)
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: القاهرة
-- venue: بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة
-- organizer: بيت الشعر العربي
-- guest_moderator: (not published)
-- price: (not published)
-- registration_url: (not published)
-- source_url: https://www.cdf.gov.eg/?q=node/26613
-- description: لقاء «حلقة القاهرة النقدية» بعنوان «ناقد ومشروع.. معجب الزهراني»، في بيت الشعر العربي بمنزل الست وسيلة خلف الجامع الأزهر.
-- details: لقاء «حلقة القاهرة النقدية» بعنوان «ناقد ومشروع.. معجب الزهراني»، في بيت الشعر العربي بمنزل الست وسيلة خلف الجامع الأزهر. الموعد: الأحد 27 ديسمبر 2026 في السابعة مساءً. لم يُعلن موعد الانتهاء، ولم تُعلن رسوم أو طريقة تسجيل. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: بيت الشعر العربي. صفحة الفعالية لدى صندوق التنمية الثقافية: https://www.cdf.gov.eg/?q=node/26613 آخر تحقق من المصدر الرسمي: 1 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d8%ad%d9%84%d9%82%d8%a9-%d8%a7%d9%84%d9%82%d8%a7%d9%87%d8%b1%d8%a9-%d8%a7%d9%84%d9%86%d9%82%d8%af%d9%8a%d8%a9-%d9%86%d8%a7%d9%82%d8%af-%d9%88%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d9%85%d8%b9%d8%ac/
-- last_modified: 2026-12-01T18:19:55Z
-- status: started
-- status_label: بدأت الفعالية — لم يُعلن موعد انتهائها
-- cancelled: no
-- postponed: no
-
-## Event 5 of 11
+## Event 1 of 7
 
 - id: 598
 - title: لقاءات «أجمل ما قرأت» — 29 ديسمبر
@@ -189,7 +61,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 6 of 11
+## Event 2 of 7
 
 - id: 628
 - title: نادي كتاب ديوان الزمالك: مناقشة «East of Eden»
@@ -221,7 +93,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 7 of 11
+## Event 3 of 7
 
 - id: 629
 - title: نادي كتاب ديوان Majarrah: مناقشة «84, Charing Cross Road»
@@ -253,7 +125,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 8 of 11
+## Event 4 of 7
 
 - id: 630
 - title: نادي ديوان للكتاب في مصر الجديدة: مناقشة «اعتراف»
@@ -285,7 +157,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 9 of 11
+## Event 5 of 7
 
 - id: 633
 - title: حفل توقيع ومناقشة مفتوحة لكتاب «الجمال الخالد» للكاتبة شيرلي شلبي
@@ -317,7 +189,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 10 of 11
+## Event 6 of 7
 
 - id: 635
 - title: مناقشة كتاب الشهر: «نكلة فاروق» بحضور الكاتب هشام الخشن
@@ -349,7 +221,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 11 of 11
+## Event 7 of 7
 
 - id: 423
 - title: معرض القاهرة الدولي للكتاب — الدورة 58
@@ -384,6 +256,6 @@ Status describes the moment source_generated_at. Times are Cairo time.
 ## END OF INVENTORY
 
 - marker: END OF INVENTORY
-- returned_count: 11
+- returned_count: 7
 - last_event_id: 423
-- snapshot_id: 20261227T191106Z-921547f1
+- snapshot_id: 20261227T231749Z-e3ad13dc
