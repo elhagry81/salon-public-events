@@ -11,25 +11,25 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: upcoming-events
 - scope: upcoming
-- snapshot_id: 20261227T063722Z-1f0d97d9
+- snapshot_id: 20261227T122049Z-3556fa70
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-12-27T06:37:22Z
-- mirrored_at: 2026-12-27T06:37:22Z
-- stale_after: 2026-12-27T09:37:22Z
+- source_generated_at: 2026-12-27T12:20:48Z
+- mirrored_at: 2026-12-27T12:20:49Z
+- stale_after: 2026-12-27T15:20:49Z
 - timezone: Africa/Cairo
-- total_published: 81
-- total_upcoming: 10
+- total_published: 82
+- total_upcoming: 11
 - total_archive: 71
-- returned_count: 10
+- returned_count: 11
 - source_pages: 1
 - source_pages_read: 1
 - pagination_complete: yes
-- records_sha256: a151946007e1de11b19f149d78fe976b9f80d6ddc5b3a570009f8e3bb596ab64
+- records_sha256: 98023b634a1ffc82533986dad0c7b145a466afcda5fb3643d9cabc363750a77b
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
-## Event 1 of 10
+## Event 1 of 11
 
 - id: 620
 - title: لقاء «نادي السيرة للكتاب» — متحف نجيب محفوظ ومبادرة «سيرة القاهرة»
@@ -61,7 +61,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 2 of 10
+## Event 2 of 11
 
 - id: 640
 - title: أمسية «الثقافة والوعي المجتمعي» للروائية إيمان عنان — قصر الأمير طاز
@@ -93,7 +93,39 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 3 of 10
+## Event 3 of 11
+
+- id: 646
+- title: نادي قرّاء ن: مناقشة رواية «أولاد حارتنا» باستضافة الأديب حسين بكري
+- event_type: ندوة كتاب
+- book_title: «أولاد حارتنا» — نجيب محفوظ
+- start_date: 2026-12-27
+- start_time: 18:00
+- start_datetime: 2026-12-27T18:00:00+02:00
+- end_date: (not published)
+- end_time: (not published)
+- end_datetime: (not published)
+- is_multi_day: no
+- timezone: Africa/Cairo
+- attendance: حضوري
+- city: القاهرة
+- venue: مكتبة نون السحّار 2 – زهراء المعادي
+- organizer: صالون ن السحار الثقافي
+- guest_moderator: (not published)
+- price: (not published)
+- registration_url: (not published)
+- source_url: https://www.facebook.com/photo/?fbid=122247215402552060
+- description: اللقاء الثاني من «نادي قرّاء ن» بمكتبات ن السحار: مناقشة رواية «أولاد حارتنا» لنجيب محفوظ، باستضافة الأديب حسين بكري.
+- details: اللقاء الثاني من «نادي قرّاء ن» بمكتبات ن السحار: مناقشة رواية «أولاد حارتنا» لنجيب محفوظ، باستضافة الأديب حسين بكري. الموعد: الأحد 27 ديسمبر 2026 في السادسة مساءً. بحسب إعلان المكتبة، لا يشترط الحضور قراءة الرواية مسبقًا. لم يُعلن موعد الانتهاء، ولم تُعلن رسوم أو طريقة تسجيل. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: صالون ن السحار الثقافي. إعلان اللقاء لدى مكتبات ن السحار: https://www.facebook.com/photo/?fbid=122247215402552060 آخر تحقق من المصدر الرسمي: 27 ديسمبر 2026.
+- listing: external
+- url: https://thesalonculture.com/salon-event/%d9%86%d8%a7%d8%af%d9%8a-%d9%82%d8%b1%d9%91%d8%a7%d8%a1-%d9%86-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d8%a3%d9%88%d9%84%d8%a7%d8%af-%d8%ad%d8%a7%d8%b1%d8%aa%d9%86/
+- last_modified: 2026-12-27T12:18:33Z
+- status: upcoming
+- status_label: فعالية قادمة
+- cancelled: no
+- postponed: no
+
+## Event 4 of 11
 
 - id: 609
 - title: حلقة القاهرة النقدية: «ناقد ومشروع.. معجب الزهراني»
@@ -125,7 +157,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 4 of 10
+## Event 5 of 11
 
 - id: 598
 - title: لقاءات «أجمل ما قرأت» — 29 ديسمبر
@@ -157,7 +189,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 5 of 10
+## Event 6 of 11
 
 - id: 628
 - title: نادي كتاب ديوان الزمالك: مناقشة «East of Eden»
@@ -189,7 +221,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 6 of 10
+## Event 7 of 11
 
 - id: 629
 - title: نادي كتاب ديوان Majarrah: مناقشة «84, Charing Cross Road»
@@ -221,7 +253,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 7 of 10
+## Event 8 of 11
 
 - id: 630
 - title: نادي ديوان للكتاب في مصر الجديدة: مناقشة «اعتراف»
@@ -253,7 +285,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 8 of 10
+## Event 9 of 11
 
 - id: 633
 - title: حفل توقيع ومناقشة مفتوحة لكتاب «الجمال الخالد» للكاتبة شيرلي شلبي
@@ -285,7 +317,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 9 of 10
+## Event 10 of 11
 
 - id: 635
 - title: مناقشة كتاب الشهر: «نكلة فاروق» بحضور الكاتب هشام الخشن
@@ -317,7 +349,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 10 of 10
+## Event 11 of 11
 
 - id: 423
 - title: معرض القاهرة الدولي للكتاب — الدورة 58
@@ -352,6 +384,6 @@ Status describes the moment source_generated_at. Times are Cairo time.
 ## END OF INVENTORY
 
 - marker: END OF INVENTORY
-- returned_count: 10
+- returned_count: 11
 - last_event_id: 423
-- snapshot_id: 20261227T063722Z-1f0d97d9
+- snapshot_id: 20261227T122049Z-3556fa70
