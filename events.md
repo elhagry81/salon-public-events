@@ -11,21 +11,21 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: events
 - scope: all
-- snapshot_id: 20261226T202902Z-f93810db
+- snapshot_id: 20261227T000703Z-1f0d97d9
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-12-26T20:29:01Z
-- mirrored_at: 2026-12-26T20:29:02Z
-- stale_after: 2026-12-26T23:29:02Z
+- source_generated_at: 2026-12-27T00:07:03Z
+- mirrored_at: 2026-12-27T00:07:03Z
+- stale_after: 2026-12-27T03:07:03Z
 - timezone: Africa/Cairo
 - total_published: 81
-- total_upcoming: 11
-- total_archive: 70
+- total_upcoming: 10
+- total_archive: 71
 - returned_count: 81
 - source_pages: 1
 - source_pages_read: 1
 - pagination_complete: yes
-- records_sha256: f93810db4d207eefa71e70dbbdd800cacfd0f646b52070480e58d5390b417215
+- records_sha256: 1f0d97d9bbd2b7db97ed680fbdd4cc2d4ebfa6199e5ef35892e38da98dbf49de
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
@@ -2296,8 +2296,8 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - listing: external
 - url: https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-26-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
 - last_modified: 2026-12-01T18:19:55Z
-- status: started
-- status_label: بدأت الفعالية — لم يُعلن موعد انتهائها
+- status: ended
+- status_label: فعالية منتهية
 - cancelled: no
 - postponed: no
 
@@ -2626,4 +2626,4 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - marker: END OF INVENTORY
 - returned_count: 81
 - last_event_id: 423
-- snapshot_id: 20261226T202902Z-f93810db
+- snapshot_id: 20261227T000703Z-1f0d97d9
