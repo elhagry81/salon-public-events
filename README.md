@@ -6,14 +6,14 @@ The website is the authority. This repository holds only what visitors can alrea
 ## Snapshot
 
 - schema_version: 1.0
-- snapshot_id: 20261229T135922Z-23c02b3f
+- snapshot_id: 20261229T213541Z-bfbcbf0b
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
-- source_generated_at: 2026-12-29T13:59:21Z
-- mirrored_at: 2026-12-29T13:59:22Z
-- stale_after: 2026-12-29T16:59:22Z
+- source_generated_at: 2026-12-29T21:35:39Z
+- mirrored_at: 2026-12-29T21:35:41Z
+- stale_after: 2026-12-30T00:35:41Z
 - total_published: 84
-- total_upcoming: 9
-- total_archive: 75
+- total_upcoming: 8
+- total_archive: 76
 - returned_count: 84
 - pagination_complete: yes
 
@@ -43,7 +43,6 @@ The list below is a short form. The files above hold every public field of every
 ## Upcoming and current events
 
 - ID 598 | 2026-12-29 12:30 | started | لقاءات «أجمل ما قرأت» — 29 ديسمبر | مركز جمال عبد الناصر الثقافي – 12 شارع قنواتي، باكوس، الإسكندرية | مركز جمال عبد الناصر الثقافي (صندوق التنمية الثقافية) | https://thesalonculture.com/salon-event/%d9%84%d9%82%d8%a7%d8%a1%d8%a7%d8%aa-%d8%a3%d8%ac%d9%85%d9%84-%d9%85%d8%a7-%d9%82%d8%b1%d8%a3%d8%aa-29-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
-- ID 628 | 2026-12-29 19:00 to 21:00 | upcoming | نادي كتاب ديوان الزمالك: مناقشة «East of Eden» | ديوان الزمالك – 159 شارع 26 يوليو، الزمالك | ديوان | https://thesalonculture.com/salon-event/%d9%86%d8%a7%d8%af%d9%8a-%d9%83%d8%aa%d8%a7%d8%a8-%d8%af%d9%8a%d9%88%d8%a7%d9%86-%d8%a7%d9%84%d8%b2%d9%85%d8%a7%d9%84%d9%83-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-east-of-eden/
 - ID 629 | 2026-12-30 19:00 to 21:00 | upcoming | نادي كتاب ديوان Majarrah: مناقشة «84, Charing Cross Road» | ديوان Majarrah – Block 12، محور 26 يوليو، الشيخ زايد | ديوان | https://thesalonculture.com/salon-event/%d9%86%d8%a7%d8%af%d9%8a-%d9%83%d8%aa%d8%a7%d8%a8-%d8%af%d9%8a%d9%88%d8%a7%d9%86-majarrah-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-84-charing-cross-road/
 - ID 630 | 2026-12-31 19:00 to 21:00 | upcoming | نادي ديوان للكتاب في مصر الجديدة: مناقشة «اعتراف» | ديوان مصر الجديدة – 105 شارع أبو بكر الصديق، مصر الجديدة | ديوان | https://thesalonculture.com/salon-event/%d9%86%d8%a7%d8%af%d9%8a-%d8%af%d9%8a%d9%88%d8%a7%d9%86-%d9%84%d9%84%d9%83%d8%aa%d8%a7%d8%a8-%d9%81%d9%8a-%d9%85%d8%b5%d8%b1-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%85%d9%86%d8%a7%d9%82%d8%b4/
 - ID 647 | 2027-01-03 18:00 | upcoming | توقيع ومناقشة المجموعة القصصية «كأنها قط متوتر» للكاتب أحمد الدريني | مكتبة تنمية – فرع المعادي، 49 المركز الرئيسي، المعراج العلوي | مكتبة تنمية ودار وارف للنشر والتوزيع | https://thesalonculture.com/salon-event/%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d9%88%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%a7%d9%84%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%a7%d9%84%d9%82%d8%b5%d8%b5%d9%8a%d8%a9-%d9%83%d8%a3%d9%86%d9%87/
@@ -129,8 +128,9 @@ The list below is a short form. The files above hold every public field of every
 - ID 640 | 2026-12-27 18:00 | ended | أمسية «الثقافة والوعي المجتمعي» للروائية إيمان عنان — قصر الأمير طاز | مركز الإبداع الفني بقصر الأمير طاز | مركز الإبداع الفني بقصر الأمير طاز (صندوق التنمية الثقافية) | https://thesalonculture.com/salon-event/%d8%a3%d9%85%d8%b3%d9%8a%d8%a9-%d8%a7%d9%84%d8%ab%d9%82%d8%a7%d9%81%d8%a9-%d9%88%d8%a7%d9%84%d9%88%d8%b9%d9%8a-%d8%a7%d9%84%d9%85%d8%ac%d8%aa%d9%85%d8%b9%d9%8a-%d9%84%d9%84%d8%b1%d9%88/
 - ID 646 | 2026-12-27 18:00 | ended | نادي قرّاء ن: مناقشة رواية «أولاد حارتنا» باستضافة الأديب حسين بكري | مكتبة نون السحّار 2 – زهراء المعادي | صالون ن السحار الثقافي | https://thesalonculture.com/salon-event/%d9%86%d8%a7%d8%af%d9%8a-%d9%82%d8%b1%d9%91%d8%a7%d8%a1-%d9%86-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d8%a3%d9%88%d9%84%d8%a7%d8%af-%d8%ad%d8%a7%d8%b1%d8%aa%d9%86/
 - ID 609 | 2026-12-27 19:00 | ended | حلقة القاهرة النقدية: «ناقد ومشروع.. معجب الزهراني» | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d8%ad%d9%84%d9%82%d8%a9-%d8%a7%d9%84%d9%82%d8%a7%d9%87%d8%b1%d8%a9-%d8%a7%d9%84%d9%86%d9%82%d8%af%d9%8a%d8%a9-%d9%86%d8%a7%d9%82%d8%af-%d9%88%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d9%85%d8%b9%d8%ac/
+- ID 628 | 2026-12-29 19:00 to 21:00 | ended | نادي كتاب ديوان الزمالك: مناقشة «East of Eden» | ديوان الزمالك – 159 شارع 26 يوليو، الزمالك | ديوان | https://thesalonculture.com/salon-event/%d9%86%d8%a7%d8%af%d9%8a-%d9%83%d8%aa%d8%a7%d8%a8-%d8%af%d9%8a%d9%88%d8%a7%d9%86-%d8%a7%d9%84%d8%b2%d9%85%d8%a7%d9%84%d9%83-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-east-of-eden/
 
 ## END OF INVENTORY
 
 - returned_count: 84
-- snapshot_id: 20261229T135922Z-23c02b3f
+- snapshot_id: 20261229T213541Z-bfbcbf0b

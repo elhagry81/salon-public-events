@@ -11,25 +11,25 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: upcoming-events
 - scope: upcoming
-- snapshot_id: 20261229T135922Z-23c02b3f
+- snapshot_id: 20261229T213541Z-bfbcbf0b
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-12-29T13:59:21Z
-- mirrored_at: 2026-12-29T13:59:22Z
-- stale_after: 2026-12-29T16:59:22Z
+- source_generated_at: 2026-12-29T21:35:39Z
+- mirrored_at: 2026-12-29T21:35:41Z
+- stale_after: 2026-12-30T00:35:41Z
 - timezone: Africa/Cairo
 - total_published: 84
-- total_upcoming: 9
-- total_archive: 75
-- returned_count: 9
+- total_upcoming: 8
+- total_archive: 76
+- returned_count: 8
 - source_pages: 1
 - source_pages_read: 1
 - pagination_complete: yes
-- records_sha256: 92b515697a8d169e54ef8cde11a1c4eefbdb9a1f68e2c1921fdabcdcf383386e
+- records_sha256: 8c245f4fd02b506bdcb508b1cb026cfdf7eb9bd62475906180f4fd304ec0e3dc
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
-## Event 1 of 9
+## Event 1 of 8
 
 - id: 598
 - title: لقاءات «أجمل ما قرأت» — 29 ديسمبر
@@ -61,39 +61,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 2 of 9
-
-- id: 628
-- title: نادي كتاب ديوان الزمالك: مناقشة «East of Eden»
-- event_type: ندوة كتاب
-- book_title: East of Eden
-- start_date: 2026-12-29
-- start_time: 19:00
-- start_datetime: 2026-12-29T19:00:00+02:00
-- end_date: (not published)
-- end_time: 21:00
-- end_datetime: 2026-12-29T21:00:00+02:00
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: القاهرة
-- venue: ديوان الزمالك – 159 شارع 26 يوليو، الزمالك
-- organizer: ديوان
-- guest_moderator: (not published)
-- price: (not published)
-- registration_url: (not published)
-- source_url: https://diwanegypt.com/event/diwan-book-club-zamalek-east-of-eden/
-- description: لقاء نادي القراءة الشهري في ديوان الزمالك لمناقشة كتاب ديسمبر «East of Eden». إدارة النقاش: Alia El-Serwi.
-- details: لقاء نادي القراءة الشهري في ديوان الزمالك لمناقشة كتاب ديسمبر «East of Eden». إدارة النقاش: Alia El-Serwi. الموعد: الثلاثاء 29 ديسمبر 2026 من السابعة حتى التاسعة مساءً. لم يُعلن ديوان رسوم حضور ولا رابط تسجيل. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: ديوان. صفحة الفعالية لدى ديوان: https://diwanegypt.com/event/diwan-book-club-zamalek-east-of-eden/ آخر تحقق من المصدر الرسمي: 18 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d9%86%d8%a7%d8%af%d9%8a-%d9%83%d8%aa%d8%a7%d8%a8-%d8%af%d9%8a%d9%88%d8%a7%d9%86-%d8%a7%d9%84%d8%b2%d9%85%d8%a7%d9%84%d9%83-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-east-of-eden/
-- last_modified: 2026-12-18T16:54:26Z
-- status: upcoming
-- status_label: فعالية قادمة
-- cancelled: no
-- postponed: no
-
-## Event 3 of 9
+## Event 2 of 8
 
 - id: 629
 - title: نادي كتاب ديوان Majarrah: مناقشة «84, Charing Cross Road»
@@ -125,7 +93,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 4 of 9
+## Event 3 of 8
 
 - id: 630
 - title: نادي ديوان للكتاب في مصر الجديدة: مناقشة «اعتراف»
@@ -157,7 +125,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 5 of 9
+## Event 4 of 8
 
 - id: 647
 - title: توقيع ومناقشة المجموعة القصصية «كأنها قط متوتر» للكاتب أحمد الدريني
@@ -189,7 +157,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 6 of 9
+## Event 5 of 8
 
 - id: 648
 - title: حفل إطلاق وتوقيع كتاب «عين مصر.. رسوم جمال كامل»
@@ -221,7 +189,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 7 of 9
+## Event 6 of 8
 
 - id: 633
 - title: حفل توقيع ومناقشة مفتوحة لكتاب «الجمال الخالد» للكاتبة شيرلي شلبي
@@ -253,7 +221,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 8 of 9
+## Event 7 of 8
 
 - id: 635
 - title: مناقشة كتاب الشهر: «نكلة فاروق» بحضور الكاتب هشام الخشن
@@ -285,7 +253,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 9 of 9
+## Event 8 of 8
 
 - id: 423
 - title: معرض القاهرة الدولي للكتاب — الدورة 58
@@ -320,6 +288,6 @@ Status describes the moment source_generated_at. Times are Cairo time.
 ## END OF INVENTORY
 
 - marker: END OF INVENTORY
-- returned_count: 9
+- returned_count: 8
 - last_event_id: 423
-- snapshot_id: 20261229T135922Z-23c02b3f
+- snapshot_id: 20261229T213541Z-bfbcbf0b
