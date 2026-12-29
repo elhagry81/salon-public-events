@@ -11,25 +11,25 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: upcoming-events
 - scope: upcoming
-- snapshot_id: 20261229T045803Z-e3ad13dc
+- snapshot_id: 20261229T120555Z-23c02b3f
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-12-29T04:58:02Z
-- mirrored_at: 2026-12-29T04:58:03Z
-- stale_after: 2026-12-29T07:58:03Z
+- source_generated_at: 2026-12-29T12:05:54Z
+- mirrored_at: 2026-12-29T12:05:55Z
+- stale_after: 2026-12-29T15:05:55Z
 - timezone: Africa/Cairo
-- total_published: 82
-- total_upcoming: 7
+- total_published: 84
+- total_upcoming: 9
 - total_archive: 75
-- returned_count: 7
+- returned_count: 9
 - source_pages: 1
 - source_pages_read: 1
 - pagination_complete: yes
-- records_sha256: c2401ecc45a0281dafadf8efac88468ff9a2dfddac6932dd934b9f6334bf656e
+- records_sha256: 92b515697a8d169e54ef8cde11a1c4eefbdb9a1f68e2c1921fdabcdcf383386e
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
-## Event 1 of 7
+## Event 1 of 9
 
 - id: 598
 - title: لقاءات «أجمل ما قرأت» — 29 ديسمبر
@@ -56,12 +56,12 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - listing: external
 - url: https://thesalonculture.com/salon-event/%d9%84%d9%82%d8%a7%d8%a1%d8%a7%d8%aa-%d8%a3%d8%ac%d9%85%d9%84-%d9%85%d8%a7-%d9%82%d8%b1%d8%a3%d8%aa-29-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1/
 - last_modified: 2026-12-01T17:39:12Z
-- status: upcoming
-- status_label: فعالية قادمة
+- status: started
+- status_label: بدأت الفعالية — لم يُعلن موعد انتهائها
 - cancelled: no
 - postponed: no
 
-## Event 2 of 7
+## Event 2 of 9
 
 - id: 628
 - title: نادي كتاب ديوان الزمالك: مناقشة «East of Eden»
@@ -93,7 +93,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 3 of 7
+## Event 3 of 9
 
 - id: 629
 - title: نادي كتاب ديوان Majarrah: مناقشة «84, Charing Cross Road»
@@ -125,7 +125,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 4 of 7
+## Event 4 of 9
 
 - id: 630
 - title: نادي ديوان للكتاب في مصر الجديدة: مناقشة «اعتراف»
@@ -157,7 +157,71 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 5 of 7
+## Event 5 of 9
+
+- id: 647
+- title: توقيع ومناقشة المجموعة القصصية «كأنها قط متوتر» للكاتب أحمد الدريني
+- event_type: حفل توقيع
+- book_title: «كأنها قط متوتر» — أحمد الدريني
+- start_date: 2027-01-03
+- start_time: 18:00
+- start_datetime: 2027-01-03T18:00:00+02:00
+- end_date: (not published)
+- end_time: (not published)
+- end_datetime: (not published)
+- is_multi_day: no
+- timezone: Africa/Cairo
+- attendance: حضوري
+- city: القاهرة
+- venue: مكتبة تنمية – فرع المعادي، 49 المركز الرئيسي، المعراج العلوي
+- organizer: مكتبة تنمية ودار وارف للنشر والتوزيع
+- guest_moderator: (not published)
+- price: (not published)
+- registration_url: (not published)
+- source_url: https://www.facebook.com/photo/?fbid=10165488440761068
+- description: حفل توقيع ومناقشة المجموعة القصصية «كأنها قط متوتر» للكاتب أحمد الدريني، الصادرة عن دار وارف للنشر والتوزيع. يحاور المؤلفَ الكاتب حسن عبد الموجود.
+- details: حفل توقيع ومناقشة المجموعة القصصية «كأنها قط متوتر» للكاتب أحمد الدريني، الصادرة عن دار وارف للنشر والتوزيع. يحاور المؤلفَ الكاتب حسن عبد الموجود. الموعد: الأحد 3 يناير 2027 في السادسة مساءً. العنوان كما ورد في الدعوة: 49 المركز الرئيسي، المعراج العلوي بالمعادي، خلف كارفور وأمام مدرسة الليسيه. لم يُعلن موعد الانتهاء، ولم تُعلن رسوم أو طريقة تسجيل. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: مكتبة تنمية ودار وارف للنشر والتوزيع. الدعوة كما نشرها المؤلف على حسابه الموثق: https://www.facebook.com/photo/?fbid=10165488440761068 آخر تحقق من المصدر الرسمي: 29 ديسمبر 2026.
+- listing: external
+- url: https://thesalonculture.com/salon-event/%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d9%88%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%a7%d9%84%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%a7%d9%84%d9%82%d8%b5%d8%b5%d9%8a%d8%a9-%d9%83%d8%a3%d9%86%d9%87/
+- last_modified: 2026-12-29T12:03:24Z
+- status: upcoming
+- status_label: فعالية قادمة
+- cancelled: no
+- postponed: no
+
+## Event 6 of 9
+
+- id: 648
+- title: حفل إطلاق وتوقيع كتاب «عين مصر.. رسوم جمال كامل»
+- event_type: حفل توقيع
+- book_title: «عين مصر.. رسوم جمال كامل» — إعداد وتعليق مشيرة موسى
+- start_date: 2027-01-03
+- start_time: 18:00
+- start_datetime: 2027-01-03T18:00:00+02:00
+- end_date: (not published)
+- end_time: (not published)
+- end_datetime: (not published)
+- is_multi_day: no
+- timezone: Africa/Cairo
+- attendance: حضوري
+- city: القاهرة
+- venue: مقر دار العين للنشر – 4 ممر بهلر، شارع قصر النيل
+- organizer: دار العين للنشر
+- guest_moderator: (not published)
+- price: (not published)
+- registration_url: (not published)
+- source_url: https://www.facebook.com/photo/?fbid=1691119243029461
+- description: حفل إطلاق وتوقيع كتاب «عين مصر.. رسوم جمال كامل»، إعداد وتعليق مشيرة موسى، بصحبة مشيرة موسى وهالة جمال كامل، في مقر دار العين للنشر.
+- details: حفل إطلاق وتوقيع كتاب «عين مصر.. رسوم جمال كامل»، إعداد وتعليق مشيرة موسى، بصحبة مشيرة موسى وهالة جمال كامل، في مقر دار العين للنشر. الموعد: الأحد 3 يناير 2027 في السادسة مساءً. لم يُعلن موعد الانتهاء، ولم تُعلن رسوم أو طريقة تسجيل. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: دار العين للنشر. إعلان الحفل لدى دار العين للنشر: https://www.facebook.com/photo/?fbid=1691119243029461 آخر تحقق من المصدر الرسمي: 29 ديسمبر 2026.
+- listing: external
+- url: https://thesalonculture.com/salon-event/%d8%ad%d9%81%d9%84-%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d9%88%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d9%83%d8%aa%d8%a7%d8%a8-%d8%b9%d9%8a%d9%86-%d9%85%d8%b5%d8%b1-%d8%b1%d8%b3%d9%88%d9%85-%d8%ac%d9%85/
+- last_modified: 2026-12-29T12:03:24Z
+- status: upcoming
+- status_label: فعالية قادمة
+- cancelled: no
+- postponed: no
+
+## Event 7 of 9
 
 - id: 633
 - title: حفل توقيع ومناقشة مفتوحة لكتاب «الجمال الخالد» للكاتبة شيرلي شلبي
@@ -189,7 +253,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 6 of 7
+## Event 8 of 9
 
 - id: 635
 - title: مناقشة كتاب الشهر: «نكلة فاروق» بحضور الكاتب هشام الخشن
@@ -221,7 +285,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 7 of 7
+## Event 9 of 9
 
 - id: 423
 - title: معرض القاهرة الدولي للكتاب — الدورة 58
@@ -256,6 +320,6 @@ Status describes the moment source_generated_at. Times are Cairo time.
 ## END OF INVENTORY
 
 - marker: END OF INVENTORY
-- returned_count: 7
+- returned_count: 9
 - last_event_id: 423
-- snapshot_id: 20261229T045803Z-e3ad13dc
+- snapshot_id: 20261229T120555Z-23c02b3f
