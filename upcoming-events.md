@@ -11,25 +11,57 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: upcoming-events
 - scope: upcoming
-- snapshot_id: 20261230T095454Z-f30b2085
+- snapshot_id: 20261230T134721Z-2974b4b0
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-12-30T09:54:53Z
-- mirrored_at: 2026-12-30T09:54:54Z
-- stale_after: 2026-12-30T12:54:54Z
+- source_generated_at: 2026-12-30T13:47:21Z
+- mirrored_at: 2026-12-30T13:47:21Z
+- stale_after: 2026-12-30T16:47:21Z
 - timezone: Africa/Cairo
-- total_published: 84
-- total_upcoming: 7
+- total_published: 85
+- total_upcoming: 8
 - total_archive: 77
-- returned_count: 7
+- returned_count: 8
 - source_pages: 1
 - source_pages_read: 1
 - pagination_complete: yes
-- records_sha256: fd7cdcbcafa5e498136867835869b08322ecd4c0364d076284076b6d2a59f557
+- records_sha256: 319595de1906598449daccbabd361d0311b5ff89eddaeb98c6107481d4f453d1
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
-## Event 1 of 7
+## Event 1 of 8
+
+- id: 651
+- title: ندوة مناقشة كتاب «أيامي مع جوجول»
+- event_type: ندوة كتاب
+- book_title: «أيامي مع جوجول» — ترجمة رولا عادل
+- start_date: 2026-12-30
+- start_time: 18:00
+- start_datetime: 2026-12-30T18:00:00+02:00
+- end_date: (not published)
+- end_time: (not published)
+- end_datetime: (not published)
+- is_multi_day: no
+- timezone: Africa/Cairo
+- attendance: حضوري
+- city: القاهرة
+- venue: مقر دار العين للنشر – 4 ممر بهلر، شارع قصر النيل
+- organizer: دار العين للنشر
+- guest_moderator: (not published)
+- price: (not published)
+- registration_url: (not published)
+- source_url: https://www.facebook.com/photo/?fbid=1685462466928472
+- description: ندوة لمناقشة كتاب «أيامي مع جوجول»، ترجمة رولا عادل، يُتعرَّف فيها على عالم جوجول، الشاعر والإنسان. يناقش الكتاب حمور زيادة ومجدي نصار، وتدير الندوة د. فاطمة البودي.
+- details: ندوة لمناقشة كتاب «أيامي مع جوجول»، ترجمة رولا عادل، يُتعرَّف فيها على عالم جوجول، الشاعر والإنسان. يناقش الكتاب حمور زيادة ومجدي نصار، وتدير الندوة د. فاطمة البودي. الموعد: الأربعاء 30 ديسمبر 2026 في السادسة مساءً. لم يُعلن موعد الانتهاء، ولم تُعلن رسوم أو طريقة تسجيل. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: دار العين للنشر. إعلان الندوة لدى دار العين للنشر: https://www.facebook.com/photo/?fbid=1685462466928472 آخر تحقق من المصدر الرسمي: 30 ديسمبر 2026.
+- listing: external
+- url: https://thesalonculture.com/salon-event/%d9%86%d8%af%d9%88%d8%a9-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8-%d8%a3%d9%8a%d8%a7%d9%85%d9%8a-%d9%85%d8%b9-%d8%ac%d9%88%d8%ac%d9%88%d9%84/
+- last_modified: 2026-12-30T13:46:28Z
+- status: upcoming
+- status_label: فعالية قادمة
+- cancelled: no
+- postponed: no
+
+## Event 2 of 8
 
 - id: 629
 - title: نادي كتاب ديوان Majarrah: مناقشة «84, Charing Cross Road»
@@ -61,7 +93,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 2 of 7
+## Event 3 of 8
 
 - id: 630
 - title: نادي ديوان للكتاب في مصر الجديدة: مناقشة «اعتراف»
@@ -93,7 +125,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 3 of 7
+## Event 4 of 8
 
 - id: 647
 - title: توقيع ومناقشة المجموعة القصصية «كأنها قط متوتر» للكاتب أحمد الدريني
@@ -125,7 +157,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 4 of 7
+## Event 5 of 8
 
 - id: 648
 - title: حفل إطلاق وتوقيع كتاب «عين مصر.. رسوم جمال كامل»
@@ -157,7 +189,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 5 of 7
+## Event 6 of 8
 
 - id: 633
 - title: حفل توقيع ومناقشة مفتوحة لكتاب «الجمال الخالد» للكاتبة شيرلي شلبي
@@ -189,7 +221,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 6 of 7
+## Event 7 of 8
 
 - id: 635
 - title: مناقشة كتاب الشهر: «نكلة فاروق» بحضور الكاتب هشام الخشن
@@ -221,7 +253,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 7 of 7
+## Event 8 of 8
 
 - id: 423
 - title: معرض القاهرة الدولي للكتاب — الدورة 58
@@ -256,6 +288,6 @@ Status describes the moment source_generated_at. Times are Cairo time.
 ## END OF INVENTORY
 
 - marker: END OF INVENTORY
-- returned_count: 7
+- returned_count: 8
 - last_event_id: 423
-- snapshot_id: 20261230T095454Z-f30b2085
+- snapshot_id: 20261230T134721Z-2974b4b0
