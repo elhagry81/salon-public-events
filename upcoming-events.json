@@ -3,12 +3,12 @@
  "schema_version": "1.0",
  "file": "upcoming-events",
  "scope": "upcoming",
- "snapshot_id": "20261230T143503Z-b246266a",
+ "snapshot_id": "20261230T180507Z-a39e027d",
  "source_url": "https://thesalonculture.com/wp-json/salon/v1/events",
  "source_feed_version": 1,
- "source_generated_at": "2026-12-30T14:35:01Z",
- "mirrored_at": "2026-12-30T14:35:03Z",
- "stale_after": "2026-12-30T17:35:03Z",
+ "source_generated_at": "2026-12-30T18:05:06Z",
+ "mirrored_at": "2026-12-30T18:05:07Z",
+ "stale_after": "2026-12-30T21:05:07Z",
  "timezone": "Africa/Cairo",
  "total_published": 110,
  "total_upcoming": 33,
@@ -17,7 +17,7 @@
  "source_pages": 2,
  "source_pages_read": 2,
  "pagination_complete": true,
- "records_sha256": "70195bc9034f56d5347ec6f4c233c4a93437ce4196763e7dd765b12aaf244360",
+ "records_sha256": "61c429214521cbddc24b02fc80a18a682b8e65360b74cd034ea4b60846c8afb4",
  "events_page": "https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/",
  "calendar_page": "https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/",
  "event_ids": [
@@ -82,8 +82,8 @@
    "listing": "external",
    "url": "https://thesalonculture.com/salon-event/%d9%86%d8%af%d9%88%d8%a9-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8-%d8%a3%d9%8a%d8%a7%d9%85%d9%8a-%d9%85%d8%b9-%d8%ac%d9%88%d8%ac%d9%88%d9%84/",
    "last_modified": "2026-12-30T13:46:28Z",
-   "status": "upcoming",
-   "status_label": "فعالية قادمة",
+   "status": "started",
+   "status_label": "بدأت الفعالية — لم يُعلن موعد انتهائها",
    "cancelled": false,
    "postponed": false
   },
@@ -113,8 +113,8 @@
    "listing": "external",
    "url": "https://thesalonculture.com/salon-event/%d9%86%d8%a7%d8%af%d9%8a-%d9%83%d8%aa%d8%a7%d8%a8-%d8%af%d9%8a%d9%88%d8%a7%d9%86-majarrah-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-84-charing-cross-road/",
    "last_modified": "2026-12-18T16:54:27Z",
-   "status": "upcoming",
-   "status_label": "فعالية قادمة",
+   "status": "ongoing",
+   "status_label": "فعالية جارية الآن",
    "cancelled": false,
    "postponed": false
   },
@@ -1084,6 +1084,6 @@
   "marker": "END OF INVENTORY",
   "returned_count": 33,
   "last_event_id": 676,
-  "snapshot_id": "20261230T143503Z-b246266a"
+  "snapshot_id": "20261230T180507Z-a39e027d"
  }
 }

@@ -6,11 +6,11 @@ The website is the authority. This repository holds only what visitors can alrea
 ## Snapshot
 
 - schema_version: 1.0
-- snapshot_id: 20261230T143503Z-b246266a
+- snapshot_id: 20261230T180507Z-a39e027d
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
-- source_generated_at: 2026-12-30T14:35:01Z
-- mirrored_at: 2026-12-30T14:35:03Z
-- stale_after: 2026-12-30T17:35:03Z
+- source_generated_at: 2026-12-30T18:05:06Z
+- mirrored_at: 2026-12-30T18:05:07Z
+- stale_after: 2026-12-30T21:05:07Z
 - total_published: 110
 - total_upcoming: 33
 - total_archive: 77
@@ -42,8 +42,8 @@ The list below is a short form. The files above hold every public field of every
 
 ## Upcoming and current events
 
-- ID 651 | 2026-12-30 18:00 | upcoming | ندوة مناقشة كتاب «أيامي مع جوجول» | مقر دار العين للنشر – 4 ممر بهلر، شارع قصر النيل | دار العين للنشر | https://thesalonculture.com/salon-event/%d9%86%d8%af%d9%88%d8%a9-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8-%d8%a3%d9%8a%d8%a7%d9%85%d9%8a-%d9%85%d8%b9-%d8%ac%d9%88%d8%ac%d9%88%d9%84/
-- ID 629 | 2026-12-30 19:00 to 21:00 | upcoming | نادي كتاب ديوان Majarrah: مناقشة «84, Charing Cross Road» | ديوان Majarrah – Block 12، محور 26 يوليو، الشيخ زايد | ديوان | https://thesalonculture.com/salon-event/%d9%86%d8%a7%d8%af%d9%8a-%d9%83%d8%aa%d8%a7%d8%a8-%d8%af%d9%8a%d9%88%d8%a7%d9%86-majarrah-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-84-charing-cross-road/
+- ID 651 | 2026-12-30 18:00 | started | ندوة مناقشة كتاب «أيامي مع جوجول» | مقر دار العين للنشر – 4 ممر بهلر، شارع قصر النيل | دار العين للنشر | https://thesalonculture.com/salon-event/%d9%86%d8%af%d9%88%d8%a9-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8-%d8%a3%d9%8a%d8%a7%d9%85%d9%8a-%d9%85%d8%b9-%d8%ac%d9%88%d8%ac%d9%88%d9%84/
+- ID 629 | 2026-12-30 19:00 to 21:00 | ongoing | نادي كتاب ديوان Majarrah: مناقشة «84, Charing Cross Road» | ديوان Majarrah – Block 12، محور 26 يوليو، الشيخ زايد | ديوان | https://thesalonculture.com/salon-event/%d9%86%d8%a7%d8%af%d9%8a-%d9%83%d8%aa%d8%a7%d8%a8-%d8%af%d9%8a%d9%88%d8%a7%d9%86-majarrah-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-84-charing-cross-road/
 - ID 630 | 2026-12-31 19:00 to 21:00 | upcoming | نادي ديوان للكتاب في مصر الجديدة: مناقشة «اعتراف» | ديوان مصر الجديدة – 105 شارع أبو بكر الصديق، مصر الجديدة | ديوان | https://thesalonculture.com/salon-event/%d9%86%d8%a7%d8%af%d9%8a-%d8%af%d9%8a%d9%88%d8%a7%d9%86-%d9%84%d9%84%d9%83%d8%aa%d8%a7%d8%a8-%d9%81%d9%8a-%d9%85%d8%b5%d8%b1-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%85%d9%86%d8%a7%d9%82%d8%b4/
 - ID 652 | 2027-01-02 17:00 | upcoming | ملتقى وورشة بيت الشعر العربي — 2 يناير | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-2-%d9%8a%d9%86%d8%a7%d9%8a%d8%b1/
 - ID 653 | 2027-01-03 17:00 | upcoming | ملتقى وورشة بيت الشعر العربي — 3 يناير | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-3-%d9%8a%d9%86%d8%a7%d9%8a%d8%b1/
@@ -159,4 +159,4 @@ The list below is a short form. The files above hold every public field of every
 ## END OF INVENTORY
 
 - returned_count: 110
-- snapshot_id: 20261230T143503Z-b246266a
+- snapshot_id: 20261230T180507Z-a39e027d
