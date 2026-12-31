@@ -11,89 +11,25 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: upcoming-events
 - scope: upcoming
-- snapshot_id: 20261230T180507Z-a39e027d
+- snapshot_id: 20261231T000512Z-4c0acc0a
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-12-30T18:05:06Z
-- mirrored_at: 2026-12-30T18:05:07Z
-- stale_after: 2026-12-30T21:05:07Z
+- source_generated_at: 2026-12-31T00:05:11Z
+- mirrored_at: 2026-12-31T00:05:12Z
+- stale_after: 2026-12-31T03:05:12Z
 - timezone: Africa/Cairo
 - total_published: 110
-- total_upcoming: 33
-- total_archive: 77
-- returned_count: 33
+- total_upcoming: 31
+- total_archive: 79
+- returned_count: 31
 - source_pages: 2
 - source_pages_read: 2
 - pagination_complete: yes
-- records_sha256: 61c429214521cbddc24b02fc80a18a682b8e65360b74cd034ea4b60846c8afb4
+- records_sha256: aa088552762659d8a313ee3cce2344819b0a29973a98890e3cbc5e49ff39d873
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
-## Event 1 of 33
-
-- id: 651
-- title: ندوة مناقشة كتاب «أيامي مع جوجول»
-- event_type: ندوة كتاب
-- book_title: «أيامي مع جوجول» — ترجمة رولا عادل
-- start_date: 2026-12-30
-- start_time: 18:00
-- start_datetime: 2026-12-30T18:00:00+02:00
-- end_date: (not published)
-- end_time: (not published)
-- end_datetime: (not published)
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: القاهرة
-- venue: مقر دار العين للنشر – 4 ممر بهلر، شارع قصر النيل
-- organizer: دار العين للنشر
-- guest_moderator: (not published)
-- price: (not published)
-- registration_url: (not published)
-- source_url: https://www.facebook.com/photo/?fbid=1685462466928472
-- description: ندوة لمناقشة كتاب «أيامي مع جوجول»، ترجمة رولا عادل، يُتعرَّف فيها على عالم جوجول، الشاعر والإنسان. يناقش الكتاب حمور زيادة ومجدي نصار، وتدير الندوة د. فاطمة البودي.
-- details: ندوة لمناقشة كتاب «أيامي مع جوجول»، ترجمة رولا عادل، يُتعرَّف فيها على عالم جوجول، الشاعر والإنسان. يناقش الكتاب حمور زيادة ومجدي نصار، وتدير الندوة د. فاطمة البودي. الموعد: الأربعاء 30 ديسمبر 2026 في السادسة مساءً. لم يُعلن موعد الانتهاء، ولم تُعلن رسوم أو طريقة تسجيل. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: دار العين للنشر. إعلان الندوة لدى دار العين للنشر: https://www.facebook.com/photo/?fbid=1685462466928472 آخر تحقق من المصدر الرسمي: 30 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d9%86%d8%af%d9%88%d8%a9-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8-%d8%a3%d9%8a%d8%a7%d9%85%d9%8a-%d9%85%d8%b9-%d8%ac%d9%88%d8%ac%d9%88%d9%84/
-- last_modified: 2026-12-30T13:46:28Z
-- status: started
-- status_label: بدأت الفعالية — لم يُعلن موعد انتهائها
-- cancelled: no
-- postponed: no
-
-## Event 2 of 33
-
-- id: 629
-- title: نادي كتاب ديوان Majarrah: مناقشة «84, Charing Cross Road»
-- event_type: ندوة كتاب
-- book_title: 84, Charing Cross Road
-- start_date: 2026-12-30
-- start_time: 19:00
-- start_datetime: 2026-12-30T19:00:00+02:00
-- end_date: (not published)
-- end_time: 21:00
-- end_datetime: 2026-12-30T21:00:00+02:00
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: الشيخ زايد
-- venue: ديوان Majarrah – Block 12، محور 26 يوليو، الشيخ زايد
-- organizer: ديوان
-- guest_moderator: (not published)
-- price: (not published)
-- registration_url: (not published)
-- source_url: https://diwanegypt.com/event/diwan-book-club-majarrah-84-charing-cross-road/
-- description: لقاء نادي القراءة الشهري في فرع ديوان Majarrah بالشيخ زايد لمناقشة كتاب ديسمبر «84, Charing Cross Road». إدارة النقاش: Noha Bassiouny.
-- details: لقاء نادي القراءة الشهري في فرع ديوان Majarrah بالشيخ زايد لمناقشة كتاب ديسمبر «84, Charing Cross Road». إدارة النقاش: Noha Bassiouny. الموعد: الأربعاء 30 ديسمبر 2026 من السابعة حتى التاسعة مساءً. لم يُعلن ديوان رسوم حضور ولا رابط تسجيل. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: ديوان. صفحة الفعالية لدى ديوان: https://diwanegypt.com/event/diwan-book-club-majarrah-84-charing-cross-road/ آخر تحقق من المصدر الرسمي: 18 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d9%86%d8%a7%d8%af%d9%8a-%d9%83%d8%aa%d8%a7%d8%a8-%d8%af%d9%8a%d9%88%d8%a7%d9%86-majarrah-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-84-charing-cross-road/
-- last_modified: 2026-12-18T16:54:27Z
-- status: ongoing
-- status_label: فعالية جارية الآن
-- cancelled: no
-- postponed: no
-
-## Event 3 of 33
+## Event 1 of 31
 
 - id: 630
 - title: نادي ديوان للكتاب في مصر الجديدة: مناقشة «اعتراف»
@@ -125,7 +61,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 4 of 33
+## Event 2 of 31
 
 - id: 652
 - title: ملتقى وورشة بيت الشعر العربي — 2 يناير
@@ -157,7 +93,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 5 of 33
+## Event 3 of 31
 
 - id: 653
 - title: ملتقى وورشة بيت الشعر العربي — 3 يناير
@@ -189,7 +125,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 6 of 33
+## Event 4 of 31
 
 - id: 647
 - title: توقيع ومناقشة المجموعة القصصية «كأنها قط متوتر» للكاتب أحمد الدريني
@@ -221,7 +157,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 7 of 33
+## Event 5 of 31
 
 - id: 648
 - title: حفل إطلاق وتوقيع كتاب «عين مصر.. رسوم جمال كامل»
@@ -253,7 +189,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 8 of 33
+## Event 6 of 31
 
 - id: 654
 - title: منتدى بيت الشعر العربي: مناقشة ديوان «خطوات هاربة من الطريق»
@@ -285,7 +221,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 9 of 33
+## Event 7 of 31
 
 - id: 633
 - title: حفل توقيع ومناقشة مفتوحة لكتاب «الجمال الخالد» للكاتبة شيرلي شلبي
@@ -317,7 +253,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 10 of 33
+## Event 8 of 31
 
 - id: 655
 - title: لقاءات «أجمل ما قرأت» — 6 يناير
@@ -349,7 +285,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 11 of 33
+## Event 9 of 31
 
 - id: 656
 - title: لقاء «التحليل النفسي لأحلام فترة النقاهة لنجيب محفوظ» مع أ.د. محمد المهدي
@@ -381,7 +317,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 12 of 33
+## Event 10 of 31
 
 - id: 657
 - title: ندوة «روح الميلاد»: «محمد والمسيح.. معًا على الطريق» و«عاشق من فلسطين»
@@ -413,7 +349,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 13 of 33
+## Event 11 of 31
 
 - id: 658
 - title: ملتقى وورشة بيت الشعر العربي — 9 يناير
@@ -445,7 +381,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 14 of 33
+## Event 12 of 31
 
 - id: 659
 - title: ملتقى وورشة بيت الشعر العربي — 10 يناير
@@ -477,7 +413,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 15 of 33
+## Event 13 of 31
 
 - id: 660
 - title: لقاء مع الروائي د. حسام فخر
@@ -509,7 +445,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 16 of 33
+## Event 14 of 31
 
 - id: 661
 - title: منتدى بيت الشعر العربي: مناقشة ديوان «قِفا نَبْكِ»
@@ -541,7 +477,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 17 of 33
+## Event 15 of 31
 
 - id: 662
 - title: لقاءات «أجمل ما قرأت» — 13 يناير
@@ -573,7 +509,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 18 of 33
+## Event 16 of 31
 
 - id: 663
 - title: مناقشة كتاب «إضاءات نقدية» لجابر بسيوني — مركز جمال عبد الناصر الثقافي
@@ -605,7 +541,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 19 of 33
+## Event 17 of 31
 
 - id: 664
 - title: ملتقى وورشة بيت الشعر العربي — 16 يناير
@@ -637,7 +573,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 20 of 33
+## Event 18 of 31
 
 - id: 635
 - title: مناقشة كتاب الشهر: «نكلة فاروق» بحضور الكاتب هشام الخشن
@@ -669,7 +605,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 21 of 33
+## Event 19 of 31
 
 - id: 665
 - title: ملتقى وورشة بيت الشعر العربي — 17 يناير
@@ -701,7 +637,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 22 of 33
+## Event 20 of 31
 
 - id: 666
 - title: منتدى بيت الشعر العربي: مناقشة ديوان «نجمي خفيف»
@@ -733,7 +669,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 23 of 33
+## Event 21 of 31
 
 - id: 423
 - title: معرض القاهرة الدولي للكتاب — الدورة 58
@@ -765,7 +701,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 24 of 33
+## Event 22 of 31
 
 - id: 667
 - title: لقاءات «أجمل ما قرأت» — 20 يناير
@@ -797,7 +733,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 25 of 33
+## Event 23 of 31
 
 - id: 668
 - title: ملتقى وورشة بيت الشعر العربي — 23 يناير
@@ -829,7 +765,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 26 of 33
+## Event 24 of 31
 
 - id: 669
 - title: ورشة حكي وشعر بإشراف الكاتبة والشاعرة هناء سليمان
@@ -861,7 +797,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 27 of 33
+## Event 25 of 31
 
 - id: 670
 - title: ملتقى وورشة بيت الشعر العربي — 24 يناير
@@ -893,7 +829,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 28 of 33
+## Event 26 of 31
 
 - id: 671
 - title: أمسية شعرية دولية في بيت الشعر العربي — 24 يناير
@@ -925,7 +861,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 29 of 33
+## Event 27 of 31
 
 - id: 672
 - title: أمسية شعرية دولية في بيت الشعر العربي — 27 يناير
@@ -957,7 +893,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 30 of 33
+## Event 28 of 31
 
 - id: 673
 - title: ملتقى وورشة بيت الشعر العربي — 30 يناير
@@ -989,7 +925,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 31 of 33
+## Event 29 of 31
 
 - id: 674
 - title: ملتقى وورشة بيت الشعر العربي — 31 يناير
@@ -1021,7 +957,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 32 of 33
+## Event 30 of 31
 
 - id: 675
 - title: لقاء «نادي السيرة للكتاب» — متحف نجيب محفوظ ومبادرة «سيرة القاهرة» — 31 يناير
@@ -1053,7 +989,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 33 of 33
+## Event 31 of 31
 
 - id: 676
 - title: صالون أحمد عبد المعطي حجازي — 31 يناير
@@ -1088,6 +1024,6 @@ Status describes the moment source_generated_at. Times are Cairo time.
 ## END OF INVENTORY
 
 - marker: END OF INVENTORY
-- returned_count: 33
+- returned_count: 31
 - last_event_id: 676
-- snapshot_id: 20261230T180507Z-a39e027d
+- snapshot_id: 20261231T000512Z-4c0acc0a
