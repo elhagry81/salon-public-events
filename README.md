@@ -6,14 +6,14 @@ The website is the authority. This repository holds only what visitors can alrea
 ## Snapshot
 
 - schema_version: 1.0
-- snapshot_id: 20261231T154634Z-4c0acc0a
+- snapshot_id: 20261231T221539Z-a6cf83da
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
-- source_generated_at: 2026-12-31T15:46:33Z
-- mirrored_at: 2026-12-31T15:46:34Z
-- stale_after: 2026-12-31T18:46:34Z
+- source_generated_at: 2026-12-31T22:15:38Z
+- mirrored_at: 2026-12-31T22:15:39Z
+- stale_after: 2027-01-01T01:15:39Z
 - total_published: 110
-- total_upcoming: 31
-- total_archive: 79
+- total_upcoming: 30
+- total_archive: 80
 - returned_count: 110
 - pagination_complete: yes
 
@@ -42,7 +42,6 @@ The list below is a short form. The files above hold every public field of every
 
 ## Upcoming and current events
 
-- ID 630 | 2026-12-31 19:00 to 21:00 | upcoming | نادي ديوان للكتاب في مصر الجديدة: مناقشة «اعتراف» | ديوان مصر الجديدة – 105 شارع أبو بكر الصديق، مصر الجديدة | ديوان | https://thesalonculture.com/salon-event/%d9%86%d8%a7%d8%af%d9%8a-%d8%af%d9%8a%d9%88%d8%a7%d9%86-%d9%84%d9%84%d9%83%d8%aa%d8%a7%d8%a8-%d9%81%d9%8a-%d9%85%d8%b5%d8%b1-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%85%d9%86%d8%a7%d9%82%d8%b4/
 - ID 652 | 2027-01-02 17:00 | upcoming | ملتقى وورشة بيت الشعر العربي — 2 يناير | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-2-%d9%8a%d9%86%d8%a7%d9%8a%d8%b1/
 - ID 653 | 2027-01-03 17:00 | upcoming | ملتقى وورشة بيت الشعر العربي — 3 يناير | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-3-%d9%8a%d9%86%d8%a7%d9%8a%d8%b1/
 - ID 647 | 2027-01-03 18:00 | upcoming | توقيع ومناقشة المجموعة القصصية «كأنها قط متوتر» للكاتب أحمد الدريني | مكتبة تنمية – فرع المعادي، 49 المركز الرئيسي، المعراج العلوي | مكتبة تنمية ودار وارف للنشر والتوزيع | https://thesalonculture.com/salon-event/%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d9%88%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%a7%d9%84%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%a7%d9%84%d9%82%d8%b5%d8%b5%d9%8a%d8%a9-%d9%83%d8%a3%d9%86%d9%87/
@@ -155,8 +154,9 @@ The list below is a short form. The files above hold every public field of every
 - ID 628 | 2026-12-29 19:00 to 21:00 | ended | نادي كتاب ديوان الزمالك: مناقشة «East of Eden» | ديوان الزمالك – 159 شارع 26 يوليو، الزمالك | ديوان | https://thesalonculture.com/salon-event/%d9%86%d8%a7%d8%af%d9%8a-%d9%83%d8%aa%d8%a7%d8%a8-%d8%af%d9%8a%d9%88%d8%a7%d9%86-%d8%a7%d9%84%d8%b2%d9%85%d8%a7%d9%84%d9%83-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-east-of-eden/
 - ID 651 | 2026-12-30 18:00 | ended | ندوة مناقشة كتاب «أيامي مع جوجول» | مقر دار العين للنشر – 4 ممر بهلر، شارع قصر النيل | دار العين للنشر | https://thesalonculture.com/salon-event/%d9%86%d8%af%d9%88%d8%a9-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8-%d8%a3%d9%8a%d8%a7%d9%85%d9%8a-%d9%85%d8%b9-%d8%ac%d9%88%d8%ac%d9%88%d9%84/
 - ID 629 | 2026-12-30 19:00 to 21:00 | ended | نادي كتاب ديوان Majarrah: مناقشة «84, Charing Cross Road» | ديوان Majarrah – Block 12، محور 26 يوليو، الشيخ زايد | ديوان | https://thesalonculture.com/salon-event/%d9%86%d8%a7%d8%af%d9%8a-%d9%83%d8%aa%d8%a7%d8%a8-%d8%af%d9%8a%d9%88%d8%a7%d9%86-majarrah-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-84-charing-cross-road/
+- ID 630 | 2026-12-31 19:00 to 21:00 | ended | نادي ديوان للكتاب في مصر الجديدة: مناقشة «اعتراف» | ديوان مصر الجديدة – 105 شارع أبو بكر الصديق، مصر الجديدة | ديوان | https://thesalonculture.com/salon-event/%d9%86%d8%a7%d8%af%d9%8a-%d8%af%d9%8a%d9%88%d8%a7%d9%86-%d9%84%d9%84%d9%83%d8%aa%d8%a7%d8%a8-%d9%81%d9%8a-%d9%85%d8%b5%d8%b1-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%85%d9%86%d8%a7%d9%82%d8%b4/
 
 ## END OF INVENTORY
 
 - returned_count: 110
-- snapshot_id: 20261231T154634Z-4c0acc0a
+- snapshot_id: 20261231T221539Z-a6cf83da

@@ -11,57 +11,25 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: upcoming-events
 - scope: upcoming
-- snapshot_id: 20261231T154634Z-4c0acc0a
+- snapshot_id: 20261231T221539Z-a6cf83da
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2026-12-31T15:46:33Z
-- mirrored_at: 2026-12-31T15:46:34Z
-- stale_after: 2026-12-31T18:46:34Z
+- source_generated_at: 2026-12-31T22:15:38Z
+- mirrored_at: 2026-12-31T22:15:39Z
+- stale_after: 2027-01-01T01:15:39Z
 - timezone: Africa/Cairo
 - total_published: 110
-- total_upcoming: 31
-- total_archive: 79
-- returned_count: 31
+- total_upcoming: 30
+- total_archive: 80
+- returned_count: 30
 - source_pages: 2
 - source_pages_read: 2
 - pagination_complete: yes
-- records_sha256: aa088552762659d8a313ee3cce2344819b0a29973a98890e3cbc5e49ff39d873
+- records_sha256: 55ed17a493344ff162bbfbb5d773d5bcb8d5eb21835ee821df9dc43a00a6774e
 - events_page: https://thesalonculture.com/%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 - calendar_page: https://thesalonculture.com/%d8%aa%d9%82%d9%88%d9%8a%d9%85-%d8%a7%d9%84%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa/
 
-## Event 1 of 31
-
-- id: 630
-- title: نادي ديوان للكتاب في مصر الجديدة: مناقشة «اعتراف»
-- event_type: ندوة كتاب
-- book_title: اعتراف
-- start_date: 2026-12-31
-- start_time: 19:00
-- start_datetime: 2026-12-31T19:00:00+02:00
-- end_date: (not published)
-- end_time: 21:00
-- end_datetime: 2026-12-31T21:00:00+02:00
-- is_multi_day: no
-- timezone: Africa/Cairo
-- attendance: حضوري
-- city: القاهرة
-- venue: ديوان مصر الجديدة – 105 شارع أبو بكر الصديق، مصر الجديدة
-- organizer: ديوان
-- guest_moderator: (not published)
-- price: (not published)
-- registration_url: (not published)
-- source_url: https://diwanegypt.com/event/%d9%86%d8%a7%d8%af%d9%8a-%d8%af%d9%8a%d9%88%d8%a7%d9%86-%d9%84%d9%84%d9%83%d8%aa%d8%a7%d8%a8-%d9%87%d9%84%d9%8a%d9%88%d8%a8%d9%88%d9%84%d9%8a%d8%b3-%d8%a7%d8%b9%d8%aa%d8%b1%d8%a7%d9%81/
-- description: لقاء نادي ديوان للكتاب الشهري في ديوان مصر الجديدة (هليوبوليس) لمناقشة كتاب ديسمبر «اعتراف». إدارة النقاش: أحمد عاطف.
-- details: لقاء نادي ديوان للكتاب الشهري في ديوان مصر الجديدة (هليوبوليس) لمناقشة كتاب ديسمبر «اعتراف». إدارة النقاش: أحمد عاطف. الموعد: الخميس 31 ديسمبر 2026 من السابعة حتى التاسعة مساءً. لم يُعلن ديوان رسوم حضور ولا رابط تسجيل. فعالية خارجية يُدرجها صالون للتعريف بها، وليست من تنظيم صالون أو برعايته. التنظيم: ديوان. صفحة الفعالية لدى ديوان: https://diwanegypt.com/event/نادي-ديوان-للكتاب-هليوبوليس-اعتراف/ آخر تحقق من المصدر الرسمي: 18 ديسمبر 2026.
-- listing: external
-- url: https://thesalonculture.com/salon-event/%d9%86%d8%a7%d8%af%d9%8a-%d8%af%d9%8a%d9%88%d8%a7%d9%86-%d9%84%d9%84%d9%83%d8%aa%d8%a7%d8%a8-%d9%81%d9%8a-%d9%85%d8%b5%d8%b1-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%85%d9%86%d8%a7%d9%82%d8%b4/
-- last_modified: 2026-12-18T16:54:27Z
-- status: upcoming
-- status_label: فعالية قادمة
-- cancelled: no
-- postponed: no
-
-## Event 2 of 31
+## Event 1 of 30
 
 - id: 652
 - title: ملتقى وورشة بيت الشعر العربي — 2 يناير
@@ -93,7 +61,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 3 of 31
+## Event 2 of 30
 
 - id: 653
 - title: ملتقى وورشة بيت الشعر العربي — 3 يناير
@@ -125,7 +93,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 4 of 31
+## Event 3 of 30
 
 - id: 647
 - title: توقيع ومناقشة المجموعة القصصية «كأنها قط متوتر» للكاتب أحمد الدريني
@@ -157,7 +125,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 5 of 31
+## Event 4 of 30
 
 - id: 648
 - title: حفل إطلاق وتوقيع كتاب «عين مصر.. رسوم جمال كامل»
@@ -189,7 +157,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 6 of 31
+## Event 5 of 30
 
 - id: 654
 - title: منتدى بيت الشعر العربي: مناقشة ديوان «خطوات هاربة من الطريق»
@@ -221,7 +189,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 7 of 31
+## Event 6 of 30
 
 - id: 633
 - title: حفل توقيع ومناقشة مفتوحة لكتاب «الجمال الخالد» للكاتبة شيرلي شلبي
@@ -253,7 +221,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 8 of 31
+## Event 7 of 30
 
 - id: 655
 - title: لقاءات «أجمل ما قرأت» — 6 يناير
@@ -285,7 +253,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 9 of 31
+## Event 8 of 30
 
 - id: 656
 - title: لقاء «التحليل النفسي لأحلام فترة النقاهة لنجيب محفوظ» مع أ.د. محمد المهدي
@@ -317,7 +285,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 10 of 31
+## Event 9 of 30
 
 - id: 657
 - title: ندوة «روح الميلاد»: «محمد والمسيح.. معًا على الطريق» و«عاشق من فلسطين»
@@ -349,7 +317,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 11 of 31
+## Event 10 of 30
 
 - id: 658
 - title: ملتقى وورشة بيت الشعر العربي — 9 يناير
@@ -381,7 +349,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 12 of 31
+## Event 11 of 30
 
 - id: 659
 - title: ملتقى وورشة بيت الشعر العربي — 10 يناير
@@ -413,7 +381,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 13 of 31
+## Event 12 of 30
 
 - id: 660
 - title: لقاء مع الروائي د. حسام فخر
@@ -445,7 +413,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 14 of 31
+## Event 13 of 30
 
 - id: 661
 - title: منتدى بيت الشعر العربي: مناقشة ديوان «قِفا نَبْكِ»
@@ -477,7 +445,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 15 of 31
+## Event 14 of 30
 
 - id: 662
 - title: لقاءات «أجمل ما قرأت» — 13 يناير
@@ -509,7 +477,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 16 of 31
+## Event 15 of 30
 
 - id: 663
 - title: مناقشة كتاب «إضاءات نقدية» لجابر بسيوني — مركز جمال عبد الناصر الثقافي
@@ -541,7 +509,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 17 of 31
+## Event 16 of 30
 
 - id: 664
 - title: ملتقى وورشة بيت الشعر العربي — 16 يناير
@@ -573,7 +541,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 18 of 31
+## Event 17 of 30
 
 - id: 635
 - title: مناقشة كتاب الشهر: «نكلة فاروق» بحضور الكاتب هشام الخشن
@@ -605,7 +573,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 19 of 31
+## Event 18 of 30
 
 - id: 665
 - title: ملتقى وورشة بيت الشعر العربي — 17 يناير
@@ -637,7 +605,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 20 of 31
+## Event 19 of 30
 
 - id: 666
 - title: منتدى بيت الشعر العربي: مناقشة ديوان «نجمي خفيف»
@@ -669,7 +637,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 21 of 31
+## Event 20 of 30
 
 - id: 423
 - title: معرض القاهرة الدولي للكتاب — الدورة 58
@@ -701,7 +669,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 22 of 31
+## Event 21 of 30
 
 - id: 667
 - title: لقاءات «أجمل ما قرأت» — 20 يناير
@@ -733,7 +701,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 23 of 31
+## Event 22 of 30
 
 - id: 668
 - title: ملتقى وورشة بيت الشعر العربي — 23 يناير
@@ -765,7 +733,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 24 of 31
+## Event 23 of 30
 
 - id: 669
 - title: ورشة حكي وشعر بإشراف الكاتبة والشاعرة هناء سليمان
@@ -797,7 +765,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 25 of 31
+## Event 24 of 30
 
 - id: 670
 - title: ملتقى وورشة بيت الشعر العربي — 24 يناير
@@ -829,7 +797,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 26 of 31
+## Event 25 of 30
 
 - id: 671
 - title: أمسية شعرية دولية في بيت الشعر العربي — 24 يناير
@@ -861,7 +829,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 27 of 31
+## Event 26 of 30
 
 - id: 672
 - title: أمسية شعرية دولية في بيت الشعر العربي — 27 يناير
@@ -893,7 +861,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 28 of 31
+## Event 27 of 30
 
 - id: 673
 - title: ملتقى وورشة بيت الشعر العربي — 30 يناير
@@ -925,7 +893,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 29 of 31
+## Event 28 of 30
 
 - id: 674
 - title: ملتقى وورشة بيت الشعر العربي — 31 يناير
@@ -957,7 +925,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 30 of 31
+## Event 29 of 30
 
 - id: 675
 - title: لقاء «نادي السيرة للكتاب» — متحف نجيب محفوظ ومبادرة «سيرة القاهرة» — 31 يناير
@@ -989,7 +957,7 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - cancelled: no
 - postponed: no
 
-## Event 31 of 31
+## Event 30 of 30
 
 - id: 676
 - title: صالون أحمد عبد المعطي حجازي — 31 يناير
@@ -1024,6 +992,6 @@ Status describes the moment source_generated_at. Times are Cairo time.
 ## END OF INVENTORY
 
 - marker: END OF INVENTORY
-- returned_count: 31
+- returned_count: 30
 - last_event_id: 676
-- snapshot_id: 20261231T154634Z-4c0acc0a
+- snapshot_id: 20261231T221539Z-a6cf83da
