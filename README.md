@@ -6,15 +6,15 @@ The website is the authority. This repository holds only what visitors can alrea
 ## Snapshot
 
 - schema_version: 1.0
-- snapshot_id: 20270101T203143Z-a6cf83da
+- snapshot_id: 20270101T231713Z-e8e646ae
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
-- source_generated_at: 2027-01-01T20:31:42Z
-- mirrored_at: 2027-01-01T20:31:43Z
-- stale_after: 2027-01-01T23:31:43Z
-- total_published: 110
-- total_upcoming: 30
+- source_generated_at: 2027-01-01T23:17:12Z
+- mirrored_at: 2027-01-01T23:17:13Z
+- stale_after: 2027-01-02T02:17:13Z
+- total_published: 111
+- total_upcoming: 31
 - total_archive: 80
-- returned_count: 110
+- returned_count: 111
 - pagination_complete: yes
 
 ## Is it fresh and complete?
@@ -55,6 +55,7 @@ The list below is a short form. The files above hold every public field of every
 - ID 659 | 2027-01-10 17:00 | upcoming | ملتقى وورشة بيت الشعر العربي — 10 يناير | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-10-%d9%8a%d9%86%d8%a7%d9%8a%d8%b1/
 - ID 660 | 2027-01-10 18:00 | upcoming | لقاء مع الروائي د. حسام فخر | متحف نجيب محفوظ – تكية محمد بك أبو الدهب، شارع التبليطة بجوار الجامع الأزهر، أمام وكالة الغوري، القاهرة | متحف ومركز إبداع نجيب محفوظ (صندوق التنمية الثقافية) | https://thesalonculture.com/salon-event/%d9%84%d9%82%d8%a7%d8%a1-%d9%85%d8%b9-%d8%a7%d9%84%d8%b1%d9%88%d8%a7%d8%a6%d9%8a-%d8%af-%d8%ad%d8%b3%d8%a7%d9%85-%d9%81%d8%ae%d8%b1/
 - ID 661 | 2027-01-10 19:00 | upcoming | منتدى بيت الشعر العربي: مناقشة ديوان «قِفا نَبْكِ» | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d9%85%d9%86%d8%aa%d8%af%d9%89-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%af%d9%8a%d9%88%d8%a7%d9%86-%d9%82/
+- ID 677 | 2027-01-11 18:30 | upcoming | نادي الكتاب «لقاء»: مناقشة رواية «كنّا هنا» مع الكاتب حاتم حافظ | مكتبة ببليوتك – أركان بلازا، مبنى 10، الدور الثاني، الشيخ زايد | مكتبة ببليوتك (Bibliothek) | https://thesalonculture.com/salon-event/%d9%86%d8%a7%d8%af%d9%8a-%d8%a7%d9%84%d9%83%d8%aa%d8%a7%d8%a8-%d9%84%d9%82%d8%a7%d8%a1-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d9%83%d9%86%d9%91%d8%a7/
 - ID 662 | 2027-01-13 12:30 | upcoming | لقاءات «أجمل ما قرأت» — 13 يناير | مركز جمال عبد الناصر الثقافي – 12 شارع قنواتي، باكوس، الإسكندرية | مركز جمال عبد الناصر الثقافي (صندوق التنمية الثقافية) | https://thesalonculture.com/salon-event/%d9%84%d9%82%d8%a7%d8%a1%d8%a7%d8%aa-%d8%a3%d8%ac%d9%85%d9%84-%d9%85%d8%a7-%d9%82%d8%b1%d8%a3%d8%aa-13-%d9%8a%d9%86%d8%a7%d9%8a%d8%b1/
 - ID 663 | 2027-01-14 18:00 | upcoming | مناقشة كتاب «إضاءات نقدية» لجابر بسيوني — مركز جمال عبد الناصر الثقافي | مركز جمال عبد الناصر الثقافي – 12 شارع قنواتي، باكوس، الإسكندرية | مركز جمال عبد الناصر الثقافي (صندوق التنمية الثقافية) | https://thesalonculture.com/salon-event/%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8-%d8%a5%d8%b6%d8%a7%d8%a1%d8%a7%d8%aa-%d9%86%d9%82%d8%af%d9%8a%d8%a9-%d9%84%d8%ac%d8%a7%d8%a8%d8%b1-%d8%a8%d8%b3%d9%8a%d9%88/
 - ID 664 | 2027-01-16 17:00 | upcoming | ملتقى وورشة بيت الشعر العربي — 16 يناير | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-16-%d9%8a%d9%86%d8%a7%d9%8a%d8%b1/
@@ -158,5 +159,5 @@ The list below is a short form. The files above hold every public field of every
 
 ## END OF INVENTORY
 
-- returned_count: 110
-- snapshot_id: 20270101T203143Z-a6cf83da
+- returned_count: 111
+- snapshot_id: 20270101T231713Z-e8e646ae
