@@ -6,11 +6,11 @@ The website is the authority. This repository holds only what visitors can alrea
 ## Snapshot
 
 - schema_version: 1.0
-- snapshot_id: 20270101T115228Z-a6cf83da
+- snapshot_id: 20270101T203143Z-a6cf83da
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
-- source_generated_at: 2027-01-01T11:52:27Z
-- mirrored_at: 2027-01-01T11:52:28Z
-- stale_after: 2027-01-01T14:52:28Z
+- source_generated_at: 2027-01-01T20:31:42Z
+- mirrored_at: 2027-01-01T20:31:43Z
+- stale_after: 2027-01-01T23:31:43Z
 - total_published: 110
 - total_upcoming: 30
 - total_archive: 80
@@ -159,4 +159,4 @@ The list below is a short form. The files above hold every public field of every
 ## END OF INVENTORY
 
 - returned_count: 110
-- snapshot_id: 20270101T115228Z-a6cf83da
+- snapshot_id: 20270101T203143Z-a6cf83da
