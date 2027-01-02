@@ -11,15 +11,15 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - schema_version: 1.0
 - file: archive-events
 - scope: archive
-- snapshot_id: 20270102T014222Z-e8e646ae
+- snapshot_id: 20270102T083411Z-d9adcc43
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
 - source_feed_version: 1
-- source_generated_at: 2027-01-02T01:42:21Z
-- mirrored_at: 2027-01-02T01:42:22Z
-- stale_after: 2027-01-02T04:42:22Z
+- source_generated_at: 2027-01-02T08:34:10Z
+- mirrored_at: 2027-01-02T08:34:11Z
+- stale_after: 2027-01-02T11:34:11Z
 - timezone: Africa/Cairo
-- total_published: 111
-- total_upcoming: 31
+- total_published: 112
+- total_upcoming: 32
 - total_archive: 80
 - returned_count: 80
 - source_pages: 2
@@ -2594,4 +2594,4 @@ Status describes the moment source_generated_at. Times are Cairo time.
 - marker: END OF INVENTORY
 - returned_count: 80
 - last_event_id: 630
-- snapshot_id: 20270102T014222Z-e8e646ae
+- snapshot_id: 20270102T083411Z-d9adcc43
