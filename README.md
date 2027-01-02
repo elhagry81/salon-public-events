@@ -6,11 +6,11 @@ The website is the authority. This repository holds only what visitors can alrea
 ## Snapshot
 
 - schema_version: 1.0
-- snapshot_id: 20270102T083411Z-d9adcc43
+- snapshot_id: 20270102T155238Z-a93b5a47
 - source_url: https://thesalonculture.com/wp-json/salon/v1/events
-- source_generated_at: 2027-01-02T08:34:10Z
-- mirrored_at: 2027-01-02T08:34:11Z
-- stale_after: 2027-01-02T11:34:11Z
+- source_generated_at: 2027-01-02T15:52:36Z
+- mirrored_at: 2027-01-02T15:52:38Z
+- stale_after: 2027-01-02T18:52:38Z
 - total_published: 112
 - total_upcoming: 32
 - total_archive: 80
@@ -42,7 +42,7 @@ The list below is a short form. The files above hold every public field of every
 
 ## Upcoming and current events
 
-- ID 652 | 2027-01-02 17:00 | upcoming | ملتقى وورشة بيت الشعر العربي — 2 يناير | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-2-%d9%8a%d9%86%d8%a7%d9%8a%d8%b1/
+- ID 652 | 2027-01-02 17:00 | started | ملتقى وورشة بيت الشعر العربي — 2 يناير | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-2-%d9%8a%d9%86%d8%a7%d9%8a%d8%b1/
 - ID 653 | 2027-01-03 17:00 | upcoming | ملتقى وورشة بيت الشعر العربي — 3 يناير | بيت الشعر العربي – منزل الست وسيلة، حارة الست وسيلة، خلف الجامع الأزهر، القاهرة | بيت الشعر العربي | https://thesalonculture.com/salon-event/%d9%85%d9%84%d8%aa%d9%82%d9%89-%d9%88%d9%88%d8%b1%d8%b4%d8%a9-%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-3-%d9%8a%d9%86%d8%a7%d9%8a%d8%b1/
 - ID 647 | 2027-01-03 18:00 | upcoming | توقيع ومناقشة المجموعة القصصية «كأنها قط متوتر» للكاتب أحمد الدريني | مكتبة تنمية – فرع المعادي، 49 المركز الرئيسي، المعراج العلوي | مكتبة تنمية ودار وارف للنشر والتوزيع | https://thesalonculture.com/salon-event/%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d9%88%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d8%a7%d9%84%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%a7%d9%84%d9%82%d8%b5%d8%b5%d9%8a%d8%a9-%d9%83%d8%a3%d9%86%d9%87/
 - ID 648 | 2027-01-03 18:00 | upcoming | حفل إطلاق وتوقيع كتاب «عين مصر.. رسوم جمال كامل» | مقر دار العين للنشر – 4 ممر بهلر، شارع قصر النيل | دار العين للنشر | https://thesalonculture.com/salon-event/%d8%ad%d9%81%d9%84-%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d9%88%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d9%83%d8%aa%d8%a7%d8%a8-%d8%b9%d9%8a%d9%86-%d9%85%d8%b5%d8%b1-%d8%b1%d8%b3%d9%88%d9%85-%d8%ac%d9%85/
@@ -161,4 +161,4 @@ The list below is a short form. The files above hold every public field of every
 ## END OF INVENTORY
 
 - returned_count: 112
-- snapshot_id: 20270102T083411Z-d9adcc43
+- snapshot_id: 20270102T155238Z-a93b5a47
